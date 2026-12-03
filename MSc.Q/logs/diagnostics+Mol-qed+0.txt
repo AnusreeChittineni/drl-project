@@ -1,0 +1,63 @@
+----------------------------------------
+Phase 1 diagnostics: Mol-qed (seed 0)
+----------------------------------------
+----------------------------------------
+1. Reward-bin resolution
+----------------------------------------
+symexp   range [-10.0, 10.0]  bins inside [0,1]: 3/65 (4.6%)  spacing near 0: 0.3668  max recon err: 0.0000
+linear   range [-1.0, 2.0]  bins inside [0,1]: 21/65 (32.3%)  spacing near 0: 0.0469  max recon err: 0.0000
+----------------------------------------
+2. Reward normalization vs episode length
+----------------------------------------
+max_steps_4: mean ep len 4.00  nonzero rewards 25.0%  mrq 0.13345  terminal 0.33364  nonzero 0.66712  mrq/terminal 0.400
+max_steps_8: mean ep len 7.43  nonzero rewards 13.5%  mrq 0.03205  terminal 0.13515  nonzero 0.27024  mrq/terminal 0.237
+max_steps_16: mean ep len 7.94  nonzero rewards 12.6%  mrq 0.02677  terminal 0.11965  nonzero 0.23925  mrq/terminal 0.224
+----------------------------------------
+3. Horizon vs episode length, and masking loss
+----------------------------------------
+episode length: mean 7.50 median 8 range [5, 8]
+invalid actions per episode (random policy): 0.00
+  horizon 1: unroll covers 13.3% of an episode; 0.0% of transitions masked if episode ends were labelled truncations; 0 episodes shorter than horizon
+  horizon 2: unroll covers 26.7% of an episode; 13.3% of transitions masked if episode ends were labelled truncations; 0 episodes shorter than horizon
+  horizon 3: unroll covers 40.0% of an episode; 26.7% of transitions masked if episode ends were labelled truncations; 0 episodes shorter than horizon
+  horizon 5: unroll covers 66.7% of an episode; 53.4% of transitions masked if episode ends were labelled truncations; 0 episodes shorter than horizon
+----------------------------------------
+4. Action-space validity
+----------------------------------------
+961 composite actions; mean valid 80.6% (min 6.8%); mean sites 7.35
+unmasked random warmup wasted on no-ops: 19.4%
+----------------------------------------
+Diagnostics written to ./results/diagnostics_Mol-qed.json
+----------------------------------------
+----------------------------------------
+Phase 1 diagnostics: Mol-qed (seed 0)
+----------------------------------------
+----------------------------------------
+1. Reward-bin resolution
+----------------------------------------
+symexp   range [-10.0, 10.0]  bins inside [0,1]: 3/65 (4.6%)  spacing near 0: 0.3668  max argmax err: 0.2502
+linear   range [-1.0, 2.0]  bins inside [0,1]: 21/65 (32.3%)  spacing near 0: 0.0469  max argmax err: 0.0234
+----------------------------------------
+2. Reward normalization vs episode length
+----------------------------------------
+max_steps_4: mean ep len 4.00  nonzero rewards 25.0%  mrq 0.16709  terminal 0.66768  nonzero 0.66768  mrq/terminal 0.250
+max_steps_8: mean ep len 7.46  nonzero rewards 13.4%  mrq 0.03664  terminal 0.27324  nonzero 0.27324  mrq/terminal 0.134
+max_steps_16: mean ep len 7.92  nonzero rewards 12.6%  mrq 0.03003  terminal 0.23775  nonzero 0.23775  mrq/terminal 0.126
+----------------------------------------
+3. Horizon vs episode length, and masking loss
+----------------------------------------
+episode length: mean 7.42 median 8 range [2, 8]
+invalid actions per episode (random policy): 0.00
+  horizon 1: unroll covers 13.5% of an episode; 0.0% of transitions masked if episode ends were labelled truncations; 0 episodes shorter than horizon
+  horizon 2: unroll covers 27.0% of an episode; 13.5% of transitions masked if episode ends were labelled truncations; 0 episodes shorter than horizon
+  horizon 3: unroll covers 40.4% of an episode; 27.0% of transitions masked if episode ends were labelled truncations; 1 episodes shorter than horizon
+  horizon 5: unroll covers 67.4% of an episode; 53.8% of transitions masked if episode ends were labelled truncations; 1 episodes shorter than horizon
+----------------------------------------
+4. Action-space validity
+----------------------------------------
+961 composite actions
+  masked    random policy: mean valid 81.0% (min 6.8%)  mean sites 7.36  steps wasted on no-ops 0.0%
+  unmasked  random policy: mean valid 78.9% (min 6.8%)  mean sites 6.76  steps wasted on no-ops 14.9%
+----------------------------------------
+Diagnostics written to ./results/diagnostics+Mol-qed+0.json
+----------------------------------------
