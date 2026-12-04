@@ -1,0 +1,8 @@
+Dmc-visual-cheetah-run 0
+Dmc-visual-walker-run 0
+Dmc-visual-cartpole-swingup 1
+Dmc-visual-cheetah-run 1
+Dmc-visual-walker-run 1
+Dmc-visual-cartpole-swingup 2
+Dmc-visual-cheetah-run 2
+Dmc-visual-walker-run 2

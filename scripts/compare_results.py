@@ -260,7 +260,7 @@ def main():
         print(f'No eval files in {args.evals}'); return
 
     for bench, fname in PAPER.items():
-        paper = load_paper(os.path.join(ROOT, 'MRQ-OG', 'results', fname))
+        paper = load_paper(os.path.join(ROOT, 'MRQ-modified', 'MRQ-OG', 'results', fname))
         envs = sorted(e for e in ours if benchmark_of(e) == bench and e in paper)
         missing = sorted(e for e in ours if benchmark_of(e) == bench and e not in paper)
         if missing: print(f'(skipping envs not in the paper results: {", ".join(missing)})')

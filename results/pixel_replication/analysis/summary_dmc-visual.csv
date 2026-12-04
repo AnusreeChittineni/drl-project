@@ -1,0 +1,4 @@
+env,our_seeds,our_steps_done,paper_steps,our_mean,paper_mean_same_step,ratio_same_step,welch_t,p_value,consistent
+Dmc-visual-cartpole-swingup,2,500000,500000,836.20,868.33,0.963,-0.750,0.5887,yes
+Dmc-visual-cheetah-run,3,500000,500000,747.37,775.63,0.964,-1.350,0.2216,yes
+Dmc-visual-walker-run,3,500000,500000,672.54,615.95,1.092,2.050,0.0693,yes

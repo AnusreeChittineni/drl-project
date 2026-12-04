@@ -16,7 +16,7 @@ export PIP_CACHE_DIR=$HOME/scratch/.pip_cache
 
 # CUDA build of torch (the bundled CUDA runtime works with the cluster drivers; no module needed).
 pip install "torch>=2.3.0" --index-url https://download.pytorch.org/whl/cu121
-pip install -r MRQ-OG/requirements.txt "gymnasium[mujoco]"
+pip install -r MRQ-modified/MRQ-OG/requirements.txt "gymnasium[mujoco]"
 
 MUJOCO_GL=egl PYOPENGL_PLATFORM=egl python - <<'EOF'
 import torch, gymnasium, dm_control, ale_py, mujoco
