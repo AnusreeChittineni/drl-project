@@ -5,7 +5,7 @@ These are the remaining pixel-based replication runs from `jobs/todo_pixel.txt`.
 | Benchmark | Runs | Length | Status |
 |---|---|---|---|
 | DMC-visual (cartpole-swingup, cheetah-run, walker-run) | 8 | 500k steps (paper default) | all finished |
-| Atari (Breakout, Pong, Seaquest) | 8 | **1M steps** (paper: 2.5M) | 7 finished; Pong seed 2 still running at commit time |
+| Atari (Breakout, Pong, Seaquest) | 8 | **1M steps** (paper: 2.5M) | all finished |
 
 Seed 0 for cartpole-swingup and Pong is not in this batch, because it was not on the todo list.
 
@@ -27,14 +27,12 @@ Produced by `python scripts/compare_results.py --evals results/pixel_replication
 |---|---|---|---|---|
 | Breakout | 1M | 23.8 | 25.6 | 0.86 |
 | Seaquest | 1M | 2421 | 2660 | 0.66 |
-| Pong | 500k* | 7.5 | 11.3 | 0.15 |
-
-*Pong is limited by the unfinished seed 2. Seed 1 alone reached 13.3 at 1M; the paper's mean at 1M is 15.0.
+| Pong | 1M | 12.9 | 15.0 | 0.10 |
 
 None of the six tasks differ significantly from the paper (Welch t-test, α = 0.05). With 2–3 seeds this is a weak test: it shows no detectable difference, not proven equality. Plots: `analysis/curves_dmc-visual.png` and `analysis/curves_atari.png`. The script counts an Atari run as finished only at 2.5M, so the Atari plot legend shows "0 done".
 
 ## Evidence that the runs happened (`evidence/`)
-- `sacct_history.csv` / `.txt`: Slurm accounting for array jobs 7517940 (DMC) and 7517941 (Atari). It covers every 4-hour chunk, with start/end times, node, allocated GPU type and exit code. In total that is about 50 GPU-hours for DMC (16 chunks) and about 69 GPU-hours for Atari (24 chunks), not counting chunks still running.
+- `sacct_history.csv` / `.txt`: Slurm accounting for array jobs 7517940 (DMC) and 7517941 (Atari). It covers every 4-hour chunk, with start/end times, node, allocated GPU type and exit code. In total that is about 50 GPU-hours for DMC (16 chunks) and about 74 GPU-hours for Atari (26 chunks).
 - `slurm_logs/`: stdout of every array task, with the host, GPU, and checkpoint resume and requeue messages.
 - `gpus_and_hosts.txt`: which GPU each chunk ran on. These were NVIDIA L40S (46 GB), RTX PRO 6000 Blackwell (96 GB) and Quadro RTX 6000 (24 GB, Atari only).
 - `pip_freeze.txt` and `versions.txt`: the exact environment. Python 3.11.18, torch 2.7.1+cu128.

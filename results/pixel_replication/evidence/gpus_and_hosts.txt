@@ -34,6 +34,10 @@ Task 6: Atari-Pong-v5 seed 2 on atl1-1-01-005-7-0.pace.gatech.edu at Fri  4 Dec 
 Quadro RTX 6000, 23040 MiB
 Task 6: Atari-Pong-v5 seed 2 on atl1-1-01-005-7-0.pace.gatech.edu at Fri  4 Dec 11:09:01 EST 2026
 Quadro RTX 6000, 23040 MiB
+Task 6: Atari-Pong-v5 seed 2 on atl1-1-01-005-7-0.pace.gatech.edu at Fri  4 Dec 15:00:01 EST 2026
+Quadro RTX 6000, 23040 MiB
+Task 6: Atari-Pong-v5 seed 2 on atl1-1-01-005-7-0.pace.gatech.edu at Fri  4 Dec 21:07:43 EST 2026
+Quadro RTX 6000, 23040 MiB
 Task 7: Atari-Breakout-v5 seed 2 on atl1-1-03-004-25-0.pace.gatech.edu at Thu  3 Dec 20:53:03 EST 2026
 NVIDIA L40S, 46068 MiB
 Task 7: Atari-Breakout-v5 seed 2 on atl1-1-03-020-34-0.pace.gatech.edu at Fri  4 Dec 03:13:03 EST 2026
