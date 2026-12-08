@@ -1,0 +1,2 @@
+env,seeds_finished,seeds_total,final_step,our_final_mean,our_ci_lo,our_ci_hi,paper_final_mean,paper_ci_lo,paper_ci_hi,ratio
+Atari-Pong-v5,0,1,2500000,,,,17.59,16.48,18.67,

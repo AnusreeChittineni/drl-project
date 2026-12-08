@@ -1,0 +1,2 @@
+env,our_seeds,our_steps_done,paper_steps,our_mean,paper_mean_same_step,ratio_same_step,welch_t,p_value,consistent
+Atari-Pong-v5,1,1400000,2500000,17.20,16.38,1.050,nan,nan,n/a

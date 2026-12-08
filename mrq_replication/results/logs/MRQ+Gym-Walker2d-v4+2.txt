@@ -1,0 +1,3040 @@
+----------------------------------------
+Experiment
+----------------------------------------
+Algorithm:	MR.Q
+Env:		Gym-Walker2d-v4
+Seed:		2
+----------------------------------------
+Environment hyperparameters
+----------------------------------------
+Obs shape:		(17,)
+Action dim:		6
+Discrete actions:	False
+Pixel observations:	False
+----------------------------------------
+Agent hyperparameters
+----------------------------------------
+Hyperparameters(batch_size=256,
+                buffer_size=1000000,
+                discount=0.99,
+                target_update_freq=250,
+                buffer_size_before_training=10000,
+                exploration_noise=0.2,
+                target_policy_noise=0.2,
+                noise_clip=0.3,
+                dyn_weight=1.0,
+                reward_weight=0.1,
+                done_weight=0.1,
+                prioritized=True,
+                alpha=0.4,
+                min_priority=1.0,
+                enc_horizon=5,
+                Q_horizon=3,
+                zs_dim=512,
+                zsa_dim=512,
+                za_dim=256,
+                enc_hdim=512,
+                enc_activ='elu',
+                enc_lr=0.0001,
+                enc_wd=0.0001,
+                pixel_augs=True,
+                value_hdim=512,
+                value_activ='elu',
+                value_lr=0.0003,
+                value_wd=0.0001,
+                value_grad_clip=20.0,
+                policy_hdim=512,
+                policy_activ='relu',
+                policy_lr=0.0003,
+                policy_wd=0.0001,
+                gumbel_tau=10.0,
+                pre_activ_weight=1e-05,
+                num_bins=65,
+                lower=-10.0,
+                upper=10.0)
+----------------------------------------
+----------------------------------------
+Evaluation at 0 time steps
+Average total reward over 10 episodes: -2.059
+Total time passed: 0.0 minutes
+----------------------------------------
+Total T: 14, Episode Num: 2, Episode T: 14, Reward: 4.492
+Total T: 38, Episode Num: 3, Episode T: 24, Reward: 0.857
+Total T: 49, Episode Num: 4, Episode T: 11, Reward: -2.981
+Total T: 68, Episode Num: 5, Episode T: 19, Reward: 9.605
+Total T: 99, Episode Num: 6, Episode T: 31, Reward: -0.490
+Total T: 120, Episode Num: 7, Episode T: 21, Reward: 7.135
+Total T: 151, Episode Num: 8, Episode T: 31, Reward: 10.041
+Total T: 181, Episode Num: 9, Episode T: 30, Reward: 4.571
+Total T: 210, Episode Num: 10, Episode T: 29, Reward: 12.214
+Total T: 233, Episode Num: 11, Episode T: 23, Reward: 8.069
+Total T: 259, Episode Num: 12, Episode T: 26, Reward: 3.103
+Total T: 275, Episode Num: 13, Episode T: 16, Reward: 3.927
+Total T: 286, Episode Num: 14, Episode T: 11, Reward: -4.318
+Total T: 315, Episode Num: 15, Episode T: 29, Reward: 6.562
+Total T: 331, Episode Num: 16, Episode T: 16, Reward: -1.966
+Total T: 356, Episode Num: 17, Episode T: 25, Reward: 11.066
+Total T: 368, Episode Num: 18, Episode T: 12, Reward: -0.572
+Total T: 393, Episode Num: 19, Episode T: 25, Reward: 0.771
+Total T: 405, Episode Num: 20, Episode T: 12, Reward: 1.627
+Total T: 430, Episode Num: 21, Episode T: 25, Reward: 4.599
+Total T: 451, Episode Num: 22, Episode T: 21, Reward: 0.182
+Total T: 471, Episode Num: 23, Episode T: 20, Reward: 10.641
+Total T: 482, Episode Num: 24, Episode T: 11, Reward: 1.945
+Total T: 494, Episode Num: 25, Episode T: 12, Reward: -0.073
+Total T: 511, Episode Num: 26, Episode T: 17, Reward: -1.284
+Total T: 523, Episode Num: 27, Episode T: 12, Reward: -1.654
+Total T: 537, Episode Num: 28, Episode T: 14, Reward: -0.477
+Total T: 550, Episode Num: 29, Episode T: 13, Reward: -0.522
+Total T: 583, Episode Num: 30, Episode T: 33, Reward: 12.407
+Total T: 595, Episode Num: 31, Episode T: 12, Reward: -4.295
+Total T: 607, Episode Num: 32, Episode T: 12, Reward: -0.148
+Total T: 633, Episode Num: 33, Episode T: 26, Reward: 11.947
+Total T: 645, Episode Num: 34, Episode T: 12, Reward: -2.793
+Total T: 669, Episode Num: 35, Episode T: 24, Reward: 6.976
+Total T: 688, Episode Num: 36, Episode T: 19, Reward: 0.482
+Total T: 709, Episode Num: 37, Episode T: 21, Reward: 4.684
+Total T: 797, Episode Num: 38, Episode T: 88, Reward: 51.087
+Total T: 814, Episode Num: 39, Episode T: 17, Reward: 3.636
+Total T: 832, Episode Num: 40, Episode T: 18, Reward: 1.709
+Total T: 850, Episode Num: 41, Episode T: 18, Reward: -5.417
+Total T: 874, Episode Num: 42, Episode T: 24, Reward: -0.741
+Total T: 892, Episode Num: 43, Episode T: 18, Reward: 7.741
+Total T: 916, Episode Num: 44, Episode T: 24, Reward: -4.517
+Total T: 929, Episode Num: 45, Episode T: 13, Reward: -0.315
+Total T: 954, Episode Num: 46, Episode T: 25, Reward: 1.382
+Total T: 981, Episode Num: 47, Episode T: 27, Reward: 6.137
+Total T: 1010, Episode Num: 48, Episode T: 29, Reward: -6.304
+Total T: 1036, Episode Num: 49, Episode T: 26, Reward: 5.094
+Total T: 1059, Episode Num: 50, Episode T: 23, Reward: 4.204
+Total T: 1091, Episode Num: 51, Episode T: 32, Reward: 20.228
+Total T: 1105, Episode Num: 52, Episode T: 14, Reward: -2.047
+Total T: 1127, Episode Num: 53, Episode T: 22, Reward: 5.703
+Total T: 1151, Episode Num: 54, Episode T: 24, Reward: -4.468
+Total T: 1194, Episode Num: 55, Episode T: 43, Reward: 24.860
+Total T: 1206, Episode Num: 56, Episode T: 12, Reward: 1.920
+Total T: 1226, Episode Num: 57, Episode T: 20, Reward: -1.917
+Total T: 1241, Episode Num: 58, Episode T: 15, Reward: -1.916
+Total T: 1255, Episode Num: 59, Episode T: 14, Reward: -0.178
+Total T: 1274, Episode Num: 60, Episode T: 19, Reward: -7.796
+Total T: 1299, Episode Num: 61, Episode T: 25, Reward: 2.883
+Total T: 1316, Episode Num: 62, Episode T: 17, Reward: 8.801
+Total T: 1338, Episode Num: 63, Episode T: 22, Reward: 0.768
+Total T: 1362, Episode Num: 64, Episode T: 24, Reward: -0.059
+Total T: 1395, Episode Num: 65, Episode T: 33, Reward: 3.893
+Total T: 1409, Episode Num: 66, Episode T: 14, Reward: 2.726
+Total T: 1437, Episode Num: 67, Episode T: 28, Reward: 6.117
+Total T: 1461, Episode Num: 68, Episode T: 24, Reward: -4.064
+Total T: 1475, Episode Num: 69, Episode T: 14, Reward: -3.928
+Total T: 1490, Episode Num: 70, Episode T: 15, Reward: -2.040
+Total T: 1520, Episode Num: 71, Episode T: 30, Reward: 11.614
+Total T: 1544, Episode Num: 72, Episode T: 24, Reward: 6.742
+Total T: 1560, Episode Num: 73, Episode T: 16, Reward: 3.196
+Total T: 1584, Episode Num: 74, Episode T: 24, Reward: 4.721
+Total T: 1593, Episode Num: 75, Episode T: 9, Reward: -2.814
+Total T: 1617, Episode Num: 76, Episode T: 24, Reward: 3.807
+Total T: 1630, Episode Num: 77, Episode T: 13, Reward: -0.645
+Total T: 1667, Episode Num: 78, Episode T: 37, Reward: 13.249
+Total T: 1679, Episode Num: 79, Episode T: 12, Reward: -0.169
+Total T: 1692, Episode Num: 80, Episode T: 13, Reward: 2.199
+Total T: 1713, Episode Num: 81, Episode T: 21, Reward: 3.582
+Total T: 1732, Episode Num: 82, Episode T: 19, Reward: 4.234
+Total T: 1743, Episode Num: 83, Episode T: 11, Reward: -1.026
+Total T: 1764, Episode Num: 84, Episode T: 21, Reward: 3.537
+Total T: 1782, Episode Num: 85, Episode T: 18, Reward: 1.535
+Total T: 1816, Episode Num: 86, Episode T: 34, Reward: -0.930
+Total T: 1834, Episode Num: 87, Episode T: 18, Reward: 4.663
+Total T: 1856, Episode Num: 88, Episode T: 22, Reward: 2.493
+Total T: 1871, Episode Num: 89, Episode T: 15, Reward: 5.549
+Total T: 1886, Episode Num: 90, Episode T: 15, Reward: -1.459
+Total T: 1906, Episode Num: 91, Episode T: 20, Reward: 5.680
+Total T: 1929, Episode Num: 92, Episode T: 23, Reward: 15.180
+Total T: 1946, Episode Num: 93, Episode T: 17, Reward: 0.800
+Total T: 1962, Episode Num: 94, Episode T: 16, Reward: -4.274
+Total T: 1983, Episode Num: 95, Episode T: 21, Reward: -0.094
+Total T: 1996, Episode Num: 96, Episode T: 13, Reward: -1.365
+Total T: 2012, Episode Num: 97, Episode T: 16, Reward: 5.262
+Total T: 2029, Episode Num: 98, Episode T: 17, Reward: 4.180
+Total T: 2046, Episode Num: 99, Episode T: 17, Reward: 5.971
+Total T: 2070, Episode Num: 100, Episode T: 24, Reward: 13.560
+Total T: 2090, Episode Num: 101, Episode T: 20, Reward: 0.896
+Total T: 2128, Episode Num: 102, Episode T: 38, Reward: 3.838
+Total T: 2150, Episode Num: 103, Episode T: 22, Reward: 7.704
+Total T: 2158, Episode Num: 104, Episode T: 8, Reward: -4.103
+Total T: 2174, Episode Num: 105, Episode T: 16, Reward: 1.943
+Total T: 2188, Episode Num: 106, Episode T: 14, Reward: -0.295
+Total T: 2197, Episode Num: 107, Episode T: 9, Reward: -3.454
+Total T: 2223, Episode Num: 108, Episode T: 26, Reward: 5.235
+Total T: 2243, Episode Num: 109, Episode T: 20, Reward: 0.232
+Total T: 2271, Episode Num: 110, Episode T: 28, Reward: 5.745
+Total T: 2284, Episode Num: 111, Episode T: 13, Reward: 3.089
+Total T: 2302, Episode Num: 112, Episode T: 18, Reward: 6.194
+Total T: 2332, Episode Num: 113, Episode T: 30, Reward: 8.940
+Total T: 2341, Episode Num: 114, Episode T: 9, Reward: -1.098
+Total T: 2365, Episode Num: 115, Episode T: 24, Reward: 2.522
+Total T: 2377, Episode Num: 116, Episode T: 12, Reward: 0.927
+Total T: 2417, Episode Num: 117, Episode T: 40, Reward: 14.000
+Total T: 2445, Episode Num: 118, Episode T: 28, Reward: -4.020
+Total T: 2468, Episode Num: 119, Episode T: 23, Reward: 7.257
+Total T: 2506, Episode Num: 120, Episode T: 38, Reward: 14.721
+Total T: 2528, Episode Num: 121, Episode T: 22, Reward: -1.680
+Total T: 2552, Episode Num: 122, Episode T: 24, Reward: 9.680
+Total T: 2578, Episode Num: 123, Episode T: 26, Reward: 11.063
+Total T: 2591, Episode Num: 124, Episode T: 13, Reward: 1.045
+Total T: 2609, Episode Num: 125, Episode T: 18, Reward: 0.411
+Total T: 2627, Episode Num: 126, Episode T: 18, Reward: 3.997
+Total T: 2662, Episode Num: 127, Episode T: 35, Reward: -4.457
+Total T: 2676, Episode Num: 128, Episode T: 14, Reward: -2.744
+Total T: 2697, Episode Num: 129, Episode T: 21, Reward: 2.510
+Total T: 2714, Episode Num: 130, Episode T: 17, Reward: -1.476
+Total T: 2760, Episode Num: 131, Episode T: 46, Reward: 8.889
+Total T: 2781, Episode Num: 132, Episode T: 21, Reward: -6.389
+Total T: 2812, Episode Num: 133, Episode T: 31, Reward: 7.902
+Total T: 2823, Episode Num: 134, Episode T: 11, Reward: 0.354
+Total T: 2849, Episode Num: 135, Episode T: 26, Reward: -0.898
+Total T: 2865, Episode Num: 136, Episode T: 16, Reward: -0.071
+Total T: 2885, Episode Num: 137, Episode T: 20, Reward: 2.096
+Total T: 2902, Episode Num: 138, Episode T: 17, Reward: -6.417
+Total T: 2946, Episode Num: 139, Episode T: 44, Reward: 5.746
+Total T: 2967, Episode Num: 140, Episode T: 21, Reward: 6.578
+Total T: 2996, Episode Num: 141, Episode T: 29, Reward: 5.897
+Total T: 3019, Episode Num: 142, Episode T: 23, Reward: 9.149
+Total T: 3034, Episode Num: 143, Episode T: 15, Reward: 3.460
+Total T: 3045, Episode Num: 144, Episode T: 11, Reward: -0.952
+Total T: 3069, Episode Num: 145, Episode T: 24, Reward: -2.119
+Total T: 3083, Episode Num: 146, Episode T: 14, Reward: 0.297
+Total T: 3101, Episode Num: 147, Episode T: 18, Reward: 5.719
+Total T: 3129, Episode Num: 148, Episode T: 28, Reward: 2.227
+Total T: 3143, Episode Num: 149, Episode T: 14, Reward: 2.313
+Total T: 3178, Episode Num: 150, Episode T: 35, Reward: -0.710
+Total T: 3196, Episode Num: 151, Episode T: 18, Reward: 0.551
+Total T: 3216, Episode Num: 152, Episode T: 20, Reward: 1.377
+Total T: 3243, Episode Num: 153, Episode T: 27, Reward: 6.878
+Total T: 3264, Episode Num: 154, Episode T: 21, Reward: -4.089
+Total T: 3303, Episode Num: 155, Episode T: 39, Reward: 18.248
+Total T: 3332, Episode Num: 156, Episode T: 29, Reward: 1.625
+Total T: 3348, Episode Num: 157, Episode T: 16, Reward: 5.704
+Total T: 3372, Episode Num: 158, Episode T: 24, Reward: -3.861
+Total T: 3383, Episode Num: 159, Episode T: 11, Reward: -1.209
+Total T: 3399, Episode Num: 160, Episode T: 16, Reward: 2.712
+Total T: 3423, Episode Num: 161, Episode T: 24, Reward: 3.777
+Total T: 3450, Episode Num: 162, Episode T: 27, Reward: -9.808
+Total T: 3473, Episode Num: 163, Episode T: 23, Reward: 4.136
+Total T: 3517, Episode Num: 164, Episode T: 44, Reward: 7.859
+Total T: 3565, Episode Num: 165, Episode T: 48, Reward: 26.292
+Total T: 3580, Episode Num: 166, Episode T: 15, Reward: 5.074
+Total T: 3602, Episode Num: 167, Episode T: 22, Reward: 6.474
+Total T: 3621, Episode Num: 168, Episode T: 19, Reward: 5.676
+Total T: 3650, Episode Num: 169, Episode T: 29, Reward: -0.208
+Total T: 3666, Episode Num: 170, Episode T: 16, Reward: 1.037
+Total T: 3689, Episode Num: 171, Episode T: 23, Reward: 3.323
+Total T: 3712, Episode Num: 172, Episode T: 23, Reward: 0.674
+Total T: 3734, Episode Num: 173, Episode T: 22, Reward: 7.031
+Total T: 3761, Episode Num: 174, Episode T: 27, Reward: 3.844
+Total T: 3790, Episode Num: 175, Episode T: 29, Reward: 15.635
+Total T: 3801, Episode Num: 176, Episode T: 11, Reward: -2.478
+Total T: 3822, Episode Num: 177, Episode T: 21, Reward: 7.482
+Total T: 3840, Episode Num: 178, Episode T: 18, Reward: 6.483
+Total T: 3856, Episode Num: 179, Episode T: 16, Reward: -4.203
+Total T: 3885, Episode Num: 180, Episode T: 29, Reward: 9.059
+Total T: 3903, Episode Num: 181, Episode T: 18, Reward: 2.720
+Total T: 3923, Episode Num: 182, Episode T: 20, Reward: -6.924
+Total T: 3942, Episode Num: 183, Episode T: 19, Reward: -9.729
+Total T: 3968, Episode Num: 184, Episode T: 26, Reward: -4.260
+Total T: 3983, Episode Num: 185, Episode T: 15, Reward: 2.698
+Total T: 3995, Episode Num: 186, Episode T: 12, Reward: 0.120
+Total T: 4023, Episode Num: 187, Episode T: 28, Reward: -2.276
+Total T: 4038, Episode Num: 188, Episode T: 15, Reward: 0.714
+Total T: 4048, Episode Num: 189, Episode T: 10, Reward: -3.663
+Total T: 4060, Episode Num: 190, Episode T: 12, Reward: 1.289
+Total T: 4073, Episode Num: 191, Episode T: 13, Reward: -0.883
+Total T: 4086, Episode Num: 192, Episode T: 13, Reward: 2.925
+Total T: 4121, Episode Num: 193, Episode T: 35, Reward: 3.588
+Total T: 4138, Episode Num: 194, Episode T: 17, Reward: 0.478
+Total T: 4156, Episode Num: 195, Episode T: 18, Reward: 5.873
+Total T: 4178, Episode Num: 196, Episode T: 22, Reward: -3.483
+Total T: 4202, Episode Num: 197, Episode T: 24, Reward: -2.812
+Total T: 4221, Episode Num: 198, Episode T: 19, Reward: -0.662
+Total T: 4243, Episode Num: 199, Episode T: 22, Reward: -2.415
+Total T: 4262, Episode Num: 200, Episode T: 19, Reward: 4.424
+Total T: 4282, Episode Num: 201, Episode T: 20, Reward: -0.624
+Total T: 4296, Episode Num: 202, Episode T: 14, Reward: -1.533
+Total T: 4323, Episode Num: 203, Episode T: 27, Reward: 2.712
+Total T: 4340, Episode Num: 204, Episode T: 17, Reward: -3.486
+Total T: 4354, Episode Num: 205, Episode T: 14, Reward: 0.811
+Total T: 4370, Episode Num: 206, Episode T: 16, Reward: 1.522
+Total T: 4388, Episode Num: 207, Episode T: 18, Reward: 3.978
+Total T: 4412, Episode Num: 208, Episode T: 24, Reward: 5.776
+Total T: 4441, Episode Num: 209, Episode T: 29, Reward: 7.674
+Total T: 4463, Episode Num: 210, Episode T: 22, Reward: 10.218
+Total T: 4492, Episode Num: 211, Episode T: 29, Reward: 14.483
+Total T: 4514, Episode Num: 212, Episode T: 22, Reward: 8.121
+Total T: 4526, Episode Num: 213, Episode T: 12, Reward: 1.682
+Total T: 4543, Episode Num: 214, Episode T: 17, Reward: -2.801
+Total T: 4580, Episode Num: 215, Episode T: 37, Reward: 19.488
+Total T: 4590, Episode Num: 216, Episode T: 10, Reward: -1.893
+Total T: 4614, Episode Num: 217, Episode T: 24, Reward: 10.348
+Total T: 4642, Episode Num: 218, Episode T: 28, Reward: -1.061
+Total T: 4682, Episode Num: 219, Episode T: 40, Reward: 13.400
+Total T: 4699, Episode Num: 220, Episode T: 17, Reward: 5.223
+Total T: 4720, Episode Num: 221, Episode T: 21, Reward: 8.585
+Total T: 4729, Episode Num: 222, Episode T: 9, Reward: -2.280
+Total T: 4751, Episode Num: 223, Episode T: 22, Reward: -4.851
+Total T: 4788, Episode Num: 224, Episode T: 37, Reward: -4.096
+Total T: 4806, Episode Num: 225, Episode T: 18, Reward: 0.744
+Total T: 4826, Episode Num: 226, Episode T: 20, Reward: -3.569
+Total T: 4859, Episode Num: 227, Episode T: 33, Reward: 12.314
+Total T: 4874, Episode Num: 228, Episode T: 15, Reward: 1.311
+Total T: 4890, Episode Num: 229, Episode T: 16, Reward: -2.529
+Total T: 4908, Episode Num: 230, Episode T: 18, Reward: 3.231
+Total T: 4932, Episode Num: 231, Episode T: 24, Reward: 5.313
+Total T: 4947, Episode Num: 232, Episode T: 15, Reward: 1.739
+Total T: 4959, Episode Num: 233, Episode T: 12, Reward: -2.291
+Total T: 4988, Episode Num: 234, Episode T: 29, Reward: 2.053
+----------------------------------------
+Evaluation at 5000 time steps
+Average total reward over 10 episodes: -2.066
+Total time passed: 0.04 minutes
+----------------------------------------
+Total T: 5001, Episode Num: 235, Episode T: 13, Reward: 0.819
+Total T: 5028, Episode Num: 236, Episode T: 27, Reward: 5.180
+Total T: 5053, Episode Num: 237, Episode T: 25, Reward: -5.909
+Total T: 5083, Episode Num: 238, Episode T: 30, Reward: 0.237
+Total T: 5100, Episode Num: 239, Episode T: 17, Reward: 1.595
+Total T: 5115, Episode Num: 240, Episode T: 15, Reward: 4.633
+Total T: 5138, Episode Num: 241, Episode T: 23, Reward: 2.260
+Total T: 5193, Episode Num: 242, Episode T: 55, Reward: 24.908
+Total T: 5226, Episode Num: 243, Episode T: 33, Reward: 11.520
+Total T: 5248, Episode Num: 244, Episode T: 22, Reward: 4.989
+Total T: 5270, Episode Num: 245, Episode T: 22, Reward: -2.959
+Total T: 5295, Episode Num: 246, Episode T: 25, Reward: 2.832
+Total T: 5314, Episode Num: 247, Episode T: 19, Reward: -4.126
+Total T: 5328, Episode Num: 248, Episode T: 14, Reward: 0.844
+Total T: 5339, Episode Num: 249, Episode T: 11, Reward: -4.584
+Total T: 5359, Episode Num: 250, Episode T: 20, Reward: -0.280
+Total T: 5377, Episode Num: 251, Episode T: 18, Reward: -2.356
+Total T: 5414, Episode Num: 252, Episode T: 37, Reward: 9.470
+Total T: 5426, Episode Num: 253, Episode T: 12, Reward: 0.932
+Total T: 5453, Episode Num: 254, Episode T: 27, Reward: 0.806
+Total T: 5480, Episode Num: 255, Episode T: 27, Reward: 13.396
+Total T: 5501, Episode Num: 256, Episode T: 21, Reward: 2.593
+Total T: 5528, Episode Num: 257, Episode T: 27, Reward: 8.168
+Total T: 5552, Episode Num: 258, Episode T: 24, Reward: 2.185
+Total T: 5566, Episode Num: 259, Episode T: 14, Reward: 2.828
+Total T: 5586, Episode Num: 260, Episode T: 20, Reward: 5.319
+Total T: 5611, Episode Num: 261, Episode T: 25, Reward: -2.337
+Total T: 5654, Episode Num: 262, Episode T: 43, Reward: 11.121
+Total T: 5676, Episode Num: 263, Episode T: 22, Reward: 4.621
+Total T: 5730, Episode Num: 264, Episode T: 54, Reward: 33.706
+Total T: 5745, Episode Num: 265, Episode T: 15, Reward: -0.406
+Total T: 5773, Episode Num: 266, Episode T: 28, Reward: 3.566
+Total T: 5798, Episode Num: 267, Episode T: 25, Reward: 5.277
+Total T: 5835, Episode Num: 268, Episode T: 37, Reward: 11.029
+Total T: 5863, Episode Num: 269, Episode T: 28, Reward: 14.290
+Total T: 5879, Episode Num: 270, Episode T: 16, Reward: 0.201
+Total T: 5900, Episode Num: 271, Episode T: 21, Reward: -1.766
+Total T: 5920, Episode Num: 272, Episode T: 20, Reward: 6.341
+Total T: 5944, Episode Num: 273, Episode T: 24, Reward: -6.086
+Total T: 5968, Episode Num: 274, Episode T: 24, Reward: -1.758
+Total T: 5991, Episode Num: 275, Episode T: 23, Reward: 6.406
+Total T: 6017, Episode Num: 276, Episode T: 26, Reward: 6.028
+Total T: 6054, Episode Num: 277, Episode T: 37, Reward: 20.494
+Total T: 6067, Episode Num: 278, Episode T: 13, Reward: -3.753
+Total T: 6077, Episode Num: 279, Episode T: 10, Reward: 0.646
+Total T: 6091, Episode Num: 280, Episode T: 14, Reward: -0.090
+Total T: 6113, Episode Num: 281, Episode T: 22, Reward: -4.693
+Total T: 6130, Episode Num: 282, Episode T: 17, Reward: -0.213
+Total T: 6161, Episode Num: 283, Episode T: 31, Reward: 7.813
+Total T: 6177, Episode Num: 284, Episode T: 16, Reward: -3.367
+Total T: 6198, Episode Num: 285, Episode T: 21, Reward: -1.650
+Total T: 6211, Episode Num: 286, Episode T: 13, Reward: 2.508
+Total T: 6235, Episode Num: 287, Episode T: 24, Reward: -12.184
+Total T: 6252, Episode Num: 288, Episode T: 17, Reward: -0.655
+Total T: 6270, Episode Num: 289, Episode T: 18, Reward: 5.159
+Total T: 6282, Episode Num: 290, Episode T: 12, Reward: -0.815
+Total T: 6293, Episode Num: 291, Episode T: 11, Reward: -0.112
+Total T: 6321, Episode Num: 292, Episode T: 28, Reward: 10.067
+Total T: 6334, Episode Num: 293, Episode T: 13, Reward: -1.882
+Total T: 6361, Episode Num: 294, Episode T: 27, Reward: -3.508
+Total T: 6391, Episode Num: 295, Episode T: 30, Reward: 12.163
+Total T: 6419, Episode Num: 296, Episode T: 28, Reward: 5.436
+Total T: 6437, Episode Num: 297, Episode T: 18, Reward: -0.182
+Total T: 6455, Episode Num: 298, Episode T: 18, Reward: -2.646
+Total T: 6487, Episode Num: 299, Episode T: 32, Reward: 17.548
+Total T: 6496, Episode Num: 300, Episode T: 9, Reward: -4.843
+Total T: 6529, Episode Num: 301, Episode T: 33, Reward: 6.735
+Total T: 6554, Episode Num: 302, Episode T: 25, Reward: 4.974
+Total T: 6570, Episode Num: 303, Episode T: 16, Reward: -2.958
+Total T: 6590, Episode Num: 304, Episode T: 20, Reward: 11.444
+Total T: 6611, Episode Num: 305, Episode T: 21, Reward: 9.046
+Total T: 6637, Episode Num: 306, Episode T: 26, Reward: 11.604
+Total T: 6648, Episode Num: 307, Episode T: 11, Reward: -3.155
+Total T: 6659, Episode Num: 308, Episode T: 11, Reward: -3.282
+Total T: 6683, Episode Num: 309, Episode T: 24, Reward: 10.981
+Total T: 6697, Episode Num: 310, Episode T: 14, Reward: 3.027
+Total T: 6727, Episode Num: 311, Episode T: 30, Reward: 10.751
+Total T: 6756, Episode Num: 312, Episode T: 29, Reward: 0.454
+Total T: 6773, Episode Num: 313, Episode T: 17, Reward: 6.438
+Total T: 6794, Episode Num: 314, Episode T: 21, Reward: 10.531
+Total T: 6831, Episode Num: 315, Episode T: 37, Reward: 15.299
+Total T: 6864, Episode Num: 316, Episode T: 33, Reward: 4.967
+Total T: 6907, Episode Num: 317, Episode T: 43, Reward: 25.142
+Total T: 6921, Episode Num: 318, Episode T: 14, Reward: -1.858
+Total T: 6931, Episode Num: 319, Episode T: 10, Reward: -3.748
+Total T: 6952, Episode Num: 320, Episode T: 21, Reward: 9.908
+Total T: 6966, Episode Num: 321, Episode T: 14, Reward: 2.906
+Total T: 6981, Episode Num: 322, Episode T: 15, Reward: -1.582
+Total T: 6994, Episode Num: 323, Episode T: 13, Reward: 2.186
+Total T: 7003, Episode Num: 324, Episode T: 9, Reward: -1.395
+Total T: 7017, Episode Num: 325, Episode T: 14, Reward: -6.498
+Total T: 7034, Episode Num: 326, Episode T: 17, Reward: 0.161
+Total T: 7051, Episode Num: 327, Episode T: 17, Reward: 5.988
+Total T: 7070, Episode Num: 328, Episode T: 19, Reward: -2.737
+Total T: 7094, Episode Num: 329, Episode T: 24, Reward: 3.734
+Total T: 7115, Episode Num: 330, Episode T: 21, Reward: 1.605
+Total T: 7129, Episode Num: 331, Episode T: 14, Reward: 2.104
+Total T: 7150, Episode Num: 332, Episode T: 21, Reward: 7.290
+Total T: 7166, Episode Num: 333, Episode T: 16, Reward: 4.370
+Total T: 7178, Episode Num: 334, Episode T: 12, Reward: -1.928
+Total T: 7195, Episode Num: 335, Episode T: 17, Reward: 6.722
+Total T: 7220, Episode Num: 336, Episode T: 25, Reward: 3.417
+Total T: 7242, Episode Num: 337, Episode T: 22, Reward: -0.237
+Total T: 7253, Episode Num: 338, Episode T: 11, Reward: -2.471
+Total T: 7272, Episode Num: 339, Episode T: 19, Reward: 8.167
+Total T: 7295, Episode Num: 340, Episode T: 23, Reward: -5.777
+Total T: 7349, Episode Num: 341, Episode T: 54, Reward: 30.098
+Total T: 7366, Episode Num: 342, Episode T: 17, Reward: 2.546
+Total T: 7377, Episode Num: 343, Episode T: 11, Reward: -1.506
+Total T: 7408, Episode Num: 344, Episode T: 31, Reward: 12.331
+Total T: 7426, Episode Num: 345, Episode T: 18, Reward: 5.818
+Total T: 7447, Episode Num: 346, Episode T: 21, Reward: 10.011
+Total T: 7460, Episode Num: 347, Episode T: 13, Reward: 1.666
+Total T: 7477, Episode Num: 348, Episode T: 17, Reward: 3.108
+Total T: 7495, Episode Num: 349, Episode T: 18, Reward: -0.792
+Total T: 7510, Episode Num: 350, Episode T: 15, Reward: -3.756
+Total T: 7530, Episode Num: 351, Episode T: 20, Reward: -0.997
+Total T: 7552, Episode Num: 352, Episode T: 22, Reward: 8.614
+Total T: 7577, Episode Num: 353, Episode T: 25, Reward: 2.200
+Total T: 7592, Episode Num: 354, Episode T: 15, Reward: -4.828
+Total T: 7607, Episode Num: 355, Episode T: 15, Reward: -2.445
+Total T: 7629, Episode Num: 356, Episode T: 22, Reward: 0.038
+Total T: 7651, Episode Num: 357, Episode T: 22, Reward: -5.779
+Total T: 7683, Episode Num: 358, Episode T: 32, Reward: 0.604
+Total T: 7705, Episode Num: 359, Episode T: 22, Reward: -3.308
+Total T: 7730, Episode Num: 360, Episode T: 25, Reward: 10.044
+Total T: 7773, Episode Num: 361, Episode T: 43, Reward: 14.707
+Total T: 7800, Episode Num: 362, Episode T: 27, Reward: -0.551
+Total T: 7824, Episode Num: 363, Episode T: 24, Reward: 14.388
+Total T: 7853, Episode Num: 364, Episode T: 29, Reward: -3.586
+Total T: 7862, Episode Num: 365, Episode T: 9, Reward: 0.815
+Total T: 7896, Episode Num: 366, Episode T: 34, Reward: 8.272
+Total T: 7924, Episode Num: 367, Episode T: 28, Reward: -2.125
+Total T: 7945, Episode Num: 368, Episode T: 21, Reward: -1.600
+Total T: 7970, Episode Num: 369, Episode T: 25, Reward: -2.622
+Total T: 7990, Episode Num: 370, Episode T: 20, Reward: 4.711
+Total T: 8001, Episode Num: 371, Episode T: 11, Reward: 1.288
+Total T: 8020, Episode Num: 372, Episode T: 19, Reward: -2.041
+Total T: 8040, Episode Num: 373, Episode T: 20, Reward: 5.852
+Total T: 8067, Episode Num: 374, Episode T: 27, Reward: -0.971
+Total T: 8092, Episode Num: 375, Episode T: 25, Reward: -1.426
+Total T: 8142, Episode Num: 376, Episode T: 50, Reward: 12.221
+Total T: 8164, Episode Num: 377, Episode T: 22, Reward: 5.933
+Total T: 8175, Episode Num: 378, Episode T: 11, Reward: -4.257
+Total T: 8206, Episode Num: 379, Episode T: 31, Reward: -3.628
+Total T: 8223, Episode Num: 380, Episode T: 17, Reward: -0.095
+Total T: 8243, Episode Num: 381, Episode T: 20, Reward: 9.563
+Total T: 8275, Episode Num: 382, Episode T: 32, Reward: 2.940
+Total T: 8304, Episode Num: 383, Episode T: 29, Reward: 0.217
+Total T: 8335, Episode Num: 384, Episode T: 31, Reward: 13.746
+Total T: 8373, Episode Num: 385, Episode T: 38, Reward: 13.879
+Total T: 8396, Episode Num: 386, Episode T: 23, Reward: 9.290
+Total T: 8410, Episode Num: 387, Episode T: 14, Reward: -0.008
+Total T: 8436, Episode Num: 388, Episode T: 26, Reward: 17.809
+Total T: 8464, Episode Num: 389, Episode T: 28, Reward: -3.574
+Total T: 8494, Episode Num: 390, Episode T: 30, Reward: 12.812
+Total T: 8512, Episode Num: 391, Episode T: 18, Reward: 2.684
+Total T: 8526, Episode Num: 392, Episode T: 14, Reward: 0.320
+Total T: 8546, Episode Num: 393, Episode T: 20, Reward: -1.164
+Total T: 8572, Episode Num: 394, Episode T: 26, Reward: 2.515
+Total T: 8593, Episode Num: 395, Episode T: 21, Reward: -5.338
+Total T: 8609, Episode Num: 396, Episode T: 16, Reward: 1.540
+Total T: 8642, Episode Num: 397, Episode T: 33, Reward: 15.145
+Total T: 8665, Episode Num: 398, Episode T: 23, Reward: -1.198
+Total T: 8687, Episode Num: 399, Episode T: 22, Reward: 5.923
+Total T: 8704, Episode Num: 400, Episode T: 17, Reward: 7.242
+Total T: 8729, Episode Num: 401, Episode T: 25, Reward: -0.675
+Total T: 8743, Episode Num: 402, Episode T: 14, Reward: -3.544
+Total T: 8775, Episode Num: 403, Episode T: 32, Reward: 12.529
+Total T: 8793, Episode Num: 404, Episode T: 18, Reward: 0.877
+Total T: 8802, Episode Num: 405, Episode T: 9, Reward: -2.158
+Total T: 8820, Episode Num: 406, Episode T: 18, Reward: 1.114
+Total T: 8837, Episode Num: 407, Episode T: 17, Reward: 4.498
+Total T: 8855, Episode Num: 408, Episode T: 18, Reward: 0.848
+Total T: 8871, Episode Num: 409, Episode T: 16, Reward: 3.084
+Total T: 8886, Episode Num: 410, Episode T: 15, Reward: -1.525
+Total T: 8910, Episode Num: 411, Episode T: 24, Reward: 4.688
+Total T: 8927, Episode Num: 412, Episode T: 17, Reward: 0.558
+Total T: 8944, Episode Num: 413, Episode T: 17, Reward: -4.630
+Total T: 8967, Episode Num: 414, Episode T: 23, Reward: 8.331
+Total T: 8996, Episode Num: 415, Episode T: 29, Reward: 8.976
+Total T: 9021, Episode Num: 416, Episode T: 25, Reward: 3.405
+Total T: 9047, Episode Num: 417, Episode T: 26, Reward: 4.822
+Total T: 9067, Episode Num: 418, Episode T: 20, Reward: 7.471
+Total T: 9084, Episode Num: 419, Episode T: 17, Reward: -2.831
+Total T: 9100, Episode Num: 420, Episode T: 16, Reward: 5.063
+Total T: 9114, Episode Num: 421, Episode T: 14, Reward: -0.646
+Total T: 9137, Episode Num: 422, Episode T: 23, Reward: -4.073
+Total T: 9181, Episode Num: 423, Episode T: 44, Reward: 9.908
+Total T: 9202, Episode Num: 424, Episode T: 21, Reward: 5.760
+Total T: 9223, Episode Num: 425, Episode T: 21, Reward: -10.884
+Total T: 9255, Episode Num: 426, Episode T: 32, Reward: 6.829
+Total T: 9266, Episode Num: 427, Episode T: 11, Reward: 0.319
+Total T: 9291, Episode Num: 428, Episode T: 25, Reward: -0.132
+Total T: 9306, Episode Num: 429, Episode T: 15, Reward: 3.818
+Total T: 9316, Episode Num: 430, Episode T: 10, Reward: 1.028
+Total T: 9340, Episode Num: 431, Episode T: 24, Reward: 2.514
+Total T: 9356, Episode Num: 432, Episode T: 16, Reward: -1.795
+Total T: 9374, Episode Num: 433, Episode T: 18, Reward: -5.240
+Total T: 9394, Episode Num: 434, Episode T: 20, Reward: 6.436
+Total T: 9423, Episode Num: 435, Episode T: 29, Reward: 8.391
+Total T: 9439, Episode Num: 436, Episode T: 16, Reward: -1.219
+Total T: 9463, Episode Num: 437, Episode T: 24, Reward: -3.029
+Total T: 9480, Episode Num: 438, Episode T: 17, Reward: 2.392
+Total T: 9490, Episode Num: 439, Episode T: 10, Reward: -2.260
+Total T: 9508, Episode Num: 440, Episode T: 18, Reward: 3.073
+Total T: 9531, Episode Num: 441, Episode T: 23, Reward: -7.096
+Total T: 9550, Episode Num: 442, Episode T: 19, Reward: 3.396
+Total T: 9564, Episode Num: 443, Episode T: 14, Reward: 4.717
+Total T: 9570, Episode Num: 444, Episode T: 6, Reward: -4.927
+Total T: 9624, Episode Num: 445, Episode T: 54, Reward: 5.917
+Total T: 9690, Episode Num: 446, Episode T: 66, Reward: -6.693
+Total T: 9757, Episode Num: 447, Episode T: 67, Reward: -11.142
+Total T: 9822, Episode Num: 448, Episode T: 65, Reward: -3.841
+Total T: 9889, Episode Num: 449, Episode T: 67, Reward: -6.159
+Total T: 9956, Episode Num: 450, Episode T: 67, Reward: -8.490
+----------------------------------------
+Evaluation at 10000 time steps
+Average total reward over 10 episodes: 2.322
+Total time passed: 0.61 minutes
+----------------------------------------
+Total T: 10170, Episode Num: 451, Episode T: 214, Reward: 100.051
+Total T: 10347, Episode Num: 452, Episode T: 177, Reward: 296.976
+Total T: 10504, Episode Num: 453, Episode T: 157, Reward: 275.971
+Total T: 10667, Episode Num: 454, Episode T: 163, Reward: 283.166
+Total T: 10933, Episode Num: 455, Episode T: 266, Reward: 151.946
+Total T: 11220, Episode Num: 456, Episode T: 287, Reward: 411.035
+Total T: 11414, Episode Num: 457, Episode T: 194, Reward: 112.157
+Total T: 11573, Episode Num: 458, Episode T: 159, Reward: 281.241
+Total T: 11721, Episode Num: 459, Episode T: 148, Reward: 270.454
+Total T: 11997, Episode Num: 460, Episode T: 276, Reward: 408.021
+Total T: 12155, Episode Num: 461, Episode T: 158, Reward: 288.106
+Total T: 12439, Episode Num: 462, Episode T: 284, Reward: 442.021
+Total T: 12739, Episode Num: 463, Episode T: 300, Reward: 475.063
+Total T: 12963, Episode Num: 464, Episode T: 224, Reward: 395.919
+Total T: 13161, Episode Num: 465, Episode T: 198, Reward: 401.972
+Total T: 13332, Episode Num: 466, Episode T: 171, Reward: 363.516
+Total T: 13534, Episode Num: 467, Episode T: 202, Reward: 403.519
+Total T: 13724, Episode Num: 468, Episode T: 190, Reward: 426.286
+Total T: 13867, Episode Num: 469, Episode T: 143, Reward: 301.299
+Total T: 13936, Episode Num: 470, Episode T: 69, Reward: 34.187
+Total T: 14106, Episode Num: 471, Episode T: 170, Reward: 322.984
+Total T: 14239, Episode Num: 472, Episode T: 133, Reward: 264.861
+Total T: 14392, Episode Num: 473, Episode T: 153, Reward: 282.304
+Total T: 14572, Episode Num: 474, Episode T: 180, Reward: 372.214
+Total T: 14787, Episode Num: 475, Episode T: 215, Reward: 452.406
+Total T: 14950, Episode Num: 476, Episode T: 163, Reward: 326.309
+----------------------------------------
+Evaluation at 15000 time steps
+Average total reward over 10 episodes: 347.158
+Total time passed: 6.37 minutes
+----------------------------------------
+Total T: 15125, Episode Num: 477, Episode T: 175, Reward: 345.040
+Total T: 15556, Episode Num: 478, Episode T: 431, Reward: 563.525
+Total T: 15639, Episode Num: 479, Episode T: 83, Reward: 177.116
+Total T: 15751, Episode Num: 480, Episode T: 112, Reward: 65.467
+Total T: 15952, Episode Num: 481, Episode T: 201, Reward: 15.491
+Total T: 16122, Episode Num: 482, Episode T: 170, Reward: 303.434
+Total T: 16247, Episode Num: 483, Episode T: 125, Reward: 215.102
+Total T: 16324, Episode Num: 484, Episode T: 77, Reward: 68.963
+Total T: 16348, Episode Num: 485, Episode T: 24, Reward: -6.100
+Total T: 16478, Episode Num: 486, Episode T: 130, Reward: 80.835
+Total T: 16601, Episode Num: 487, Episode T: 123, Reward: 61.083
+Total T: 16718, Episode Num: 488, Episode T: 117, Reward: 213.944
+Total T: 16833, Episode Num: 489, Episode T: 115, Reward: 184.375
+Total T: 17227, Episode Num: 490, Episode T: 394, Reward: 660.415
+Total T: 17334, Episode Num: 491, Episode T: 107, Reward: 175.531
+Total T: 17505, Episode Num: 492, Episode T: 171, Reward: 379.217
+Total T: 18263, Episode Num: 493, Episode T: 758, Reward: 910.701
+Total T: 18395, Episode Num: 494, Episode T: 132, Reward: 61.142
+Total T: 18497, Episode Num: 495, Episode T: 102, Reward: 152.958
+Total T: 18603, Episode Num: 496, Episode T: 106, Reward: 170.143
+Total T: 18736, Episode Num: 497, Episode T: 133, Reward: 274.384
+Total T: 18869, Episode Num: 498, Episode T: 133, Reward: 341.595
+Total T: 18980, Episode Num: 499, Episode T: 111, Reward: 270.894
+Total T: 19044, Episode Num: 500, Episode T: 64, Reward: 119.222
+Total T: 19162, Episode Num: 501, Episode T: 118, Reward: 249.822
+Total T: 19299, Episode Num: 502, Episode T: 137, Reward: 359.722
+Total T: 19356, Episode Num: 503, Episode T: 57, Reward: 110.230
+Total T: 19437, Episode Num: 504, Episode T: 81, Reward: 189.853
+Total T: 19552, Episode Num: 505, Episode T: 115, Reward: 215.705
+Total T: 19626, Episode Num: 506, Episode T: 74, Reward: 164.413
+Total T: 19693, Episode Num: 507, Episode T: 67, Reward: 143.089
+Total T: 19849, Episode Num: 508, Episode T: 156, Reward: 345.417
+Total T: 19984, Episode Num: 509, Episode T: 135, Reward: 349.569
+----------------------------------------
+Evaluation at 20000 time steps
+Average total reward over 10 episodes: 261.026
+Total time passed: 12.23 minutes
+----------------------------------------
+Total T: 20098, Episode Num: 510, Episode T: 114, Reward: 254.563
+Total T: 20179, Episode Num: 511, Episode T: 81, Reward: 183.906
+Total T: 20244, Episode Num: 512, Episode T: 65, Reward: 124.880
+Total T: 20336, Episode Num: 513, Episode T: 92, Reward: 202.957
+Total T: 20467, Episode Num: 514, Episode T: 131, Reward: 299.177
+Total T: 20554, Episode Num: 515, Episode T: 87, Reward: 167.552
+Total T: 20658, Episode Num: 516, Episode T: 104, Reward: 235.488
+Total T: 20747, Episode Num: 517, Episode T: 89, Reward: 166.667
+Total T: 20840, Episode Num: 518, Episode T: 93, Reward: 205.176
+Total T: 20930, Episode Num: 519, Episode T: 90, Reward: 177.876
+Total T: 21032, Episode Num: 520, Episode T: 102, Reward: 221.412
+Total T: 21150, Episode Num: 521, Episode T: 118, Reward: 269.079
+Total T: 21263, Episode Num: 522, Episode T: 113, Reward: 239.881
+Total T: 21391, Episode Num: 523, Episode T: 128, Reward: 280.022
+Total T: 21568, Episode Num: 524, Episode T: 177, Reward: 439.151
+Total T: 21673, Episode Num: 525, Episode T: 105, Reward: 221.323
+Total T: 21809, Episode Num: 526, Episode T: 136, Reward: 291.197
+Total T: 21964, Episode Num: 527, Episode T: 155, Reward: 334.996
+Total T: 22060, Episode Num: 528, Episode T: 96, Reward: 206.954
+Total T: 22185, Episode Num: 529, Episode T: 125, Reward: 286.559
+Total T: 22303, Episode Num: 530, Episode T: 118, Reward: 272.189
+Total T: 22429, Episode Num: 531, Episode T: 126, Reward: 246.125
+Total T: 22502, Episode Num: 532, Episode T: 73, Reward: 138.690
+Total T: 22607, Episode Num: 533, Episode T: 105, Reward: 225.533
+Total T: 22721, Episode Num: 534, Episode T: 114, Reward: 225.503
+Total T: 22896, Episode Num: 535, Episode T: 175, Reward: 308.616
+Total T: 23038, Episode Num: 536, Episode T: 142, Reward: 288.522
+Total T: 23288, Episode Num: 537, Episode T: 250, Reward: 449.792
+Total T: 23521, Episode Num: 538, Episode T: 233, Reward: 501.004
+Total T: 23636, Episode Num: 539, Episode T: 115, Reward: 211.979
+Total T: 23859, Episode Num: 540, Episode T: 223, Reward: 426.260
+Total T: 24110, Episode Num: 541, Episode T: 251, Reward: 472.143
+Total T: 24306, Episode Num: 542, Episode T: 196, Reward: 380.642
+Total T: 24507, Episode Num: 543, Episode T: 201, Reward: 383.422
+Total T: 24710, Episode Num: 544, Episode T: 203, Reward: 395.303
+Total T: 24906, Episode Num: 545, Episode T: 196, Reward: 407.995
+----------------------------------------
+Evaluation at 25000 time steps
+Average total reward over 10 episodes: 438.911
+Total time passed: 18.06 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 25115, Episode Num: 546, Episode T: 209, Reward: 416.609
+Total T: 25265, Episode Num: 547, Episode T: 150, Reward: 325.479
+Total T: 25335, Episode Num: 548, Episode T: 70, Reward: 118.288
+Total T: 25455, Episode Num: 549, Episode T: 120, Reward: 231.713
+Total T: 25521, Episode Num: 550, Episode T: 66, Reward: 119.690
+Total T: 25648, Episode Num: 551, Episode T: 127, Reward: 243.968
+Total T: 25800, Episode Num: 552, Episode T: 152, Reward: 273.375
+Total T: 25919, Episode Num: 553, Episode T: 119, Reward: 228.734
+Total T: 26029, Episode Num: 554, Episode T: 110, Reward: 198.347
+Total T: 26160, Episode Num: 555, Episode T: 131, Reward: 265.264
+Total T: 26282, Episode Num: 556, Episode T: 122, Reward: 95.565
+Total T: 26446, Episode Num: 557, Episode T: 164, Reward: 285.081
+Total T: 26597, Episode Num: 558, Episode T: 151, Reward: 269.990
+Total T: 26813, Episode Num: 559, Episode T: 216, Reward: 36.368
+Total T: 26941, Episode Num: 560, Episode T: 128, Reward: 191.086
+Total T: 27040, Episode Num: 561, Episode T: 99, Reward: 170.831
+Total T: 27162, Episode Num: 562, Episode T: 122, Reward: 226.891
+Total T: 27267, Episode Num: 563, Episode T: 105, Reward: 159.792
+Total T: 27385, Episode Num: 564, Episode T: 118, Reward: 242.917
+Total T: 27451, Episode Num: 565, Episode T: 66, Reward: 123.196
+Total T: 27607, Episode Num: 566, Episode T: 156, Reward: 275.673
+Total T: 27771, Episode Num: 567, Episode T: 164, Reward: 321.209
+Total T: 27899, Episode Num: 568, Episode T: 128, Reward: 298.126
+Total T: 27973, Episode Num: 569, Episode T: 74, Reward: 143.024
+Total T: 28123, Episode Num: 570, Episode T: 150, Reward: 407.038
+Total T: 28204, Episode Num: 571, Episode T: 81, Reward: 153.562
+Total T: 28334, Episode Num: 572, Episode T: 130, Reward: 312.319
+Total T: 28466, Episode Num: 573, Episode T: 132, Reward: 310.173
+Total T: 28582, Episode Num: 574, Episode T: 116, Reward: 265.813
+Total T: 28661, Episode Num: 575, Episode T: 79, Reward: 149.985
+Total T: 28777, Episode Num: 576, Episode T: 116, Reward: 245.185
+Total T: 28902, Episode Num: 577, Episode T: 125, Reward: 329.181
+Total T: 28976, Episode Num: 578, Episode T: 74, Reward: 140.462
+Total T: 29092, Episode Num: 579, Episode T: 116, Reward: 249.558
+Total T: 29236, Episode Num: 580, Episode T: 144, Reward: 328.410
+Total T: 29353, Episode Num: 581, Episode T: 117, Reward: 254.827
+Total T: 29469, Episode Num: 582, Episode T: 116, Reward: 261.464
+Total T: 29614, Episode Num: 583, Episode T: 145, Reward: 378.543
+Total T: 29703, Episode Num: 584, Episode T: 89, Reward: 164.617
+Total T: 29809, Episode Num: 585, Episode T: 106, Reward: 234.828
+Total T: 29898, Episode Num: 586, Episode T: 89, Reward: 160.115
+----------------------------------------
+Evaluation at 30000 time steps
+Average total reward over 10 episodes: 360.803
+Total time passed: 42.0 minutes
+----------------------------------------
+Total T: 30054, Episode Num: 587, Episode T: 156, Reward: 369.694
+Total T: 30202, Episode Num: 588, Episode T: 148, Reward: 369.949
+Total T: 30350, Episode Num: 589, Episode T: 148, Reward: 347.918
+Total T: 30729, Episode Num: 590, Episode T: 379, Reward: 560.791
+Total T: 30951, Episode Num: 591, Episode T: 222, Reward: 387.235
+Total T: 31141, Episode Num: 592, Episode T: 190, Reward: 397.754
+Total T: 31289, Episode Num: 593, Episode T: 148, Reward: 368.105
+Total T: 31461, Episode Num: 594, Episode T: 172, Reward: 341.526
+Total T: 31610, Episode Num: 595, Episode T: 149, Reward: 383.148
+Total T: 31964, Episode Num: 596, Episode T: 354, Reward: 553.036
+Total T: 32125, Episode Num: 597, Episode T: 161, Reward: 354.322
+Total T: 32341, Episode Num: 598, Episode T: 216, Reward: 482.430
+Total T: 32452, Episode Num: 599, Episode T: 111, Reward: 171.149
+Total T: 32543, Episode Num: 600, Episode T: 91, Reward: 113.668
+Total T: 32709, Episode Num: 601, Episode T: 166, Reward: 345.473
+Total T: 32791, Episode Num: 602, Episode T: 82, Reward: 115.875
+Total T: 32959, Episode Num: 603, Episode T: 168, Reward: 429.889
+Total T: 33035, Episode Num: 604, Episode T: 76, Reward: 120.660
+Total T: 33157, Episode Num: 605, Episode T: 122, Reward: 262.696
+Total T: 33274, Episode Num: 606, Episode T: 117, Reward: 267.608
+Total T: 33350, Episode Num: 607, Episode T: 76, Reward: 110.863
+Total T: 33440, Episode Num: 608, Episode T: 90, Reward: 134.843
+Total T: 33778, Episode Num: 609, Episode T: 338, Reward: 793.828
+Total T: 33844, Episode Num: 610, Episode T: 66, Reward: 99.133
+Total T: 34266, Episode Num: 611, Episode T: 422, Reward: 916.375
+Total T: 34436, Episode Num: 612, Episode T: 170, Reward: 437.382
+----------------------------------------
+Evaluation at 35000 time steps
+Average total reward over 10 episodes: 823.171
+Total time passed: 47.86 minutes
+----------------------------------------
+Total T: 35322, Episode Num: 613, Episode T: 886, Reward: 1552.300
+Total T: 35759, Episode Num: 614, Episode T: 437, Reward: 885.313
+Total T: 36759, Episode Num: 615, Episode T: 1000, Reward: 2250.998
+Total T: 37030, Episode Num: 616, Episode T: 271, Reward: 593.635
+Total T: 37326, Episode Num: 617, Episode T: 296, Reward: 688.292
+Total T: 37404, Episode Num: 618, Episode T: 78, Reward: 166.960
+Total T: 37783, Episode Num: 619, Episode T: 379, Reward: 900.864
+Total T: 38101, Episode Num: 620, Episode T: 318, Reward: 813.114
+Total T: 38856, Episode Num: 621, Episode T: 755, Reward: 1792.695
+Total T: 39269, Episode Num: 622, Episode T: 413, Reward: 1004.798
+Total T: 39607, Episode Num: 623, Episode T: 338, Reward: 843.369
+----------------------------------------
+Evaluation at 40000 time steps
+Average total reward over 10 episodes: 804.928
+Total time passed: 53.69 minutes
+----------------------------------------
+Total T: 40596, Episode Num: 624, Episode T: 989, Reward: 2287.566
+Total T: 40996, Episode Num: 625, Episode T: 400, Reward: 1127.712
+Total T: 41328, Episode Num: 626, Episode T: 332, Reward: 947.270
+Total T: 41624, Episode Num: 627, Episode T: 296, Reward: 562.815
+Total T: 42163, Episode Num: 628, Episode T: 539, Reward: 1461.859
+Total T: 42293, Episode Num: 629, Episode T: 130, Reward: 342.552
+Total T: 42525, Episode Num: 630, Episode T: 232, Reward: 685.289
+Total T: 42645, Episode Num: 631, Episode T: 120, Reward: 239.642
+Total T: 42768, Episode Num: 632, Episode T: 123, Reward: 307.503
+Total T: 43181, Episode Num: 633, Episode T: 413, Reward: 1173.848
+Total T: 43899, Episode Num: 634, Episode T: 718, Reward: 2140.484
+Total T: 44286, Episode Num: 635, Episode T: 387, Reward: 1053.303
+Total T: 44533, Episode Num: 636, Episode T: 247, Reward: 690.095
+----------------------------------------
+Evaluation at 45000 time steps
+Average total reward over 10 episodes: 735.037
+Total time passed: 59.56 minutes
+----------------------------------------
+Total T: 45153, Episode Num: 637, Episode T: 620, Reward: 1707.762
+Total T: 45332, Episode Num: 638, Episode T: 179, Reward: 436.998
+Total T: 45584, Episode Num: 639, Episode T: 252, Reward: 677.060
+Total T: 46389, Episode Num: 640, Episode T: 805, Reward: 2337.435
+Total T: 46660, Episode Num: 641, Episode T: 271, Reward: 684.320
+Total T: 47278, Episode Num: 642, Episode T: 618, Reward: 1701.737
+Total T: 48278, Episode Num: 643, Episode T: 1000, Reward: 2833.062
+Total T: 48361, Episode Num: 644, Episode T: 83, Reward: 148.597
+Total T: 48439, Episode Num: 645, Episode T: 78, Reward: 132.593
+Total T: 48778, Episode Num: 646, Episode T: 339, Reward: 872.660
+Total T: 49154, Episode Num: 647, Episode T: 376, Reward: 1073.069
+Total T: 49758, Episode Num: 648, Episode T: 604, Reward: 1762.167
+Total T: 49979, Episode Num: 649, Episode T: 221, Reward: 620.013
+----------------------------------------
+Evaluation at 50000 time steps
+Average total reward over 10 episodes: 143.934
+Total time passed: 65.39 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 50234, Episode Num: 650, Episode T: 255, Reward: 700.263
+Total T: 51107, Episode Num: 651, Episode T: 873, Reward: 2561.940
+Total T: 51629, Episode Num: 652, Episode T: 522, Reward: 1602.730
+Total T: 52551, Episode Num: 653, Episode T: 922, Reward: 2679.287
+Total T: 53011, Episode Num: 654, Episode T: 460, Reward: 1221.900
+Total T: 53503, Episode Num: 655, Episode T: 492, Reward: 1415.248
+Total T: 54185, Episode Num: 656, Episode T: 682, Reward: 1980.499
+Total T: 54444, Episode Num: 657, Episode T: 259, Reward: 708.995
+----------------------------------------
+Evaluation at 55000 time steps
+Average total reward over 10 episodes: 1811.006
+Total time passed: 118.72 minutes
+----------------------------------------
+Total T: 55172, Episode Num: 658, Episode T: 728, Reward: 2303.795
+Total T: 55420, Episode Num: 659, Episode T: 248, Reward: 694.185
+Total T: 55759, Episode Num: 660, Episode T: 339, Reward: 1080.265
+Total T: 55942, Episode Num: 661, Episode T: 183, Reward: 471.849
+Total T: 56209, Episode Num: 662, Episode T: 267, Reward: 819.494
+Total T: 56458, Episode Num: 663, Episode T: 249, Reward: 756.458
+Total T: 56823, Episode Num: 664, Episode T: 365, Reward: 1172.424
+Total T: 57093, Episode Num: 665, Episode T: 270, Reward: 761.683
+Total T: 57341, Episode Num: 666, Episode T: 248, Reward: 740.743
+Total T: 57515, Episode Num: 667, Episode T: 174, Reward: 468.136
+Total T: 58328, Episode Num: 668, Episode T: 813, Reward: 2611.181
+Total T: 58752, Episode Num: 669, Episode T: 424, Reward: 1339.687
+Total T: 58829, Episode Num: 670, Episode T: 77, Reward: 144.105
+Total T: 59591, Episode Num: 671, Episode T: 762, Reward: 2421.411
+----------------------------------------
+Evaluation at 60000 time steps
+Average total reward over 10 episodes: 2887.532
+Total time passed: 124.69 minutes
+----------------------------------------
+Total T: 60020, Episode Num: 672, Episode T: 429, Reward: 1384.017
+Total T: 61020, Episode Num: 673, Episode T: 1000, Reward: 3307.291
+Total T: 61366, Episode Num: 674, Episode T: 346, Reward: 1104.354
+Total T: 61453, Episode Num: 675, Episode T: 87, Reward: 175.076
+Total T: 61522, Episode Num: 676, Episode T: 69, Reward: 111.623
+Total T: 61629, Episode Num: 677, Episode T: 107, Reward: 215.402
+Total T: 62227, Episode Num: 678, Episode T: 598, Reward: 2008.136
+Total T: 62958, Episode Num: 679, Episode T: 731, Reward: 2430.258
+Total T: 63958, Episode Num: 680, Episode T: 1000, Reward: 3539.727
+Total T: 64582, Episode Num: 681, Episode T: 624, Reward: 2136.488
+----------------------------------------
+Evaluation at 65000 time steps
+Average total reward over 10 episodes: 1012.882
+Total time passed: 130.39 minutes
+----------------------------------------
+Total T: 65040, Episode Num: 682, Episode T: 458, Reward: 1569.098
+Total T: 65399, Episode Num: 683, Episode T: 359, Reward: 1238.832
+Total T: 65858, Episode Num: 684, Episode T: 459, Reward: 1569.692
+Total T: 66141, Episode Num: 685, Episode T: 283, Reward: 874.758
+Total T: 66491, Episode Num: 686, Episode T: 350, Reward: 1145.033
+Total T: 67333, Episode Num: 687, Episode T: 842, Reward: 3173.556
+Total T: 68229, Episode Num: 688, Episode T: 896, Reward: 3397.193
+Total T: 68700, Episode Num: 689, Episode T: 471, Reward: 1630.150
+Total T: 69193, Episode Num: 690, Episode T: 493, Reward: 1769.619
+Total T: 69266, Episode Num: 691, Episode T: 73, Reward: 142.079
+Total T: 69454, Episode Num: 692, Episode T: 188, Reward: 487.468
+Total T: 69554, Episode Num: 693, Episode T: 100, Reward: 209.754
+Total T: 69632, Episode Num: 694, Episode T: 78, Reward: 145.994
+Total T: 69965, Episode Num: 695, Episode T: 333, Reward: 1009.856
+----------------------------------------
+Evaluation at 70000 time steps
+Average total reward over 10 episodes: 130.583
+Total time passed: 136.26 minutes
+----------------------------------------
+Total T: 70180, Episode Num: 696, Episode T: 215, Reward: 561.405
+Total T: 70425, Episode Num: 697, Episode T: 245, Reward: 667.453
+Total T: 70686, Episode Num: 698, Episode T: 261, Reward: 911.146
+Total T: 70821, Episode Num: 699, Episode T: 135, Reward: 346.833
+Total T: 71010, Episode Num: 700, Episode T: 189, Reward: 568.705
+Total T: 71287, Episode Num: 701, Episode T: 277, Reward: 854.176
+Total T: 71826, Episode Num: 702, Episode T: 539, Reward: 2148.772
+Total T: 71957, Episode Num: 703, Episode T: 131, Reward: 343.171
+Total T: 72198, Episode Num: 704, Episode T: 241, Reward: 732.588
+Total T: 72701, Episode Num: 705, Episode T: 503, Reward: 1668.061
+Total T: 73027, Episode Num: 706, Episode T: 326, Reward: 1026.049
+Total T: 73102, Episode Num: 707, Episode T: 75, Reward: 159.822
+Total T: 73226, Episode Num: 708, Episode T: 124, Reward: 292.149
+Total T: 73347, Episode Num: 709, Episode T: 121, Reward: 263.720
+Total T: 73601, Episode Num: 710, Episode T: 254, Reward: 757.725
+Total T: 74068, Episode Num: 711, Episode T: 467, Reward: 1549.605
+Total T: 74619, Episode Num: 712, Episode T: 551, Reward: 2043.120
+----------------------------------------
+Evaluation at 75000 time steps
+Average total reward over 10 episodes: 3329.554
+Total time passed: 142.13 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 75619, Episode Num: 713, Episode T: 1000, Reward: 3689.471
+Total T: 75934, Episode Num: 714, Episode T: 315, Reward: 1003.613
+Total T: 76227, Episode Num: 715, Episode T: 293, Reward: 960.633
+Total T: 76797, Episode Num: 716, Episode T: 570, Reward: 2014.823
+Total T: 77136, Episode Num: 717, Episode T: 339, Reward: 1097.183
+Total T: 77316, Episode Num: 718, Episode T: 180, Reward: 437.092
+Total T: 78316, Episode Num: 719, Episode T: 1000, Reward: 3558.415
+Total T: 79316, Episode Num: 720, Episode T: 1000, Reward: 3729.991
+Total T: 79376, Episode Num: 721, Episode T: 60, Reward: 73.414
+----------------------------------------
+Evaluation at 80000 time steps
+Average total reward over 10 episodes: 3705.560
+Total time passed: 224.87 minutes
+----------------------------------------
+Total T: 80219, Episode Num: 722, Episode T: 843, Reward: 3163.122
+Total T: 81219, Episode Num: 723, Episode T: 1000, Reward: 3940.381
+Total T: 81323, Episode Num: 724, Episode T: 104, Reward: 204.376
+Total T: 81563, Episode Num: 725, Episode T: 240, Reward: 701.370
+Total T: 82350, Episode Num: 726, Episode T: 787, Reward: 3123.702
+Total T: 83350, Episode Num: 727, Episode T: 1000, Reward: 4121.328
+Total T: 84350, Episode Num: 728, Episode T: 1000, Reward: 4182.455
+----------------------------------------
+Evaluation at 85000 time steps
+Average total reward over 10 episodes: 3541.586
+Total time passed: 230.89 minutes
+----------------------------------------
+Total T: 85350, Episode Num: 729, Episode T: 1000, Reward: 4316.880
+Total T: 86350, Episode Num: 730, Episode T: 1000, Reward: 4300.394
+Total T: 86853, Episode Num: 731, Episode T: 503, Reward: 2102.956
+Total T: 87135, Episode Num: 732, Episode T: 282, Reward: 949.222
+Total T: 87611, Episode Num: 733, Episode T: 476, Reward: 1870.804
+Total T: 87978, Episode Num: 734, Episode T: 367, Reward: 1321.143
+Total T: 88193, Episode Num: 735, Episode T: 215, Reward: 629.688
+Total T: 88281, Episode Num: 736, Episode T: 88, Reward: 159.917
+Total T: 88918, Episode Num: 737, Episode T: 637, Reward: 2764.588
+Total T: 89262, Episode Num: 738, Episode T: 344, Reward: 1214.620
+Total T: 89722, Episode Num: 739, Episode T: 460, Reward: 1668.934
+----------------------------------------
+Evaluation at 90000 time steps
+Average total reward over 10 episodes: 1864.855
+Total time passed: 236.97 minutes
+----------------------------------------
+Total T: 90377, Episode Num: 740, Episode T: 655, Reward: 2515.749
+Total T: 91262, Episode Num: 741, Episode T: 885, Reward: 3687.956
+Total T: 91324, Episode Num: 742, Episode T: 62, Reward: 110.889
+Total T: 91394, Episode Num: 743, Episode T: 70, Reward: 137.052
+Total T: 91466, Episode Num: 744, Episode T: 72, Reward: 125.290
+Total T: 91533, Episode Num: 745, Episode T: 67, Reward: 103.200
+Total T: 91607, Episode Num: 746, Episode T: 74, Reward: 144.555
+Total T: 92249, Episode Num: 747, Episode T: 642, Reward: 2752.600
+Total T: 92333, Episode Num: 748, Episode T: 84, Reward: 175.455
+Total T: 92762, Episode Num: 749, Episode T: 429, Reward: 1723.856
+Total T: 93259, Episode Num: 750, Episode T: 497, Reward: 2101.536
+Total T: 93554, Episode Num: 751, Episode T: 295, Reward: 1086.727
+Total T: 94249, Episode Num: 752, Episode T: 695, Reward: 3048.214
+----------------------------------------
+Evaluation at 95000 time steps
+Average total reward over 10 episodes: 2454.755
+Total time passed: 243.03 minutes
+----------------------------------------
+Total T: 95051, Episode Num: 753, Episode T: 802, Reward: 3487.766
+Total T: 95223, Episode Num: 754, Episode T: 172, Reward: 529.800
+Total T: 95381, Episode Num: 755, Episode T: 158, Reward: 416.885
+Total T: 95614, Episode Num: 756, Episode T: 233, Reward: 763.726
+Total T: 95893, Episode Num: 757, Episode T: 279, Reward: 961.544
+Total T: 96211, Episode Num: 758, Episode T: 318, Reward: 994.555
+Total T: 97211, Episode Num: 759, Episode T: 1000, Reward: 4347.985
+Total T: 97805, Episode Num: 760, Episode T: 594, Reward: 2396.400
+Total T: 97881, Episode Num: 761, Episode T: 76, Reward: 147.221
+Total T: 98296, Episode Num: 762, Episode T: 415, Reward: 1641.885
+Total T: 99296, Episode Num: 763, Episode T: 1000, Reward: 4519.635
+----------------------------------------
+Evaluation at 100000 time steps
+Average total reward over 10 episodes: 4283.944
+Total time passed: 249.15 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 100296, Episode Num: 764, Episode T: 1000, Reward: 4443.825
+Total T: 100454, Episode Num: 765, Episode T: 158, Reward: 415.056
+Total T: 100548, Episode Num: 766, Episode T: 94, Reward: 210.360
+Total T: 101548, Episode Num: 767, Episode T: 1000, Reward: 4578.973
+Total T: 102548, Episode Num: 768, Episode T: 1000, Reward: 4517.595
+Total T: 103042, Episode Num: 769, Episode T: 494, Reward: 2007.907
+Total T: 103684, Episode Num: 770, Episode T: 642, Reward: 2761.343
+Total T: 104152, Episode Num: 771, Episode T: 468, Reward: 1960.813
+----------------------------------------
+Evaluation at 105000 time steps
+Average total reward over 10 episodes: 3857.048
+Total time passed: 362.29 minutes
+----------------------------------------
+Total T: 105152, Episode Num: 772, Episode T: 1000, Reward: 4672.441
+Total T: 105439, Episode Num: 773, Episode T: 287, Reward: 1009.372
+Total T: 106055, Episode Num: 774, Episode T: 616, Reward: 2553.111
+Total T: 107055, Episode Num: 775, Episode T: 1000, Reward: 4652.132
+Total T: 108055, Episode Num: 776, Episode T: 1000, Reward: 4682.714
+Total T: 108985, Episode Num: 777, Episode T: 930, Reward: 4451.281
+Total T: 109985, Episode Num: 778, Episode T: 1000, Reward: 4774.484
+----------------------------------------
+Evaluation at 110000 time steps
+Average total reward over 10 episodes: 4380.009
+Total time passed: 368.16 minutes
+----------------------------------------
+Total T: 110653, Episode Num: 779, Episode T: 668, Reward: 2959.443
+Total T: 111653, Episode Num: 780, Episode T: 1000, Reward: 4766.741
+Total T: 112021, Episode Num: 781, Episode T: 368, Reward: 1324.925
+Total T: 113021, Episode Num: 782, Episode T: 1000, Reward: 4730.364
+Total T: 114021, Episode Num: 783, Episode T: 1000, Reward: 4820.994
+Total T: 114394, Episode Num: 784, Episode T: 373, Reward: 1453.499
+----------------------------------------
+Evaluation at 115000 time steps
+Average total reward over 10 episodes: 4252.959
+Total time passed: 373.88 minutes
+----------------------------------------
+Total T: 115394, Episode Num: 785, Episode T: 1000, Reward: 4872.974
+Total T: 116394, Episode Num: 786, Episode T: 1000, Reward: 4695.212
+Total T: 117394, Episode Num: 787, Episode T: 1000, Reward: 4766.054
+Total T: 118394, Episode Num: 788, Episode T: 1000, Reward: 4819.373
+Total T: 118584, Episode Num: 789, Episode T: 190, Reward: 590.397
+Total T: 119567, Episode Num: 790, Episode T: 983, Reward: 4516.321
+----------------------------------------
+Evaluation at 120000 time steps
+Average total reward over 10 episodes: 2148.162
+Total time passed: 379.57 minutes
+----------------------------------------
+Total T: 120015, Episode Num: 791, Episode T: 448, Reward: 1921.030
+Total T: 121015, Episode Num: 792, Episode T: 1000, Reward: 4784.215
+Total T: 122015, Episode Num: 793, Episode T: 1000, Reward: 4865.405
+Total T: 123015, Episode Num: 794, Episode T: 1000, Reward: 5026.066
+Total T: 124015, Episode Num: 795, Episode T: 1000, Reward: 5010.272
+----------------------------------------
+Evaluation at 125000 time steps
+Average total reward over 10 episodes: 4966.840
+Total time passed: 385.29 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 125015, Episode Num: 796, Episode T: 1000, Reward: 4883.685
+Total T: 126015, Episode Num: 797, Episode T: 1000, Reward: 4872.514
+Total T: 126211, Episode Num: 798, Episode T: 196, Reward: 512.703
+Total T: 127211, Episode Num: 799, Episode T: 1000, Reward: 4993.838
+Total T: 127957, Episode Num: 800, Episode T: 746, Reward: 3259.968
+Total T: 128957, Episode Num: 801, Episode T: 1000, Reward: 4897.464
+Total T: 129957, Episode Num: 802, Episode T: 1000, Reward: 4888.846
+----------------------------------------
+Evaluation at 130000 time steps
+Average total reward over 10 episodes: 5056.897
+Total time passed: 527.2 minutes
+----------------------------------------
+Total T: 130957, Episode Num: 803, Episode T: 1000, Reward: 4997.143
+Total T: 131163, Episode Num: 804, Episode T: 206, Reward: 688.824
+Total T: 132163, Episode Num: 805, Episode T: 1000, Reward: 4876.645
+Total T: 133163, Episode Num: 806, Episode T: 1000, Reward: 4866.406
+Total T: 134163, Episode Num: 807, Episode T: 1000, Reward: 4813.631
+----------------------------------------
+Evaluation at 135000 time steps
+Average total reward over 10 episodes: 5233.381
+Total time passed: 532.94 minutes
+----------------------------------------
+Total T: 135163, Episode Num: 808, Episode T: 1000, Reward: 4961.332
+Total T: 135542, Episode Num: 809, Episode T: 379, Reward: 1542.674
+Total T: 136542, Episode Num: 810, Episode T: 1000, Reward: 4690.106
+Total T: 137542, Episode Num: 811, Episode T: 1000, Reward: 4768.801
+Total T: 138542, Episode Num: 812, Episode T: 1000, Reward: 5075.874
+Total T: 139542, Episode Num: 813, Episode T: 1000, Reward: 4905.947
+----------------------------------------
+Evaluation at 140000 time steps
+Average total reward over 10 episodes: 5107.674
+Total time passed: 538.66 minutes
+----------------------------------------
+Total T: 140542, Episode Num: 814, Episode T: 1000, Reward: 4802.141
+Total T: 141542, Episode Num: 815, Episode T: 1000, Reward: 4882.016
+Total T: 141606, Episode Num: 816, Episode T: 64, Reward: 88.802
+Total T: 141699, Episode Num: 817, Episode T: 93, Reward: 195.403
+Total T: 142699, Episode Num: 818, Episode T: 1000, Reward: 4923.123
+Total T: 143699, Episode Num: 819, Episode T: 1000, Reward: 5003.565
+Total T: 143956, Episode Num: 820, Episode T: 257, Reward: 921.329
+Total T: 144956, Episode Num: 821, Episode T: 1000, Reward: 4864.688
+----------------------------------------
+Evaluation at 145000 time steps
+Average total reward over 10 episodes: 2836.903
+Total time passed: 544.33 minutes
+----------------------------------------
+Total T: 145956, Episode Num: 822, Episode T: 1000, Reward: 4951.652
+Total T: 146114, Episode Num: 823, Episode T: 158, Reward: 465.941
+Total T: 147114, Episode Num: 824, Episode T: 1000, Reward: 4917.649
+Total T: 147665, Episode Num: 825, Episode T: 551, Reward: 2493.832
+Total T: 147775, Episode Num: 826, Episode T: 110, Reward: 302.604
+Total T: 148763, Episode Num: 827, Episode T: 988, Reward: 4795.269
+Total T: 149763, Episode Num: 828, Episode T: 1000, Reward: 4861.227
+Total T: 149905, Episode Num: 829, Episode T: 142, Reward: 386.817
+----------------------------------------
+Evaluation at 150000 time steps
+Average total reward over 10 episodes: 3520.342
+Total time passed: 550.01 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 150043, Episode Num: 830, Episode T: 138, Reward: 389.634
+Total T: 151043, Episode Num: 831, Episode T: 1000, Reward: 4831.846
+Total T: 152043, Episode Num: 832, Episode T: 1000, Reward: 4918.249
+Total T: 153043, Episode Num: 833, Episode T: 1000, Reward: 4820.047
+Total T: 154043, Episode Num: 834, Episode T: 1000, Reward: 4705.947
+----------------------------------------
+Evaluation at 155000 time steps
+Average total reward over 10 episodes: 5096.883
+Total time passed: 720.48 minutes
+----------------------------------------
+Total T: 155043, Episode Num: 835, Episode T: 1000, Reward: 4834.309
+Total T: 156043, Episode Num: 836, Episode T: 1000, Reward: 4928.608
+Total T: 157043, Episode Num: 837, Episode T: 1000, Reward: 4955.744
+Total T: 157293, Episode Num: 838, Episode T: 250, Reward: 807.581
+Total T: 158293, Episode Num: 839, Episode T: 1000, Reward: 4747.659
+Total T: 159293, Episode Num: 840, Episode T: 1000, Reward: 4824.770
+Total T: 159585, Episode Num: 841, Episode T: 292, Reward: 1087.397
+Total T: 159822, Episode Num: 842, Episode T: 237, Reward: 814.794
+----------------------------------------
+Evaluation at 160000 time steps
+Average total reward over 10 episodes: 1294.938
+Total time passed: 726.13 minutes
+----------------------------------------
+Total T: 160544, Episode Num: 843, Episode T: 722, Reward: 3409.154
+Total T: 160914, Episode Num: 844, Episode T: 370, Reward: 1615.865
+Total T: 161100, Episode Num: 845, Episode T: 186, Reward: 577.590
+Total T: 162100, Episode Num: 846, Episode T: 1000, Reward: 4976.096
+Total T: 163100, Episode Num: 847, Episode T: 1000, Reward: 4826.765
+Total T: 164100, Episode Num: 848, Episode T: 1000, Reward: 5101.783
+----------------------------------------
+Evaluation at 165000 time steps
+Average total reward over 10 episodes: 3378.246
+Total time passed: 731.83 minutes
+----------------------------------------
+Total T: 165100, Episode Num: 849, Episode T: 1000, Reward: 4986.424
+Total T: 165168, Episode Num: 850, Episode T: 68, Reward: 133.884
+Total T: 166168, Episode Num: 851, Episode T: 1000, Reward: 5043.808
+Total T: 167168, Episode Num: 852, Episode T: 1000, Reward: 4916.111
+Total T: 167469, Episode Num: 853, Episode T: 301, Reward: 1088.648
+Total T: 168469, Episode Num: 854, Episode T: 1000, Reward: 5031.072
+Total T: 169469, Episode Num: 855, Episode T: 1000, Reward: 4872.112
+----------------------------------------
+Evaluation at 170000 time steps
+Average total reward over 10 episodes: 5177.511
+Total time passed: 737.56 minutes
+----------------------------------------
+Total T: 170469, Episode Num: 856, Episode T: 1000, Reward: 5076.694
+Total T: 170729, Episode Num: 857, Episode T: 260, Reward: 920.028
+Total T: 171729, Episode Num: 858, Episode T: 1000, Reward: 4921.099
+Total T: 172729, Episode Num: 859, Episode T: 1000, Reward: 5002.818
+Total T: 173729, Episode Num: 860, Episode T: 1000, Reward: 5062.779
+Total T: 174729, Episode Num: 861, Episode T: 1000, Reward: 5061.739
+----------------------------------------
+Evaluation at 175000 time steps
+Average total reward over 10 episodes: 4857.406
+Total time passed: 743.26 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 175729, Episode Num: 862, Episode T: 1000, Reward: 5110.592
+Total T: 176729, Episode Num: 863, Episode T: 1000, Reward: 5057.235
+Total T: 176871, Episode Num: 864, Episode T: 142, Reward: 386.210
+Total T: 177871, Episode Num: 865, Episode T: 1000, Reward: 4975.074
+Total T: 178871, Episode Num: 866, Episode T: 1000, Reward: 5047.383
+Total T: 179160, Episode Num: 867, Episode T: 289, Reward: 1022.940
+Total T: 179540, Episode Num: 868, Episode T: 380, Reward: 1625.380
+----------------------------------------
+Evaluation at 180000 time steps
+Average total reward over 10 episodes: 4780.510
+Total time passed: 942.28 minutes
+----------------------------------------
+Total T: 180540, Episode Num: 869, Episode T: 1000, Reward: 5024.008
+Total T: 180784, Episode Num: 870, Episode T: 244, Reward: 867.256
+Total T: 181784, Episode Num: 871, Episode T: 1000, Reward: 5028.967
+Total T: 182784, Episode Num: 872, Episode T: 1000, Reward: 5047.305
+Total T: 183784, Episode Num: 873, Episode T: 1000, Reward: 5059.843
+Total T: 184784, Episode Num: 874, Episode T: 1000, Reward: 5024.907
+----------------------------------------
+Evaluation at 185000 time steps
+Average total reward over 10 episodes: 5138.180
+Total time passed: 948.01 minutes
+----------------------------------------
+Total T: 185646, Episode Num: 875, Episode T: 862, Reward: 4224.324
+Total T: 186646, Episode Num: 876, Episode T: 1000, Reward: 4894.186
+Total T: 187646, Episode Num: 877, Episode T: 1000, Reward: 5104.463
+Total T: 188646, Episode Num: 878, Episode T: 1000, Reward: 5067.242
+Total T: 189646, Episode Num: 879, Episode T: 1000, Reward: 5035.553
+----------------------------------------
+Evaluation at 190000 time steps
+Average total reward over 10 episodes: 5214.133
+Total time passed: 953.7 minutes
+----------------------------------------
+Total T: 190646, Episode Num: 880, Episode T: 1000, Reward: 5127.710
+Total T: 190860, Episode Num: 881, Episode T: 214, Reward: 714.011
+Total T: 191860, Episode Num: 882, Episode T: 1000, Reward: 5203.184
+Total T: 192860, Episode Num: 883, Episode T: 1000, Reward: 5133.028
+Total T: 193860, Episode Num: 884, Episode T: 1000, Reward: 5053.115
+Total T: 194860, Episode Num: 885, Episode T: 1000, Reward: 5048.864
+----------------------------------------
+Evaluation at 195000 time steps
+Average total reward over 10 episodes: 5212.688
+Total time passed: 959.38 minutes
+----------------------------------------
+Total T: 195860, Episode Num: 886, Episode T: 1000, Reward: 5168.586
+Total T: 196026, Episode Num: 887, Episode T: 166, Reward: 543.546
+Total T: 197026, Episode Num: 888, Episode T: 1000, Reward: 4997.077
+Total T: 198026, Episode Num: 889, Episode T: 1000, Reward: 5073.371
+Total T: 199026, Episode Num: 890, Episode T: 1000, Reward: 5088.163
+----------------------------------------
+Evaluation at 200000 time steps
+Average total reward over 10 episodes: 5371.970
+Total time passed: 965.04 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 200026, Episode Num: 891, Episode T: 1000, Reward: 5101.103
+Total T: 201026, Episode Num: 892, Episode T: 1000, Reward: 5068.447
+Total T: 202026, Episode Num: 893, Episode T: 1000, Reward: 4867.600
+Total T: 203026, Episode Num: 894, Episode T: 1000, Reward: 5071.142
+Total T: 204026, Episode Num: 895, Episode T: 1000, Reward: 4970.424
+----------------------------------------
+Evaluation at 205000 time steps
+Average total reward over 10 episodes: 3730.373
+Total time passed: 1192.53 minutes
+----------------------------------------
+Total T: 205026, Episode Num: 896, Episode T: 1000, Reward: 5193.737
+Total T: 206026, Episode Num: 897, Episode T: 1000, Reward: 5197.853
+Total T: 207026, Episode Num: 898, Episode T: 1000, Reward: 5201.678
+Total T: 208026, Episode Num: 899, Episode T: 1000, Reward: 5002.623
+Total T: 209026, Episode Num: 900, Episode T: 1000, Reward: 5044.136
+Total T: 209199, Episode Num: 901, Episode T: 173, Reward: 557.076
+----------------------------------------
+Evaluation at 210000 time steps
+Average total reward over 10 episodes: 5215.498
+Total time passed: 1198.23 minutes
+----------------------------------------
+Total T: 210199, Episode Num: 902, Episode T: 1000, Reward: 5142.939
+Total T: 211199, Episode Num: 903, Episode T: 1000, Reward: 5154.666
+Total T: 211331, Episode Num: 904, Episode T: 132, Reward: 381.902
+Total T: 211489, Episode Num: 905, Episode T: 158, Reward: 522.551
+Total T: 212489, Episode Num: 906, Episode T: 1000, Reward: 4795.954
+Total T: 212799, Episode Num: 907, Episode T: 310, Reward: 1107.542
+Total T: 213799, Episode Num: 908, Episode T: 1000, Reward: 5089.562
+Total T: 214799, Episode Num: 909, Episode T: 1000, Reward: 4994.294
+----------------------------------------
+Evaluation at 215000 time steps
+Average total reward over 10 episodes: 4315.591
+Total time passed: 1203.93 minutes
+----------------------------------------
+Total T: 215242, Episode Num: 910, Episode T: 443, Reward: 1897.456
+Total T: 216242, Episode Num: 911, Episode T: 1000, Reward: 5195.729
+Total T: 217242, Episode Num: 912, Episode T: 1000, Reward: 5160.799
+Total T: 218242, Episode Num: 913, Episode T: 1000, Reward: 5193.071
+Total T: 219242, Episode Num: 914, Episode T: 1000, Reward: 5255.485
+Total T: 219548, Episode Num: 915, Episode T: 306, Reward: 1166.778
+----------------------------------------
+Evaluation at 220000 time steps
+Average total reward over 10 episodes: 5251.172
+Total time passed: 1209.7 minutes
+----------------------------------------
+Total T: 220066, Episode Num: 916, Episode T: 518, Reward: 2340.643
+Total T: 221066, Episode Num: 917, Episode T: 1000, Reward: 5167.685
+Total T: 222066, Episode Num: 918, Episode T: 1000, Reward: 5158.923
+Total T: 222194, Episode Num: 919, Episode T: 128, Reward: 379.730
+Total T: 222619, Episode Num: 920, Episode T: 425, Reward: 1758.965
+Total T: 223619, Episode Num: 921, Episode T: 1000, Reward: 5191.035
+Total T: 224619, Episode Num: 922, Episode T: 1000, Reward: 4973.876
+----------------------------------------
+Evaluation at 225000 time steps
+Average total reward over 10 episodes: 5365.099
+Total time passed: 1215.4 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 225619, Episode Num: 923, Episode T: 1000, Reward: 5170.159
+Total T: 226619, Episode Num: 924, Episode T: 1000, Reward: 5214.000
+Total T: 227619, Episode Num: 925, Episode T: 1000, Reward: 5166.974
+Total T: 228619, Episode Num: 926, Episode T: 1000, Reward: 5179.339
+Total T: 228838, Episode Num: 927, Episode T: 219, Reward: 751.401
+Total T: 229838, Episode Num: 928, Episode T: 1000, Reward: 5115.908
+----------------------------------------
+Evaluation at 230000 time steps
+Average total reward over 10 episodes: 5154.831
+Total time passed: 1471.54 minutes
+----------------------------------------
+Total T: 230005, Episode Num: 929, Episode T: 167, Reward: 556.461
+Total T: 230156, Episode Num: 930, Episode T: 151, Reward: 488.065
+Total T: 231156, Episode Num: 931, Episode T: 1000, Reward: 5253.230
+Total T: 231326, Episode Num: 932, Episode T: 170, Reward: 575.919
+Total T: 232326, Episode Num: 933, Episode T: 1000, Reward: 5239.897
+Total T: 232451, Episode Num: 934, Episode T: 125, Reward: 261.617
+Total T: 232756, Episode Num: 935, Episode T: 305, Reward: 1121.587
+Total T: 233756, Episode Num: 936, Episode T: 1000, Reward: 5114.316
+Total T: 234756, Episode Num: 937, Episode T: 1000, Reward: 5273.874
+----------------------------------------
+Evaluation at 235000 time steps
+Average total reward over 10 episodes: 5420.993
+Total time passed: 1477.24 minutes
+----------------------------------------
+Total T: 235756, Episode Num: 938, Episode T: 1000, Reward: 5282.035
+Total T: 236756, Episode Num: 939, Episode T: 1000, Reward: 5157.203
+Total T: 237756, Episode Num: 940, Episode T: 1000, Reward: 5219.537
+Total T: 238756, Episode Num: 941, Episode T: 1000, Reward: 5236.898
+Total T: 239756, Episode Num: 942, Episode T: 1000, Reward: 5261.737
+----------------------------------------
+Evaluation at 240000 time steps
+Average total reward over 10 episodes: 5448.534
+Total time passed: 1482.94 minutes
+----------------------------------------
+Total T: 240756, Episode Num: 943, Episode T: 1000, Reward: 5205.245
+Total T: 241756, Episode Num: 944, Episode T: 1000, Reward: 5111.396
+Total T: 242756, Episode Num: 945, Episode T: 1000, Reward: 5290.334
+Total T: 243756, Episode Num: 946, Episode T: 1000, Reward: 5249.758
+Total T: 244756, Episode Num: 947, Episode T: 1000, Reward: 5283.127
+----------------------------------------
+Evaluation at 245000 time steps
+Average total reward over 10 episodes: 5356.574
+Total time passed: 1488.66 minutes
+----------------------------------------
+Total T: 245756, Episode Num: 948, Episode T: 1000, Reward: 5120.113
+Total T: 246756, Episode Num: 949, Episode T: 1000, Reward: 5268.344
+Total T: 247756, Episode Num: 950, Episode T: 1000, Reward: 5341.399
+Total T: 248028, Episode Num: 951, Episode T: 272, Reward: 1037.605
+Total T: 249028, Episode Num: 952, Episode T: 1000, Reward: 5227.274
+----------------------------------------
+Evaluation at 250000 time steps
+Average total reward over 10 episodes: 5254.346
+Total time passed: 1494.35 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 250028, Episode Num: 953, Episode T: 1000, Reward: 5212.603
+Total T: 251028, Episode Num: 954, Episode T: 1000, Reward: 5142.590
+Total T: 252028, Episode Num: 955, Episode T: 1000, Reward: 5179.812
+Total T: 253028, Episode Num: 956, Episode T: 1000, Reward: 5219.216
+Total T: 254028, Episode Num: 957, Episode T: 1000, Reward: 5285.109
+----------------------------------------
+Evaluation at 255000 time steps
+Average total reward over 10 episodes: 4994.827
+Total time passed: 1779.02 minutes
+----------------------------------------
+Total T: 255028, Episode Num: 958, Episode T: 1000, Reward: 5165.314
+Total T: 256028, Episode Num: 959, Episode T: 1000, Reward: 5265.248
+Total T: 256324, Episode Num: 960, Episode T: 296, Reward: 1124.088
+Total T: 257324, Episode Num: 961, Episode T: 1000, Reward: 5299.153
+Total T: 258324, Episode Num: 962, Episode T: 1000, Reward: 5070.289
+Total T: 259324, Episode Num: 963, Episode T: 1000, Reward: 5066.905
+----------------------------------------
+Evaluation at 260000 time steps
+Average total reward over 10 episodes: 4840.235
+Total time passed: 1784.72 minutes
+----------------------------------------
+Total T: 260324, Episode Num: 964, Episode T: 1000, Reward: 4905.583
+Total T: 261324, Episode Num: 965, Episode T: 1000, Reward: 5202.454
+Total T: 262324, Episode Num: 966, Episode T: 1000, Reward: 5300.621
+Total T: 263324, Episode Num: 967, Episode T: 1000, Reward: 5303.741
+Total T: 264324, Episode Num: 968, Episode T: 1000, Reward: 5061.207
+----------------------------------------
+Evaluation at 265000 time steps
+Average total reward over 10 episodes: 4697.122
+Total time passed: 1790.4 minutes
+----------------------------------------
+Total T: 265324, Episode Num: 969, Episode T: 1000, Reward: 5273.592
+Total T: 266324, Episode Num: 970, Episode T: 1000, Reward: 5321.065
+Total T: 267104, Episode Num: 971, Episode T: 780, Reward: 3942.238
+Total T: 268104, Episode Num: 972, Episode T: 1000, Reward: 5150.335
+Total T: 268214, Episode Num: 973, Episode T: 110, Reward: 285.419
+Total T: 269214, Episode Num: 974, Episode T: 1000, Reward: 5289.416
+----------------------------------------
+Evaluation at 270000 time steps
+Average total reward over 10 episodes: 4765.879
+Total time passed: 1796.15 minutes
+----------------------------------------
+Total T: 270214, Episode Num: 975, Episode T: 1000, Reward: 5220.926
+Total T: 271214, Episode Num: 976, Episode T: 1000, Reward: 5254.870
+Total T: 272214, Episode Num: 977, Episode T: 1000, Reward: 5229.328
+Total T: 273214, Episode Num: 978, Episode T: 1000, Reward: 5151.742
+Total T: 273430, Episode Num: 979, Episode T: 216, Reward: 709.198
+Total T: 274430, Episode Num: 980, Episode T: 1000, Reward: 5229.608
+----------------------------------------
+Evaluation at 275000 time steps
+Average total reward over 10 episodes: 5476.730
+Total time passed: 1802.85 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 275430, Episode Num: 981, Episode T: 1000, Reward: 5060.673
+Total T: 276430, Episode Num: 982, Episode T: 1000, Reward: 5277.023
+Total T: 277430, Episode Num: 983, Episode T: 1000, Reward: 5145.775
+Total T: 278430, Episode Num: 984, Episode T: 1000, Reward: 5203.099
+Total T: 279430, Episode Num: 985, Episode T: 1000, Reward: 5316.651
+----------------------------------------
+Evaluation at 280000 time steps
+Average total reward over 10 episodes: 5436.362
+Total time passed: 2117.18 minutes
+----------------------------------------
+Total T: 280430, Episode Num: 986, Episode T: 1000, Reward: 5339.934
+Total T: 280644, Episode Num: 987, Episode T: 214, Reward: 765.277
+Total T: 281644, Episode Num: 988, Episode T: 1000, Reward: 5210.372
+Total T: 282644, Episode Num: 989, Episode T: 1000, Reward: 5338.585
+Total T: 283644, Episode Num: 990, Episode T: 1000, Reward: 5331.931
+Total T: 284644, Episode Num: 991, Episode T: 1000, Reward: 5270.187
+----------------------------------------
+Evaluation at 285000 time steps
+Average total reward over 10 episodes: 5454.465
+Total time passed: 2122.88 minutes
+----------------------------------------
+Total T: 285644, Episode Num: 992, Episode T: 1000, Reward: 5247.739
+Total T: 286292, Episode Num: 993, Episode T: 648, Reward: 3043.492
+Total T: 287292, Episode Num: 994, Episode T: 1000, Reward: 5160.739
+Total T: 288292, Episode Num: 995, Episode T: 1000, Reward: 5327.307
+Total T: 289292, Episode Num: 996, Episode T: 1000, Reward: 5297.432
+----------------------------------------
+Evaluation at 290000 time steps
+Average total reward over 10 episodes: 5492.323
+Total time passed: 2128.57 minutes
+----------------------------------------
+Total T: 290292, Episode Num: 997, Episode T: 1000, Reward: 5154.171
+Total T: 291292, Episode Num: 998, Episode T: 1000, Reward: 5183.220
+Total T: 292292, Episode Num: 999, Episode T: 1000, Reward: 5257.945
+Total T: 293292, Episode Num: 1000, Episode T: 1000, Reward: 5282.923
+Total T: 294071, Episode Num: 1001, Episode T: 779, Reward: 3735.723
+----------------------------------------
+Evaluation at 295000 time steps
+Average total reward over 10 episodes: 5488.344
+Total time passed: 2134.23 minutes
+----------------------------------------
+Total T: 295071, Episode Num: 1002, Episode T: 1000, Reward: 5129.609
+Total T: 296017, Episode Num: 1003, Episode T: 946, Reward: 4907.373
+Total T: 297017, Episode Num: 1004, Episode T: 1000, Reward: 5257.246
+Total T: 298017, Episode Num: 1005, Episode T: 1000, Reward: 5266.841
+Total T: 299017, Episode Num: 1006, Episode T: 1000, Reward: 5341.604
+----------------------------------------
+Evaluation at 300000 time steps
+Average total reward over 10 episodes: 5435.319
+Total time passed: 2139.92 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 300017, Episode Num: 1007, Episode T: 1000, Reward: 5294.308
+Total T: 301017, Episode Num: 1008, Episode T: 1000, Reward: 5189.294
+Total T: 302017, Episode Num: 1009, Episode T: 1000, Reward: 5265.196
+Total T: 302875, Episode Num: 1010, Episode T: 858, Reward: 4355.074
+Total T: 303875, Episode Num: 1011, Episode T: 1000, Reward: 5364.972
+Total T: 304875, Episode Num: 1012, Episode T: 1000, Reward: 5173.272
+----------------------------------------
+Evaluation at 305000 time steps
+Average total reward over 10 episodes: 5411.028
+Total time passed: 2482.8 minutes
+----------------------------------------
+Total T: 305875, Episode Num: 1013, Episode T: 1000, Reward: 5214.457
+Total T: 306875, Episode Num: 1014, Episode T: 1000, Reward: 5162.046
+Total T: 307740, Episode Num: 1015, Episode T: 865, Reward: 4283.563
+Total T: 308740, Episode Num: 1016, Episode T: 1000, Reward: 5084.177
+Total T: 309740, Episode Num: 1017, Episode T: 1000, Reward: 5234.828
+----------------------------------------
+Evaluation at 310000 time steps
+Average total reward over 10 episodes: 5444.355
+Total time passed: 2488.52 minutes
+----------------------------------------
+Total T: 310740, Episode Num: 1018, Episode T: 1000, Reward: 5157.329
+Total T: 311740, Episode Num: 1019, Episode T: 1000, Reward: 5345.384
+Total T: 312740, Episode Num: 1020, Episode T: 1000, Reward: 5335.817
+Total T: 313740, Episode Num: 1021, Episode T: 1000, Reward: 5344.578
+Total T: 314740, Episode Num: 1022, Episode T: 1000, Reward: 5401.505
+----------------------------------------
+Evaluation at 315000 time steps
+Average total reward over 10 episodes: 5141.459
+Total time passed: 2494.24 minutes
+----------------------------------------
+Total T: 315740, Episode Num: 1023, Episode T: 1000, Reward: 5266.074
+Total T: 316740, Episode Num: 1024, Episode T: 1000, Reward: 5265.753
+Total T: 317740, Episode Num: 1025, Episode T: 1000, Reward: 5220.744
+Total T: 317967, Episode Num: 1026, Episode T: 227, Reward: 802.862
+Total T: 318967, Episode Num: 1027, Episode T: 1000, Reward: 5166.019
+Total T: 319967, Episode Num: 1028, Episode T: 1000, Reward: 5321.496
+----------------------------------------
+Evaluation at 320000 time steps
+Average total reward over 10 episodes: 5134.400
+Total time passed: 2500.09 minutes
+----------------------------------------
+Total T: 320967, Episode Num: 1029, Episode T: 1000, Reward: 5304.657
+Total T: 321967, Episode Num: 1030, Episode T: 1000, Reward: 5362.417
+Total T: 322967, Episode Num: 1031, Episode T: 1000, Reward: 5265.816
+Total T: 323967, Episode Num: 1032, Episode T: 1000, Reward: 5346.163
+Total T: 324967, Episode Num: 1033, Episode T: 1000, Reward: 5374.815
+----------------------------------------
+Evaluation at 325000 time steps
+Average total reward over 10 episodes: 5503.343
+Total time passed: 2505.93 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 325967, Episode Num: 1034, Episode T: 1000, Reward: 5332.072
+Total T: 326967, Episode Num: 1035, Episode T: 1000, Reward: 4979.286
+Total T: 327967, Episode Num: 1036, Episode T: 1000, Reward: 5227.411
+Total T: 328967, Episode Num: 1037, Episode T: 1000, Reward: 5367.810
+Total T: 329967, Episode Num: 1038, Episode T: 1000, Reward: 5321.225
+----------------------------------------
+Evaluation at 330000 time steps
+Average total reward over 10 episodes: 4995.535
+Total time passed: 2877.8 minutes
+----------------------------------------
+Total T: 330967, Episode Num: 1039, Episode T: 1000, Reward: 5148.208
+Total T: 331967, Episode Num: 1040, Episode T: 1000, Reward: 5258.274
+Total T: 332967, Episode Num: 1041, Episode T: 1000, Reward: 5110.405
+Total T: 333967, Episode Num: 1042, Episode T: 1000, Reward: 5214.859
+Total T: 334967, Episode Num: 1043, Episode T: 1000, Reward: 5381.102
+----------------------------------------
+Evaluation at 335000 time steps
+Average total reward over 10 episodes: 5482.040
+Total time passed: 2883.5 minutes
+----------------------------------------
+Total T: 335967, Episode Num: 1044, Episode T: 1000, Reward: 5281.689
+Total T: 336967, Episode Num: 1045, Episode T: 1000, Reward: 5291.850
+Total T: 337967, Episode Num: 1046, Episode T: 1000, Reward: 5281.835
+Total T: 338967, Episode Num: 1047, Episode T: 1000, Reward: 5282.039
+Total T: 339967, Episode Num: 1048, Episode T: 1000, Reward: 5365.117
+----------------------------------------
+Evaluation at 340000 time steps
+Average total reward over 10 episodes: 5242.189
+Total time passed: 2889.22 minutes
+----------------------------------------
+Total T: 340967, Episode Num: 1049, Episode T: 1000, Reward: 5370.465
+Total T: 341387, Episode Num: 1050, Episode T: 420, Reward: 1821.590
+Total T: 342387, Episode Num: 1051, Episode T: 1000, Reward: 5332.789
+Total T: 343387, Episode Num: 1052, Episode T: 1000, Reward: 5191.149
+Total T: 344387, Episode Num: 1053, Episode T: 1000, Reward: 5335.587
+----------------------------------------
+Evaluation at 345000 time steps
+Average total reward over 10 episodes: 5489.044
+Total time passed: 2894.91 minutes
+----------------------------------------
+Total T: 345387, Episode Num: 1054, Episode T: 1000, Reward: 5363.935
+Total T: 346387, Episode Num: 1055, Episode T: 1000, Reward: 5303.811
+Total T: 347387, Episode Num: 1056, Episode T: 1000, Reward: 5048.129
+Total T: 348387, Episode Num: 1057, Episode T: 1000, Reward: 5405.990
+Total T: 349387, Episode Num: 1058, Episode T: 1000, Reward: 5048.335
+----------------------------------------
+Evaluation at 350000 time steps
+Average total reward over 10 episodes: 5463.338
+Total time passed: 2900.61 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 350387, Episode Num: 1059, Episode T: 1000, Reward: 5311.062
+Total T: 351387, Episode Num: 1060, Episode T: 1000, Reward: 5257.642
+Total T: 352387, Episode Num: 1061, Episode T: 1000, Reward: 5141.680
+Total T: 353387, Episode Num: 1062, Episode T: 1000, Reward: 5350.804
+Total T: 354053, Episode Num: 1063, Episode T: 666, Reward: 3427.728
+----------------------------------------
+Evaluation at 355000 time steps
+Average total reward over 10 episodes: 5003.625
+Total time passed: 3301.04 minutes
+----------------------------------------
+Total T: 355053, Episode Num: 1064, Episode T: 1000, Reward: 5381.070
+Total T: 356053, Episode Num: 1065, Episode T: 1000, Reward: 5342.451
+Total T: 357053, Episode Num: 1066, Episode T: 1000, Reward: 5252.934
+Total T: 357948, Episode Num: 1067, Episode T: 895, Reward: 4539.298
+Total T: 358948, Episode Num: 1068, Episode T: 1000, Reward: 5355.453
+Total T: 359637, Episode Num: 1069, Episode T: 689, Reward: 3484.138
+----------------------------------------
+Evaluation at 360000 time steps
+Average total reward over 10 episodes: 5529.474
+Total time passed: 3306.71 minutes
+----------------------------------------
+Total T: 360637, Episode Num: 1070, Episode T: 1000, Reward: 5221.363
+Total T: 361637, Episode Num: 1071, Episode T: 1000, Reward: 5340.948
+Total T: 362637, Episode Num: 1072, Episode T: 1000, Reward: 5315.804
+Total T: 363637, Episode Num: 1073, Episode T: 1000, Reward: 5146.243
+Total T: 364637, Episode Num: 1074, Episode T: 1000, Reward: 5259.134
+----------------------------------------
+Evaluation at 365000 time steps
+Average total reward over 10 episodes: 5424.166
+Total time passed: 3312.38 minutes
+----------------------------------------
+Total T: 365637, Episode Num: 1075, Episode T: 1000, Reward: 5350.843
+Total T: 366637, Episode Num: 1076, Episode T: 1000, Reward: 5260.822
+Total T: 367637, Episode Num: 1077, Episode T: 1000, Reward: 5275.246
+Total T: 368637, Episode Num: 1078, Episode T: 1000, Reward: 5279.572
+Total T: 369637, Episode Num: 1079, Episode T: 1000, Reward: 5214.545
+----------------------------------------
+Evaluation at 370000 time steps
+Average total reward over 10 episodes: 5306.119
+Total time passed: 3318.05 minutes
+----------------------------------------
+Total T: 370637, Episode Num: 1080, Episode T: 1000, Reward: 5401.959
+Total T: 371637, Episode Num: 1081, Episode T: 1000, Reward: 5203.921
+Total T: 372637, Episode Num: 1082, Episode T: 1000, Reward: 5268.618
+Total T: 373637, Episode Num: 1083, Episode T: 1000, Reward: 5359.538
+Total T: 373937, Episode Num: 1084, Episode T: 300, Reward: 1315.580
+Total T: 374650, Episode Num: 1085, Episode T: 713, Reward: 3502.536
+----------------------------------------
+Evaluation at 375000 time steps
+Average total reward over 10 episodes: 5363.734
+Total time passed: 3323.72 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 375650, Episode Num: 1086, Episode T: 1000, Reward: 5299.268
+Total T: 376405, Episode Num: 1087, Episode T: 755, Reward: 3781.952
+Total T: 377405, Episode Num: 1088, Episode T: 1000, Reward: 5245.746
+Total T: 378261, Episode Num: 1089, Episode T: 856, Reward: 4317.382
+Total T: 379261, Episode Num: 1090, Episode T: 1000, Reward: 5195.866
+----------------------------------------
+Evaluation at 380000 time steps
+Average total reward over 10 episodes: 4469.993
+Total time passed: 3752.57 minutes
+----------------------------------------
+Total T: 380092, Episode Num: 1091, Episode T: 831, Reward: 4118.841
+Total T: 381092, Episode Num: 1092, Episode T: 1000, Reward: 5147.486
+Total T: 382008, Episode Num: 1093, Episode T: 916, Reward: 4580.898
+Total T: 383008, Episode Num: 1094, Episode T: 1000, Reward: 5203.701
+Total T: 383780, Episode Num: 1095, Episode T: 772, Reward: 3755.222
+Total T: 384780, Episode Num: 1096, Episode T: 1000, Reward: 5318.914
+----------------------------------------
+Evaluation at 385000 time steps
+Average total reward over 10 episodes: 5559.250
+Total time passed: 3758.37 minutes
+----------------------------------------
+Total T: 385780, Episode Num: 1097, Episode T: 1000, Reward: 5157.519
+Total T: 386780, Episode Num: 1098, Episode T: 1000, Reward: 5373.695
+Total T: 387780, Episode Num: 1099, Episode T: 1000, Reward: 5332.886
+Total T: 388780, Episode Num: 1100, Episode T: 1000, Reward: 5209.482
+Total T: 389780, Episode Num: 1101, Episode T: 1000, Reward: 5191.764
+----------------------------------------
+Evaluation at 390000 time steps
+Average total reward over 10 episodes: 5585.303
+Total time passed: 3764.05 minutes
+----------------------------------------
+Total T: 390007, Episode Num: 1102, Episode T: 227, Reward: 837.249
+Total T: 390717, Episode Num: 1103, Episode T: 710, Reward: 3583.115
+Total T: 391717, Episode Num: 1104, Episode T: 1000, Reward: 5159.390
+Total T: 392717, Episode Num: 1105, Episode T: 1000, Reward: 5334.579
+Total T: 393717, Episode Num: 1106, Episode T: 1000, Reward: 5364.592
+Total T: 393882, Episode Num: 1107, Episode T: 165, Reward: 520.550
+Total T: 394882, Episode Num: 1108, Episode T: 1000, Reward: 5333.903
+----------------------------------------
+Evaluation at 395000 time steps
+Average total reward over 10 episodes: 5324.084
+Total time passed: 3769.76 minutes
+----------------------------------------
+Total T: 395882, Episode Num: 1109, Episode T: 1000, Reward: 5317.679
+Total T: 396882, Episode Num: 1110, Episode T: 1000, Reward: 5292.558
+Total T: 397882, Episode Num: 1111, Episode T: 1000, Reward: 5172.471
+Total T: 398882, Episode Num: 1112, Episode T: 1000, Reward: 5257.939
+Total T: 399208, Episode Num: 1113, Episode T: 326, Reward: 1429.689
+----------------------------------------
+Evaluation at 400000 time steps
+Average total reward over 10 episodes: 5456.323
+Total time passed: 3775.49 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 400208, Episode Num: 1114, Episode T: 1000, Reward: 5116.459
+----------------------------------------
+Loaded experiment
+Starting from: 400000 time steps.
+----------------------------------------
+----------------------------------------
+Experiment
+----------------------------------------
+Algorithm:	MR.Q
+Env:		Gym-Walker2d-v4
+Seed:		2
+----------------------------------------
+Environment hyperparameters
+----------------------------------------
+Obs shape:		(17,)
+Action dim:		6
+Discrete actions:	False
+Pixel observations:	False
+----------------------------------------
+Agent hyperparameters
+----------------------------------------
+Hyperparameters(batch_size=256,
+                buffer_size=1000000,
+                discount=0.99,
+                target_update_freq=250,
+                buffer_size_before_training=10000,
+                exploration_noise=0.2,
+                target_policy_noise=0.2,
+                noise_clip=0.3,
+                dyn_weight=1.0,
+                reward_weight=0.1,
+                done_weight=0.1,
+                prioritized=True,
+                alpha=0.4,
+                min_priority=1.0,
+                enc_horizon=5,
+                Q_horizon=3,
+                zs_dim=512,
+                zsa_dim=512,
+                za_dim=256,
+                enc_hdim=512,
+                enc_activ='elu',
+                enc_lr=0.0001,
+                enc_wd=0.0001,
+                pixel_augs=True,
+                value_hdim=512,
+                value_activ='elu',
+                value_lr=0.0003,
+                value_wd=0.0001,
+                value_grad_clip=20.0,
+                policy_hdim=512,
+                policy_activ='relu',
+                policy_lr=0.0003,
+                policy_wd=0.0001,
+                gumbel_tau=10.0,
+                pre_activ_weight=1e-05,
+                num_bins=65,
+                lower=-10.0,
+                upper=10.0)
+----------------------------------------
+Total T: 401000, Episode Num: 1115, Episode T: 1000, Reward: 5362.719
+Total T: 402000, Episode Num: 1116, Episode T: 1000, Reward: 5250.475
+Total T: 403000, Episode Num: 1117, Episode T: 1000, Reward: 5286.984
+Total T: 404000, Episode Num: 1118, Episode T: 1000, Reward: 5266.232
+Total T: 405000, Episode Num: 1119, Episode T: 1000, Reward: 5319.619
+----------------------------------------
+Evaluation at 405000 time steps
+Average total reward over 10 episodes: 5479.647
+Total time passed: 4231.32 minutes
+----------------------------------------
+Total T: 406000, Episode Num: 1120, Episode T: 1000, Reward: 5097.181
+Total T: 407000, Episode Num: 1121, Episode T: 1000, Reward: 5369.080
+Total T: 408000, Episode Num: 1122, Episode T: 1000, Reward: 5283.078
+Total T: 409000, Episode Num: 1123, Episode T: 1000, Reward: 5308.101
+Total T: 409718, Episode Num: 1124, Episode T: 718, Reward: 3680.914
+----------------------------------------
+Evaluation at 410000 time steps
+Average total reward over 10 episodes: 5507.314
+Total time passed: 4235.42 minutes
+----------------------------------------
+Total T: 410718, Episode Num: 1125, Episode T: 1000, Reward: 5317.148
+Total T: 411718, Episode Num: 1126, Episode T: 1000, Reward: 5309.748
+Total T: 412718, Episode Num: 1127, Episode T: 1000, Reward: 5315.688
+Total T: 413718, Episode Num: 1128, Episode T: 1000, Reward: 5371.082
+Total T: 414718, Episode Num: 1129, Episode T: 1000, Reward: 5352.451
+----------------------------------------
+Evaluation at 415000 time steps
+Average total reward over 10 episodes: 5578.449
+Total time passed: 4239.59 minutes
+----------------------------------------
+Total T: 415718, Episode Num: 1130, Episode T: 1000, Reward: 5404.730
+Total T: 416718, Episode Num: 1131, Episode T: 1000, Reward: 5425.433
+Total T: 417718, Episode Num: 1132, Episode T: 1000, Reward: 5389.813
+Total T: 418718, Episode Num: 1133, Episode T: 1000, Reward: 5359.979
+Total T: 419718, Episode Num: 1134, Episode T: 1000, Reward: 5354.042
+----------------------------------------
+Evaluation at 420000 time steps
+Average total reward over 10 episodes: 5419.082
+Total time passed: 4243.73 minutes
+----------------------------------------
+Total T: 420718, Episode Num: 1135, Episode T: 1000, Reward: 5355.027
+Total T: 421718, Episode Num: 1136, Episode T: 1000, Reward: 5387.968
+Total T: 422718, Episode Num: 1137, Episode T: 1000, Reward: 5348.292
+Total T: 423718, Episode Num: 1138, Episode T: 1000, Reward: 5326.614
+Total T: 424718, Episode Num: 1139, Episode T: 1000, Reward: 5273.526
+----------------------------------------
+Evaluation at 425000 time steps
+Average total reward over 10 episodes: 5288.833
+Total time passed: 4247.98 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 425718, Episode Num: 1140, Episode T: 1000, Reward: 5325.111
+Total T: 426226, Episode Num: 1141, Episode T: 508, Reward: 2397.981
+Total T: 427226, Episode Num: 1142, Episode T: 1000, Reward: 5313.012
+Total T: 428226, Episode Num: 1143, Episode T: 1000, Reward: 5280.034
+Total T: 429226, Episode Num: 1144, Episode T: 1000, Reward: 5400.427
+----------------------------------------
+Evaluation at 430000 time steps
+Average total reward over 10 episodes: 5502.847
+Total time passed: 4272.89 minutes
+----------------------------------------
+Total T: 430226, Episode Num: 1145, Episode T: 1000, Reward: 5365.289
+Total T: 431226, Episode Num: 1146, Episode T: 1000, Reward: 5400.228
+Total T: 432226, Episode Num: 1147, Episode T: 1000, Reward: 5466.207
+Total T: 433226, Episode Num: 1148, Episode T: 1000, Reward: 5382.719
+Total T: 434226, Episode Num: 1149, Episode T: 1000, Reward: 5432.736
+----------------------------------------
+Evaluation at 435000 time steps
+Average total reward over 10 episodes: 5442.504
+Total time passed: 4277.01 minutes
+----------------------------------------
+Total T: 435226, Episode Num: 1150, Episode T: 1000, Reward: 5343.481
+Total T: 436226, Episode Num: 1151, Episode T: 1000, Reward: 5156.416
+Total T: 437226, Episode Num: 1152, Episode T: 1000, Reward: 5395.656
+Total T: 438226, Episode Num: 1153, Episode T: 1000, Reward: 5239.860
+Total T: 439226, Episode Num: 1154, Episode T: 1000, Reward: 5360.772
+----------------------------------------
+Evaluation at 440000 time steps
+Average total reward over 10 episodes: 5461.241
+Total time passed: 4281.11 minutes
+----------------------------------------
+Total T: 440226, Episode Num: 1155, Episode T: 1000, Reward: 5337.453
+Total T: 441226, Episode Num: 1156, Episode T: 1000, Reward: 5394.638
+Total T: 442226, Episode Num: 1157, Episode T: 1000, Reward: 5426.694
+Total T: 443226, Episode Num: 1158, Episode T: 1000, Reward: 5346.091
+Total T: 444226, Episode Num: 1159, Episode T: 1000, Reward: 5356.696
+----------------------------------------
+Evaluation at 445000 time steps
+Average total reward over 10 episodes: 5324.560
+Total time passed: 4285.23 minutes
+----------------------------------------
+Total T: 445226, Episode Num: 1160, Episode T: 1000, Reward: 5309.303
+Total T: 446226, Episode Num: 1161, Episode T: 1000, Reward: 5343.907
+Total T: 447226, Episode Num: 1162, Episode T: 1000, Reward: 5265.315
+Total T: 448226, Episode Num: 1163, Episode T: 1000, Reward: 5439.435
+Total T: 449226, Episode Num: 1164, Episode T: 1000, Reward: 5323.244
+----------------------------------------
+Evaluation at 450000 time steps
+Average total reward over 10 episodes: 5569.514
+Total time passed: 4289.37 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 450226, Episode Num: 1165, Episode T: 1000, Reward: 5420.014
+Total T: 451226, Episode Num: 1166, Episode T: 1000, Reward: 5351.658
+Total T: 452226, Episode Num: 1167, Episode T: 1000, Reward: 5410.710
+Total T: 453226, Episode Num: 1168, Episode T: 1000, Reward: 5393.423
+Total T: 454226, Episode Num: 1169, Episode T: 1000, Reward: 5350.032
+Total T: 454887, Episode Num: 1170, Episode T: 661, Reward: 3324.662
+----------------------------------------
+Evaluation at 455000 time steps
+Average total reward over 10 episodes: 5042.818
+Total time passed: 4334.88 minutes
+----------------------------------------
+Total T: 455887, Episode Num: 1171, Episode T: 1000, Reward: 5278.185
+Total T: 456887, Episode Num: 1172, Episode T: 1000, Reward: 5371.590
+Total T: 457887, Episode Num: 1173, Episode T: 1000, Reward: 5397.561
+Total T: 458887, Episode Num: 1174, Episode T: 1000, Reward: 5395.562
+Total T: 459887, Episode Num: 1175, Episode T: 1000, Reward: 5390.668
+----------------------------------------
+Evaluation at 460000 time steps
+Average total reward over 10 episodes: 5418.243
+Total time passed: 4338.96 minutes
+----------------------------------------
+Total T: 460887, Episode Num: 1176, Episode T: 1000, Reward: 5259.901
+Total T: 461887, Episode Num: 1177, Episode T: 1000, Reward: 5090.490
+Total T: 462887, Episode Num: 1178, Episode T: 1000, Reward: 5228.872
+Total T: 463887, Episode Num: 1179, Episode T: 1000, Reward: 5364.646
+Total T: 464887, Episode Num: 1180, Episode T: 1000, Reward: 5262.726
+----------------------------------------
+Evaluation at 465000 time steps
+Average total reward over 10 episodes: 5448.820
+Total time passed: 4343.12 minutes
+----------------------------------------
+Total T: 465887, Episode Num: 1181, Episode T: 1000, Reward: 5442.579
+Total T: 466887, Episode Num: 1182, Episode T: 1000, Reward: 5285.879
+Total T: 467887, Episode Num: 1183, Episode T: 1000, Reward: 5253.915
+Total T: 468887, Episode Num: 1184, Episode T: 1000, Reward: 5240.583
+Total T: 469156, Episode Num: 1185, Episode T: 269, Reward: 1081.092
+----------------------------------------
+Evaluation at 470000 time steps
+Average total reward over 10 episodes: 4934.011
+Total time passed: 4347.28 minutes
+----------------------------------------
+Total T: 470156, Episode Num: 1186, Episode T: 1000, Reward: 5348.198
+Total T: 471156, Episode Num: 1187, Episode T: 1000, Reward: 5272.109
+Total T: 472156, Episode Num: 1188, Episode T: 1000, Reward: 5382.768
+Total T: 473156, Episode Num: 1189, Episode T: 1000, Reward: 5378.706
+Total T: 473538, Episode Num: 1190, Episode T: 382, Reward: 1669.858
+Total T: 474538, Episode Num: 1191, Episode T: 1000, Reward: 5409.821
+----------------------------------------
+Evaluation at 475000 time steps
+Average total reward over 10 episodes: 5525.252
+Total time passed: 4351.45 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 475538, Episode Num: 1192, Episode T: 1000, Reward: 5435.896
+Total T: 476538, Episode Num: 1193, Episode T: 1000, Reward: 5313.905
+Total T: 476808, Episode Num: 1194, Episode T: 270, Reward: 1056.217
+Total T: 477808, Episode Num: 1195, Episode T: 1000, Reward: 5154.468
+Total T: 478808, Episode Num: 1196, Episode T: 1000, Reward: 5351.287
+Total T: 479808, Episode Num: 1197, Episode T: 1000, Reward: 5311.674
+----------------------------------------
+Evaluation at 480000 time steps
+Average total reward over 10 episodes: 5416.697
+Total time passed: 4417.7 minutes
+----------------------------------------
+Total T: 480808, Episode Num: 1198, Episode T: 1000, Reward: 5377.940
+Total T: 481808, Episode Num: 1199, Episode T: 1000, Reward: 5121.567
+Total T: 482808, Episode Num: 1200, Episode T: 1000, Reward: 4852.224
+Total T: 483808, Episode Num: 1201, Episode T: 1000, Reward: 5386.501
+Total T: 484808, Episode Num: 1202, Episode T: 1000, Reward: 5445.711
+----------------------------------------
+Evaluation at 485000 time steps
+Average total reward over 10 episodes: 5439.045
+Total time passed: 4421.83 minutes
+----------------------------------------
+Total T: 485808, Episode Num: 1203, Episode T: 1000, Reward: 5306.418
+Total T: 486808, Episode Num: 1204, Episode T: 1000, Reward: 5239.126
+Total T: 487808, Episode Num: 1205, Episode T: 1000, Reward: 5307.007
+Total T: 487902, Episode Num: 1206, Episode T: 94, Reward: 252.200
+Total T: 488402, Episode Num: 1207, Episode T: 500, Reward: 2229.180
+Total T: 489402, Episode Num: 1208, Episode T: 1000, Reward: 5386.273
+----------------------------------------
+Evaluation at 490000 time steps
+Average total reward over 10 episodes: 5399.399
+Total time passed: 4425.94 minutes
+----------------------------------------
+Total T: 490402, Episode Num: 1209, Episode T: 1000, Reward: 5125.228
+Total T: 491402, Episode Num: 1210, Episode T: 1000, Reward: 5358.504
+Total T: 492402, Episode Num: 1211, Episode T: 1000, Reward: 5206.867
+Total T: 493402, Episode Num: 1212, Episode T: 1000, Reward: 5185.461
+Total T: 494402, Episode Num: 1213, Episode T: 1000, Reward: 5392.496
+----------------------------------------
+Evaluation at 495000 time steps
+Average total reward over 10 episodes: 5435.417
+Total time passed: 4430.07 minutes
+----------------------------------------
+Total T: 495402, Episode Num: 1214, Episode T: 1000, Reward: 5390.909
+Total T: 496402, Episode Num: 1215, Episode T: 1000, Reward: 5372.426
+Total T: 496951, Episode Num: 1216, Episode T: 549, Reward: 2544.428
+Total T: 497951, Episode Num: 1217, Episode T: 1000, Reward: 5141.155
+Total T: 498951, Episode Num: 1218, Episode T: 1000, Reward: 5436.456
+Total T: 499951, Episode Num: 1219, Episode T: 1000, Reward: 5423.808
+----------------------------------------
+Evaluation at 500000 time steps
+Average total reward over 10 episodes: 5157.807
+Total time passed: 4434.2 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 500690, Episode Num: 1220, Episode T: 739, Reward: 3745.099
+Total T: 501060, Episode Num: 1221, Episode T: 370, Reward: 1685.769
+Total T: 502060, Episode Num: 1222, Episode T: 1000, Reward: 5362.393
+Total T: 503060, Episode Num: 1223, Episode T: 1000, Reward: 5436.950
+Total T: 503835, Episode Num: 1224, Episode T: 775, Reward: 3929.718
+Total T: 504835, Episode Num: 1225, Episode T: 1000, Reward: 5375.216
+----------------------------------------
+Evaluation at 505000 time steps
+Average total reward over 10 episodes: 4998.725
+Total time passed: 4521.1 minutes
+----------------------------------------
+Total T: 505835, Episode Num: 1226, Episode T: 1000, Reward: 5395.870
+Total T: 506140, Episode Num: 1227, Episode T: 305, Reward: 1366.629
+Total T: 506564, Episode Num: 1228, Episode T: 424, Reward: 1928.964
+Total T: 507564, Episode Num: 1229, Episode T: 1000, Reward: 5423.415
+Total T: 508564, Episode Num: 1230, Episode T: 1000, Reward: 5181.241
+Total T: 509564, Episode Num: 1231, Episode T: 1000, Reward: 5441.088
+----------------------------------------
+Evaluation at 510000 time steps
+Average total reward over 10 episodes: 5496.979
+Total time passed: 4525.28 minutes
+----------------------------------------
+Total T: 510564, Episode Num: 1232, Episode T: 1000, Reward: 5350.970
+Total T: 511564, Episode Num: 1233, Episode T: 1000, Reward: 5265.311
+Total T: 512316, Episode Num: 1234, Episode T: 752, Reward: 3903.082
+Total T: 513316, Episode Num: 1235, Episode T: 1000, Reward: 5393.960
+Total T: 514316, Episode Num: 1236, Episode T: 1000, Reward: 5345.045
+----------------------------------------
+Evaluation at 515000 time steps
+Average total reward over 10 episodes: 5603.172
+Total time passed: 4529.39 minutes
+----------------------------------------
+Total T: 515316, Episode Num: 1237, Episode T: 1000, Reward: 5329.027
+Total T: 516316, Episode Num: 1238, Episode T: 1000, Reward: 5372.045
+Total T: 517316, Episode Num: 1239, Episode T: 1000, Reward: 5258.389
+Total T: 518316, Episode Num: 1240, Episode T: 1000, Reward: 5357.703
+Total T: 519316, Episode Num: 1241, Episode T: 1000, Reward: 5398.217
+----------------------------------------
+Evaluation at 520000 time steps
+Average total reward over 10 episodes: 4904.180
+Total time passed: 4533.55 minutes
+----------------------------------------
+Total T: 520316, Episode Num: 1242, Episode T: 1000, Reward: 5280.422
+Total T: 521316, Episode Num: 1243, Episode T: 1000, Reward: 5092.539
+Total T: 522316, Episode Num: 1244, Episode T: 1000, Reward: 5440.159
+Total T: 523316, Episode Num: 1245, Episode T: 1000, Reward: 5405.486
+Total T: 524316, Episode Num: 1246, Episode T: 1000, Reward: 4999.536
+Total T: 524427, Episode Num: 1247, Episode T: 111, Reward: 266.620
+----------------------------------------
+Evaluation at 525000 time steps
+Average total reward over 10 episodes: 2216.506
+Total time passed: 4537.71 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 525427, Episode Num: 1248, Episode T: 1000, Reward: 5371.383
+Total T: 526078, Episode Num: 1249, Episode T: 651, Reward: 3121.227
+Total T: 527078, Episode Num: 1250, Episode T: 1000, Reward: 5351.824
+Total T: 528078, Episode Num: 1251, Episode T: 1000, Reward: 5308.856
+Total T: 529078, Episode Num: 1252, Episode T: 1000, Reward: 5375.131
+Total T: 529987, Episode Num: 1253, Episode T: 909, Reward: 4372.740
+----------------------------------------
+Evaluation at 530000 time steps
+Average total reward over 10 episodes: 3846.245
+Total time passed: 4645.43 minutes
+----------------------------------------
+Total T: 530987, Episode Num: 1254, Episode T: 1000, Reward: 5310.489
+Total T: 531987, Episode Num: 1255, Episode T: 1000, Reward: 5367.241
+Total T: 532987, Episode Num: 1256, Episode T: 1000, Reward: 5359.533
+Total T: 533987, Episode Num: 1257, Episode T: 1000, Reward: 5408.862
+Total T: 534987, Episode Num: 1258, Episode T: 1000, Reward: 5057.678
+----------------------------------------
+Evaluation at 535000 time steps
+Average total reward over 10 episodes: 5490.316
+Total time passed: 4649.6 minutes
+----------------------------------------
+Total T: 535810, Episode Num: 1259, Episode T: 823, Reward: 4238.159
+Total T: 536810, Episode Num: 1260, Episode T: 1000, Reward: 5159.706
+Total T: 537810, Episode Num: 1261, Episode T: 1000, Reward: 5408.139
+Total T: 538810, Episode Num: 1262, Episode T: 1000, Reward: 5271.810
+Total T: 539810, Episode Num: 1263, Episode T: 1000, Reward: 5444.074
+----------------------------------------
+Evaluation at 540000 time steps
+Average total reward over 10 episodes: 5534.521
+Total time passed: 4653.88 minutes
+----------------------------------------
+Total T: 540810, Episode Num: 1264, Episode T: 1000, Reward: 5395.086
+Total T: 541810, Episode Num: 1265, Episode T: 1000, Reward: 5463.335
+Total T: 542810, Episode Num: 1266, Episode T: 1000, Reward: 5426.771
+Total T: 543810, Episode Num: 1267, Episode T: 1000, Reward: 5453.875
+Total T: 544810, Episode Num: 1268, Episode T: 1000, Reward: 5403.361
+----------------------------------------
+Evaluation at 545000 time steps
+Average total reward over 10 episodes: 5557.561
+Total time passed: 4658.16 minutes
+----------------------------------------
+Total T: 545810, Episode Num: 1269, Episode T: 1000, Reward: 5406.630
+Total T: 546810, Episode Num: 1270, Episode T: 1000, Reward: 5404.533
+Total T: 547810, Episode Num: 1271, Episode T: 1000, Reward: 5286.698
+Total T: 548810, Episode Num: 1272, Episode T: 1000, Reward: 5353.617
+Total T: 548914, Episode Num: 1273, Episode T: 104, Reward: 252.102
+Total T: 549914, Episode Num: 1274, Episode T: 1000, Reward: 5328.660
+----------------------------------------
+Evaluation at 550000 time steps
+Average total reward over 10 episodes: 5485.933
+Total time passed: 4662.34 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 550914, Episode Num: 1275, Episode T: 1000, Reward: 5396.903
+Total T: 551914, Episode Num: 1276, Episode T: 1000, Reward: 5426.648
+Total T: 552914, Episode Num: 1277, Episode T: 1000, Reward: 5438.945
+Total T: 553914, Episode Num: 1278, Episode T: 1000, Reward: 5297.307
+Total T: 554914, Episode Num: 1279, Episode T: 1000, Reward: 5434.241
+----------------------------------------
+Evaluation at 555000 time steps
+Average total reward over 10 episodes: 5058.450
+Total time passed: 4791.15 minutes
+----------------------------------------
+Total T: 555914, Episode Num: 1280, Episode T: 1000, Reward: 5386.381
+Total T: 556914, Episode Num: 1281, Episode T: 1000, Reward: 5503.514
+Total T: 557914, Episode Num: 1282, Episode T: 1000, Reward: 5508.397
+Total T: 558914, Episode Num: 1283, Episode T: 1000, Reward: 5371.003
+Total T: 559914, Episode Num: 1284, Episode T: 1000, Reward: 5333.215
+----------------------------------------
+Evaluation at 560000 time steps
+Average total reward over 10 episodes: 5550.724
+Total time passed: 4795.28 minutes
+----------------------------------------
+Total T: 560914, Episode Num: 1285, Episode T: 1000, Reward: 5389.740
+Total T: 561914, Episode Num: 1286, Episode T: 1000, Reward: 5470.955
+Total T: 562914, Episode Num: 1287, Episode T: 1000, Reward: 5118.461
+Total T: 563914, Episode Num: 1288, Episode T: 1000, Reward: 5439.767
+Total T: 564914, Episode Num: 1289, Episode T: 1000, Reward: 5434.344
+----------------------------------------
+Evaluation at 565000 time steps
+Average total reward over 10 episodes: 5594.221
+Total time passed: 4799.43 minutes
+----------------------------------------
+Total T: 565914, Episode Num: 1290, Episode T: 1000, Reward: 5430.749
+Total T: 566914, Episode Num: 1291, Episode T: 1000, Reward: 5403.507
+Total T: 567914, Episode Num: 1292, Episode T: 1000, Reward: 5380.518
+Total T: 568914, Episode Num: 1293, Episode T: 1000, Reward: 5296.978
+Total T: 569914, Episode Num: 1294, Episode T: 1000, Reward: 5447.168
+----------------------------------------
+Evaluation at 570000 time steps
+Average total reward over 10 episodes: 5624.884
+Total time passed: 4803.59 minutes
+----------------------------------------
+Total T: 570914, Episode Num: 1295, Episode T: 1000, Reward: 5298.461
+Total T: 571914, Episode Num: 1296, Episode T: 1000, Reward: 5367.523
+Total T: 572914, Episode Num: 1297, Episode T: 1000, Reward: 5331.930
+Total T: 573914, Episode Num: 1298, Episode T: 1000, Reward: 5418.833
+Total T: 574914, Episode Num: 1299, Episode T: 1000, Reward: 5502.079
+----------------------------------------
+Evaluation at 575000 time steps
+Average total reward over 10 episodes: 5553.463
+Total time passed: 4807.82 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 575914, Episode Num: 1300, Episode T: 1000, Reward: 5474.270
+Total T: 576914, Episode Num: 1301, Episode T: 1000, Reward: 5447.900
+Total T: 577914, Episode Num: 1302, Episode T: 1000, Reward: 5389.615
+Total T: 578914, Episode Num: 1303, Episode T: 1000, Reward: 5372.223
+Total T: 579914, Episode Num: 1304, Episode T: 1000, Reward: 5363.599
+----------------------------------------
+Evaluation at 580000 time steps
+Average total reward over 10 episodes: 5530.622
+Total time passed: 4957.69 minutes
+----------------------------------------
+Total T: 580914, Episode Num: 1305, Episode T: 1000, Reward: 5369.255
+Total T: 581914, Episode Num: 1306, Episode T: 1000, Reward: 5438.045
+Total T: 582914, Episode Num: 1307, Episode T: 1000, Reward: 5122.345
+Total T: 583914, Episode Num: 1308, Episode T: 1000, Reward: 5329.769
+Total T: 584914, Episode Num: 1309, Episode T: 1000, Reward: 5248.093
+----------------------------------------
+Evaluation at 585000 time steps
+Average total reward over 10 episodes: 5526.662
+Total time passed: 4962.04 minutes
+----------------------------------------
+Total T: 585914, Episode Num: 1310, Episode T: 1000, Reward: 5341.379
+Total T: 586914, Episode Num: 1311, Episode T: 1000, Reward: 4923.588
+Total T: 587914, Episode Num: 1312, Episode T: 1000, Reward: 4839.265
+Total T: 588127, Episode Num: 1313, Episode T: 213, Reward: 804.112
+Total T: 589127, Episode Num: 1314, Episode T: 1000, Reward: 5359.949
+----------------------------------------
+Evaluation at 590000 time steps
+Average total reward over 10 episodes: 5632.578
+Total time passed: 4966.36 minutes
+----------------------------------------
+Total T: 590127, Episode Num: 1315, Episode T: 1000, Reward: 5509.821
+Total T: 591127, Episode Num: 1316, Episode T: 1000, Reward: 5342.822
+Total T: 592127, Episode Num: 1317, Episode T: 1000, Reward: 5447.866
+Total T: 593127, Episode Num: 1318, Episode T: 1000, Reward: 5455.750
+Total T: 593185, Episode Num: 1319, Episode T: 58, Reward: 69.720
+Total T: 594185, Episode Num: 1320, Episode T: 1000, Reward: 5444.513
+----------------------------------------
+Evaluation at 595000 time steps
+Average total reward over 10 episodes: 5546.336
+Total time passed: 4970.62 minutes
+----------------------------------------
+Total T: 595185, Episode Num: 1321, Episode T: 1000, Reward: 5382.718
+Total T: 596185, Episode Num: 1322, Episode T: 1000, Reward: 5321.746
+Total T: 597185, Episode Num: 1323, Episode T: 1000, Reward: 5299.227
+Total T: 598185, Episode Num: 1324, Episode T: 1000, Reward: 5415.289
+Total T: 599185, Episode Num: 1325, Episode T: 1000, Reward: 5323.655
+----------------------------------------
+Evaluation at 600000 time steps
+Average total reward over 10 episodes: 5731.437
+Total time passed: 4974.9 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 600185, Episode Num: 1326, Episode T: 1000, Reward: 5118.157
+Total T: 601185, Episode Num: 1327, Episode T: 1000, Reward: 5489.167
+Total T: 602185, Episode Num: 1328, Episode T: 1000, Reward: 5222.278
+Total T: 603185, Episode Num: 1329, Episode T: 1000, Reward: 5428.460
+Total T: 604185, Episode Num: 1330, Episode T: 1000, Reward: 5406.857
+----------------------------------------
+Evaluation at 605000 time steps
+Average total reward over 10 episodes: 3958.108
+Total time passed: 5146.26 minutes
+----------------------------------------
+Total T: 605185, Episode Num: 1331, Episode T: 1000, Reward: 5200.684
+Total T: 606185, Episode Num: 1332, Episode T: 1000, Reward: 5447.444
+Total T: 607185, Episode Num: 1333, Episode T: 1000, Reward: 5405.539
+Total T: 608185, Episode Num: 1334, Episode T: 1000, Reward: 5425.486
+Total T: 609185, Episode Num: 1335, Episode T: 1000, Reward: 5432.237
+----------------------------------------
+Evaluation at 610000 time steps
+Average total reward over 10 episodes: 5622.487
+Total time passed: 5150.49 minutes
+----------------------------------------
+Total T: 610185, Episode Num: 1336, Episode T: 1000, Reward: 5510.335
+Total T: 611185, Episode Num: 1337, Episode T: 1000, Reward: 5388.667
+Total T: 612185, Episode Num: 1338, Episode T: 1000, Reward: 5427.948
+Total T: 613185, Episode Num: 1339, Episode T: 1000, Reward: 5542.596
+Total T: 614185, Episode Num: 1340, Episode T: 1000, Reward: 5352.843
+----------------------------------------
+Evaluation at 615000 time steps
+Average total reward over 10 episodes: 5473.942
+Total time passed: 5154.71 minutes
+----------------------------------------
+Total T: 615185, Episode Num: 1341, Episode T: 1000, Reward: 5373.832
+Total T: 616185, Episode Num: 1342, Episode T: 1000, Reward: 5439.950
+Total T: 617185, Episode Num: 1343, Episode T: 1000, Reward: 5514.449
+Total T: 618185, Episode Num: 1344, Episode T: 1000, Reward: 5367.169
+Total T: 619185, Episode Num: 1345, Episode T: 1000, Reward: 5357.326
+----------------------------------------
+Evaluation at 620000 time steps
+Average total reward over 10 episodes: 5641.039
+Total time passed: 5158.85 minutes
+----------------------------------------
+Total T: 620185, Episode Num: 1346, Episode T: 1000, Reward: 5394.888
+Total T: 621185, Episode Num: 1347, Episode T: 1000, Reward: 5398.463
+Total T: 622185, Episode Num: 1348, Episode T: 1000, Reward: 5365.444
+Total T: 623185, Episode Num: 1349, Episode T: 1000, Reward: 5339.024
+Total T: 623472, Episode Num: 1350, Episode T: 287, Reward: 1328.168
+Total T: 624472, Episode Num: 1351, Episode T: 1000, Reward: 5430.568
+----------------------------------------
+Evaluation at 625000 time steps
+Average total reward over 10 episodes: 5626.929
+Total time passed: 5162.99 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 625472, Episode Num: 1352, Episode T: 1000, Reward: 5426.885
+Total T: 626472, Episode Num: 1353, Episode T: 1000, Reward: 5395.942
+Total T: 627472, Episode Num: 1354, Episode T: 1000, Reward: 5447.061
+Total T: 628472, Episode Num: 1355, Episode T: 1000, Reward: 5359.185
+Total T: 629472, Episode Num: 1356, Episode T: 1000, Reward: 5101.388
+Total T: 629787, Episode Num: 1357, Episode T: 315, Reward: 1323.423
+----------------------------------------
+Evaluation at 630000 time steps
+Average total reward over 10 episodes: 5387.258
+Total time passed: 5355.29 minutes
+----------------------------------------
+Total T: 630787, Episode Num: 1358, Episode T: 1000, Reward: 5501.737
+Total T: 631787, Episode Num: 1359, Episode T: 1000, Reward: 5471.893
+Total T: 632787, Episode Num: 1360, Episode T: 1000, Reward: 5452.316
+Total T: 633787, Episode Num: 1361, Episode T: 1000, Reward: 5263.784
+Total T: 633895, Episode Num: 1362, Episode T: 108, Reward: 304.146
+Total T: 634895, Episode Num: 1363, Episode T: 1000, Reward: 5480.705
+----------------------------------------
+Evaluation at 635000 time steps
+Average total reward over 10 episodes: 5574.076
+Total time passed: 5359.41 minutes
+----------------------------------------
+Total T: 635895, Episode Num: 1364, Episode T: 1000, Reward: 5443.964
+Total T: 636895, Episode Num: 1365, Episode T: 1000, Reward: 5496.760
+Total T: 637895, Episode Num: 1366, Episode T: 1000, Reward: 5496.994
+Total T: 638895, Episode Num: 1367, Episode T: 1000, Reward: 5426.777
+Total T: 639895, Episode Num: 1368, Episode T: 1000, Reward: 5510.144
+----------------------------------------
+Evaluation at 640000 time steps
+Average total reward over 10 episodes: 4891.717
+Total time passed: 5363.5 minutes
+----------------------------------------
+Total T: 640170, Episode Num: 1369, Episode T: 275, Reward: 1111.002
+Total T: 641170, Episode Num: 1370, Episode T: 1000, Reward: 5417.327
+Total T: 642170, Episode Num: 1371, Episode T: 1000, Reward: 5456.036
+Total T: 643170, Episode Num: 1372, Episode T: 1000, Reward: 5481.268
+Total T: 644170, Episode Num: 1373, Episode T: 1000, Reward: 5525.121
+----------------------------------------
+Evaluation at 645000 time steps
+Average total reward over 10 episodes: 5151.314
+Total time passed: 5367.62 minutes
+----------------------------------------
+Total T: 645170, Episode Num: 1374, Episode T: 1000, Reward: 5469.763
+Total T: 646170, Episode Num: 1375, Episode T: 1000, Reward: 5373.399
+Total T: 647170, Episode Num: 1376, Episode T: 1000, Reward: 5492.652
+Total T: 648170, Episode Num: 1377, Episode T: 1000, Reward: 5261.297
+Total T: 649170, Episode Num: 1378, Episode T: 1000, Reward: 5475.543
+----------------------------------------
+Evaluation at 650000 time steps
+Average total reward over 10 episodes: 5318.798
+Total time passed: 5371.74 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 650170, Episode Num: 1379, Episode T: 1000, Reward: 4925.550
+Total T: 651170, Episode Num: 1380, Episode T: 1000, Reward: 5317.030
+Total T: 651872, Episode Num: 1381, Episode T: 702, Reward: 3663.279
+Total T: 652872, Episode Num: 1382, Episode T: 1000, Reward: 5482.821
+Total T: 653872, Episode Num: 1383, Episode T: 1000, Reward: 5293.952
+Total T: 654872, Episode Num: 1384, Episode T: 1000, Reward: 5458.628
+----------------------------------------
+Evaluation at 655000 time steps
+Average total reward over 10 episodes: 5495.447
+Total time passed: 5584.69 minutes
+----------------------------------------
+Total T: 655872, Episode Num: 1385, Episode T: 1000, Reward: 5383.332
+Total T: 656359, Episode Num: 1386, Episode T: 487, Reward: 2306.522
+Total T: 656988, Episode Num: 1387, Episode T: 629, Reward: 3180.310
+Total T: 657988, Episode Num: 1388, Episode T: 1000, Reward: 5123.294
+Total T: 658988, Episode Num: 1389, Episode T: 1000, Reward: 5265.264
+Total T: 659988, Episode Num: 1390, Episode T: 1000, Reward: 5420.000
+----------------------------------------
+Evaluation at 660000 time steps
+Average total reward over 10 episodes: 5475.240
+Total time passed: 5588.82 minutes
+----------------------------------------
+Total T: 660988, Episode Num: 1391, Episode T: 1000, Reward: 5397.447
+Total T: 661988, Episode Num: 1392, Episode T: 1000, Reward: 5465.938
+Total T: 662988, Episode Num: 1393, Episode T: 1000, Reward: 5153.769
+Total T: 663988, Episode Num: 1394, Episode T: 1000, Reward: 5500.513
+Total T: 664988, Episode Num: 1395, Episode T: 1000, Reward: 5497.337
+----------------------------------------
+Evaluation at 665000 time steps
+Average total reward over 10 episodes: 5597.227
+Total time passed: 5593.03 minutes
+----------------------------------------
+Total T: 665988, Episode Num: 1396, Episode T: 1000, Reward: 5512.284
+Total T: 666988, Episode Num: 1397, Episode T: 1000, Reward: 5487.163
+Total T: 667988, Episode Num: 1398, Episode T: 1000, Reward: 5505.288
+Total T: 668988, Episode Num: 1399, Episode T: 1000, Reward: 5474.021
+Total T: 669988, Episode Num: 1400, Episode T: 1000, Reward: 5459.635
+----------------------------------------
+Evaluation at 670000 time steps
+Average total reward over 10 episodes: 5529.315
+Total time passed: 5597.21 minutes
+----------------------------------------
+Total T: 670988, Episode Num: 1401, Episode T: 1000, Reward: 5450.476
+Total T: 671988, Episode Num: 1402, Episode T: 1000, Reward: 5450.307
+Total T: 672940, Episode Num: 1403, Episode T: 952, Reward: 5112.861
+Total T: 673940, Episode Num: 1404, Episode T: 1000, Reward: 5415.525
+Total T: 674940, Episode Num: 1405, Episode T: 1000, Reward: 5423.207
+----------------------------------------
+Evaluation at 675000 time steps
+Average total reward over 10 episodes: 3873.224
+Total time passed: 5601.41 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 675940, Episode Num: 1406, Episode T: 1000, Reward: 5431.095
+Total T: 676940, Episode Num: 1407, Episode T: 1000, Reward: 5489.907
+Total T: 676975, Episode Num: 1408, Episode T: 35, Reward: 28.084
+Total T: 677975, Episode Num: 1409, Episode T: 1000, Reward: 5199.805
+Total T: 678975, Episode Num: 1410, Episode T: 1000, Reward: 5425.544
+Total T: 679975, Episode Num: 1411, Episode T: 1000, Reward: 5344.370
+----------------------------------------
+Evaluation at 680000 time steps
+Average total reward over 10 episodes: 5458.419
+Total time passed: 5835.36 minutes
+----------------------------------------
+Total T: 680975, Episode Num: 1412, Episode T: 1000, Reward: 5440.843
+Total T: 681142, Episode Num: 1413, Episode T: 167, Reward: 640.587
+Total T: 682142, Episode Num: 1414, Episode T: 1000, Reward: 5527.741
+Total T: 683142, Episode Num: 1415, Episode T: 1000, Reward: 5439.905
+Total T: 684142, Episode Num: 1416, Episode T: 1000, Reward: 5513.502
+----------------------------------------
+Evaluation at 685000 time steps
+Average total reward over 10 episodes: 4913.598
+Total time passed: 5839.59 minutes
+----------------------------------------
+Total T: 685142, Episode Num: 1417, Episode T: 1000, Reward: 5443.199
+Total T: 686142, Episode Num: 1418, Episode T: 1000, Reward: 5402.071
+Total T: 687142, Episode Num: 1419, Episode T: 1000, Reward: 5354.032
+Total T: 688142, Episode Num: 1420, Episode T: 1000, Reward: 5440.168
+Total T: 689142, Episode Num: 1421, Episode T: 1000, Reward: 5223.701
+----------------------------------------
+Evaluation at 690000 time steps
+Average total reward over 10 episodes: 5518.928
+Total time passed: 5843.78 minutes
+----------------------------------------
+Total T: 690142, Episode Num: 1422, Episode T: 1000, Reward: 5330.640
+Total T: 691142, Episode Num: 1423, Episode T: 1000, Reward: 5315.366
+Total T: 692142, Episode Num: 1424, Episode T: 1000, Reward: 5442.771
+Total T: 693142, Episode Num: 1425, Episode T: 1000, Reward: 5376.330
+Total T: 694142, Episode Num: 1426, Episode T: 1000, Reward: 5275.536
+Total T: 694406, Episode Num: 1427, Episode T: 264, Reward: 1071.993
+----------------------------------------
+Evaluation at 695000 time steps
+Average total reward over 10 episodes: 3570.625
+Total time passed: 5847.89 minutes
+----------------------------------------
+Total T: 695315, Episode Num: 1428, Episode T: 909, Reward: 4662.828
+Total T: 695977, Episode Num: 1429, Episode T: 662, Reward: 3425.452
+Total T: 696977, Episode Num: 1430, Episode T: 1000, Reward: 5470.376
+Total T: 697977, Episode Num: 1431, Episode T: 1000, Reward: 5479.735
+Total T: 698977, Episode Num: 1432, Episode T: 1000, Reward: 5413.277
+Total T: 699977, Episode Num: 1433, Episode T: 1000, Reward: 5430.313
+----------------------------------------
+Evaluation at 700000 time steps
+Average total reward over 10 episodes: 5570.693
+Total time passed: 5852.0 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 700977, Episode Num: 1434, Episode T: 1000, Reward: 5449.271
+Total T: 701977, Episode Num: 1435, Episode T: 1000, Reward: 5297.490
+Total T: 702977, Episode Num: 1436, Episode T: 1000, Reward: 5458.393
+Total T: 703977, Episode Num: 1437, Episode T: 1000, Reward: 5338.741
+Total T: 704977, Episode Num: 1438, Episode T: 1000, Reward: 5419.844
+----------------------------------------
+Evaluation at 705000 time steps
+Average total reward over 10 episodes: 5578.589
+Total time passed: 6106.78 minutes
+----------------------------------------
+Total T: 705977, Episode Num: 1439, Episode T: 1000, Reward: 5400.590
+Total T: 706977, Episode Num: 1440, Episode T: 1000, Reward: 5451.569
+Total T: 707977, Episode Num: 1441, Episode T: 1000, Reward: 5403.500
+Total T: 708679, Episode Num: 1442, Episode T: 702, Reward: 3734.781
+Total T: 709679, Episode Num: 1443, Episode T: 1000, Reward: 5482.474
+----------------------------------------
+Evaluation at 710000 time steps
+Average total reward over 10 episodes: 5506.486
+Total time passed: 6110.88 minutes
+----------------------------------------
+Total T: 710679, Episode Num: 1444, Episode T: 1000, Reward: 5421.339
+Total T: 711679, Episode Num: 1445, Episode T: 1000, Reward: 5493.946
+Total T: 712679, Episode Num: 1446, Episode T: 1000, Reward: 5453.496
+Total T: 713679, Episode Num: 1447, Episode T: 1000, Reward: 5267.939
+Total T: 714679, Episode Num: 1448, Episode T: 1000, Reward: 5497.447
+----------------------------------------
+Evaluation at 715000 time steps
+Average total reward over 10 episodes: 2153.355
+Total time passed: 6114.97 minutes
+----------------------------------------
+Total T: 715679, Episode Num: 1449, Episode T: 1000, Reward: 5435.540
+Total T: 716679, Episode Num: 1450, Episode T: 1000, Reward: 5454.763
+Total T: 717679, Episode Num: 1451, Episode T: 1000, Reward: 5325.429
+Total T: 718679, Episode Num: 1452, Episode T: 1000, Reward: 5278.103
+Total T: 719679, Episode Num: 1453, Episode T: 1000, Reward: 5511.458
+----------------------------------------
+Evaluation at 720000 time steps
+Average total reward over 10 episodes: 5517.454
+Total time passed: 6119.07 minutes
+----------------------------------------
+Total T: 720679, Episode Num: 1454, Episode T: 1000, Reward: 5427.212
+Total T: 721679, Episode Num: 1455, Episode T: 1000, Reward: 5441.603
+Total T: 722679, Episode Num: 1456, Episode T: 1000, Reward: 5267.753
+Total T: 723679, Episode Num: 1457, Episode T: 1000, Reward: 5223.397
+Total T: 724679, Episode Num: 1458, Episode T: 1000, Reward: 5290.802
+----------------------------------------
+Evaluation at 725000 time steps
+Average total reward over 10 episodes: 5501.817
+Total time passed: 6123.2 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 725679, Episode Num: 1459, Episode T: 1000, Reward: 5385.574
+Total T: 726679, Episode Num: 1460, Episode T: 1000, Reward: 5429.614
+Total T: 727679, Episode Num: 1461, Episode T: 1000, Reward: 5416.299
+Total T: 728679, Episode Num: 1462, Episode T: 1000, Reward: 5364.403
+Total T: 729679, Episode Num: 1463, Episode T: 1000, Reward: 5441.660
+----------------------------------------
+Evaluation at 730000 time steps
+Average total reward over 10 episodes: 5252.682
+Total time passed: 6398.56 minutes
+----------------------------------------
+Total T: 730679, Episode Num: 1464, Episode T: 1000, Reward: 5484.542
+Total T: 731679, Episode Num: 1465, Episode T: 1000, Reward: 5457.749
+Total T: 732679, Episode Num: 1466, Episode T: 1000, Reward: 5420.982
+Total T: 733679, Episode Num: 1467, Episode T: 1000, Reward: 5193.588
+Total T: 734679, Episode Num: 1468, Episode T: 1000, Reward: 5362.151
+----------------------------------------
+Evaluation at 735000 time steps
+Average total reward over 10 episodes: 5103.898
+Total time passed: 6402.68 minutes
+----------------------------------------
+Total T: 735679, Episode Num: 1469, Episode T: 1000, Reward: 5430.357
+Total T: 736679, Episode Num: 1470, Episode T: 1000, Reward: 5371.775
+Total T: 737679, Episode Num: 1471, Episode T: 1000, Reward: 5492.348
+Total T: 738679, Episode Num: 1472, Episode T: 1000, Reward: 5459.521
+Total T: 739679, Episode Num: 1473, Episode T: 1000, Reward: 5500.179
+----------------------------------------
+Evaluation at 740000 time steps
+Average total reward over 10 episodes: 5605.746
+Total time passed: 6406.88 minutes
+----------------------------------------
+Total T: 740679, Episode Num: 1474, Episode T: 1000, Reward: 5492.228
+Total T: 741679, Episode Num: 1475, Episode T: 1000, Reward: 5465.371
+Total T: 742679, Episode Num: 1476, Episode T: 1000, Reward: 5470.753
+Total T: 743679, Episode Num: 1477, Episode T: 1000, Reward: 5337.720
+Total T: 744679, Episode Num: 1478, Episode T: 1000, Reward: 5387.089
+----------------------------------------
+Evaluation at 745000 time steps
+Average total reward over 10 episodes: 5577.820
+Total time passed: 6411.11 minutes
+----------------------------------------
+Total T: 745679, Episode Num: 1479, Episode T: 1000, Reward: 5488.762
+Total T: 746679, Episode Num: 1480, Episode T: 1000, Reward: 5482.652
+Total T: 746978, Episode Num: 1481, Episode T: 299, Reward: 1240.860
+Total T: 747978, Episode Num: 1482, Episode T: 1000, Reward: 5521.542
+Total T: 748978, Episode Num: 1483, Episode T: 1000, Reward: 5401.407
+Total T: 749978, Episode Num: 1484, Episode T: 1000, Reward: 5448.376
+----------------------------------------
+Evaluation at 750000 time steps
+Average total reward over 10 episodes: 5402.364
+Total time passed: 6415.29 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 750978, Episode Num: 1485, Episode T: 1000, Reward: 5447.989
+Total T: 751978, Episode Num: 1486, Episode T: 1000, Reward: 5415.352
+Total T: 752978, Episode Num: 1487, Episode T: 1000, Reward: 5411.764
+Total T: 753978, Episode Num: 1488, Episode T: 1000, Reward: 5363.475
+Total T: 754978, Episode Num: 1489, Episode T: 1000, Reward: 5416.400
+----------------------------------------
+Evaluation at 755000 time steps
+Average total reward over 10 episodes: 5576.487
+Total time passed: 6711.63 minutes
+----------------------------------------
+Total T: 755419, Episode Num: 1490, Episode T: 441, Reward: 2041.097
+Total T: 756419, Episode Num: 1491, Episode T: 1000, Reward: 5423.754
+Total T: 756931, Episode Num: 1492, Episode T: 512, Reward: 2508.122
+Total T: 757931, Episode Num: 1493, Episode T: 1000, Reward: 5506.698
+Total T: 758931, Episode Num: 1494, Episode T: 1000, Reward: 5468.512
+Total T: 759931, Episode Num: 1495, Episode T: 1000, Reward: 5456.016
+----------------------------------------
+Evaluation at 760000 time steps
+Average total reward over 10 episodes: 4572.596
+Total time passed: 6715.81 minutes
+----------------------------------------
+Total T: 760931, Episode Num: 1496, Episode T: 1000, Reward: 5364.788
+Total T: 761931, Episode Num: 1497, Episode T: 1000, Reward: 5476.343
+Total T: 762931, Episode Num: 1498, Episode T: 1000, Reward: 5551.151
+Total T: 763931, Episode Num: 1499, Episode T: 1000, Reward: 5461.736
+Total T: 764931, Episode Num: 1500, Episode T: 1000, Reward: 5455.096
+----------------------------------------
+Evaluation at 765000 time steps
+Average total reward over 10 episodes: 5575.053
+Total time passed: 6720.41 minutes
+----------------------------------------
+Total T: 765931, Episode Num: 1501, Episode T: 1000, Reward: 5465.481
+Total T: 766931, Episode Num: 1502, Episode T: 1000, Reward: 5396.669
+Total T: 767931, Episode Num: 1503, Episode T: 1000, Reward: 5408.448
+Total T: 768931, Episode Num: 1504, Episode T: 1000, Reward: 5470.592
+Total T: 769931, Episode Num: 1505, Episode T: 1000, Reward: 5501.230
+----------------------------------------
+Evaluation at 770000 time steps
+Average total reward over 10 episodes: 5570.827
+Total time passed: 6725.25 minutes
+----------------------------------------
+Total T: 770931, Episode Num: 1506, Episode T: 1000, Reward: 5431.701
+Total T: 771931, Episode Num: 1507, Episode T: 1000, Reward: 5444.499
+Total T: 772931, Episode Num: 1508, Episode T: 1000, Reward: 5521.658
+Total T: 773931, Episode Num: 1509, Episode T: 1000, Reward: 5422.865
+Total T: 774931, Episode Num: 1510, Episode T: 1000, Reward: 5461.482
+----------------------------------------
+Evaluation at 775000 time steps
+Average total reward over 10 episodes: 4560.053
+Total time passed: 6729.95 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 775931, Episode Num: 1511, Episode T: 1000, Reward: 5485.051
+Total T: 776931, Episode Num: 1512, Episode T: 1000, Reward: 5502.195
+Total T: 777931, Episode Num: 1513, Episode T: 1000, Reward: 5513.684
+Total T: 778931, Episode Num: 1514, Episode T: 1000, Reward: 5311.682
+Total T: 779931, Episode Num: 1515, Episode T: 1000, Reward: 5501.514
+----------------------------------------
+Evaluation at 780000 time steps
+Average total reward over 10 episodes: 5626.506
+Total time passed: 7049.58 minutes
+----------------------------------------
+Total T: 780931, Episode Num: 1516, Episode T: 1000, Reward: 5493.091
+Total T: 781931, Episode Num: 1517, Episode T: 1000, Reward: 5434.664
+Total T: 782931, Episode Num: 1518, Episode T: 1000, Reward: 5514.457
+Total T: 783931, Episode Num: 1519, Episode T: 1000, Reward: 5440.275
+Total T: 784931, Episode Num: 1520, Episode T: 1000, Reward: 5464.263
+----------------------------------------
+Evaluation at 785000 time steps
+Average total reward over 10 episodes: 5520.726
+Total time passed: 7054.27 minutes
+----------------------------------------
+Total T: 785931, Episode Num: 1521, Episode T: 1000, Reward: 5418.940
+Total T: 786931, Episode Num: 1522, Episode T: 1000, Reward: 5329.717
+Total T: 787931, Episode Num: 1523, Episode T: 1000, Reward: 5377.632
+Total T: 788931, Episode Num: 1524, Episode T: 1000, Reward: 5438.424
+Total T: 789931, Episode Num: 1525, Episode T: 1000, Reward: 5562.117
+----------------------------------------
+Evaluation at 790000 time steps
+Average total reward over 10 episodes: 5604.459
+Total time passed: 7059.06 minutes
+----------------------------------------
+Total T: 790931, Episode Num: 1526, Episode T: 1000, Reward: 5438.223
+Total T: 791931, Episode Num: 1527, Episode T: 1000, Reward: 5478.536
+Total T: 792931, Episode Num: 1528, Episode T: 1000, Reward: 5464.422
+Total T: 793931, Episode Num: 1529, Episode T: 1000, Reward: 5507.234
+Total T: 794931, Episode Num: 1530, Episode T: 1000, Reward: 5420.981
+----------------------------------------
+Evaluation at 795000 time steps
+Average total reward over 10 episodes: 3165.703
+Total time passed: 7063.88 minutes
+----------------------------------------
+Total T: 795931, Episode Num: 1531, Episode T: 1000, Reward: 5401.258
+Total T: 796931, Episode Num: 1532, Episode T: 1000, Reward: 5479.708
+Total T: 797931, Episode Num: 1533, Episode T: 1000, Reward: 5372.450
+Total T: 798931, Episode Num: 1534, Episode T: 1000, Reward: 5470.038
+Total T: 799931, Episode Num: 1535, Episode T: 1000, Reward: 5440.672
+----------------------------------------
+Evaluation at 800000 time steps
+Average total reward over 10 episodes: 5538.470
+Total time passed: 7068.76 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 800931, Episode Num: 1536, Episode T: 1000, Reward: 5478.922
+Total T: 801931, Episode Num: 1537, Episode T: 1000, Reward: 5490.226
+Total T: 802931, Episode Num: 1538, Episode T: 1000, Reward: 5477.390
+Total T: 803931, Episode Num: 1539, Episode T: 1000, Reward: 5483.581
+Total T: 804931, Episode Num: 1540, Episode T: 1000, Reward: 5480.579
+----------------------------------------
+Evaluation at 805000 time steps
+Average total reward over 10 episodes: 5575.691
+Total time passed: 7412.47 minutes
+----------------------------------------
+Total T: 805931, Episode Num: 1541, Episode T: 1000, Reward: 5497.599
+Total T: 806931, Episode Num: 1542, Episode T: 1000, Reward: 5395.362
+Total T: 807931, Episode Num: 1543, Episode T: 1000, Reward: 5396.451
+Total T: 808931, Episode Num: 1544, Episode T: 1000, Reward: 5501.454
+Total T: 809931, Episode Num: 1545, Episode T: 1000, Reward: 5515.051
+----------------------------------------
+Evaluation at 810000 time steps
+Average total reward over 10 episodes: 5594.411
+Total time passed: 7417.14 minutes
+----------------------------------------
+Total T: 810931, Episode Num: 1546, Episode T: 1000, Reward: 5521.019
+Total T: 811931, Episode Num: 1547, Episode T: 1000, Reward: 5538.838
+Total T: 812931, Episode Num: 1548, Episode T: 1000, Reward: 5515.247
+Total T: 813931, Episode Num: 1549, Episode T: 1000, Reward: 5507.768
+Total T: 814931, Episode Num: 1550, Episode T: 1000, Reward: 5505.828
+----------------------------------------
+Evaluation at 815000 time steps
+Average total reward over 10 episodes: 5694.993
+Total time passed: 7421.8 minutes
+----------------------------------------
+Total T: 815931, Episode Num: 1551, Episode T: 1000, Reward: 5506.296
+Total T: 816931, Episode Num: 1552, Episode T: 1000, Reward: 5474.001
+Total T: 817931, Episode Num: 1553, Episode T: 1000, Reward: 5497.177
+Total T: 818931, Episode Num: 1554, Episode T: 1000, Reward: 5503.678
+Total T: 819931, Episode Num: 1555, Episode T: 1000, Reward: 5482.489
+----------------------------------------
+Evaluation at 820000 time steps
+Average total reward over 10 episodes: 5608.136
+Total time passed: 7426.52 minutes
+----------------------------------------
+Total T: 820931, Episode Num: 1556, Episode T: 1000, Reward: 5441.479
+Total T: 821163, Episode Num: 1557, Episode T: 232, Reward: 896.283
+Total T: 822163, Episode Num: 1558, Episode T: 1000, Reward: 5542.581
+Total T: 823163, Episode Num: 1559, Episode T: 1000, Reward: 5478.968
+Total T: 824163, Episode Num: 1560, Episode T: 1000, Reward: 5447.485
+----------------------------------------
+Evaluation at 825000 time steps
+Average total reward over 10 episodes: 5708.242
+Total time passed: 7431.15 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 825163, Episode Num: 1561, Episode T: 1000, Reward: 5508.986
+Total T: 826163, Episode Num: 1562, Episode T: 1000, Reward: 5495.911
+Total T: 827163, Episode Num: 1563, Episode T: 1000, Reward: 5421.473
+Total T: 828163, Episode Num: 1564, Episode T: 1000, Reward: 5499.501
+Total T: 829163, Episode Num: 1565, Episode T: 1000, Reward: 5510.227
+----------------------------------------
+Evaluation at 830000 time steps
+Average total reward over 10 episodes: 5610.859
+Total time passed: 7798.22 minutes
+----------------------------------------
+Total T: 830163, Episode Num: 1566, Episode T: 1000, Reward: 5449.182
+Total T: 831163, Episode Num: 1567, Episode T: 1000, Reward: 5529.396
+Total T: 832163, Episode Num: 1568, Episode T: 1000, Reward: 5512.239
+Total T: 833163, Episode Num: 1569, Episode T: 1000, Reward: 5490.260
+Total T: 834163, Episode Num: 1570, Episode T: 1000, Reward: 5490.484
+----------------------------------------
+Evaluation at 835000 time steps
+Average total reward over 10 episodes: 5640.045
+Total time passed: 7802.94 minutes
+----------------------------------------
+Total T: 835163, Episode Num: 1571, Episode T: 1000, Reward: 5485.871
+Total T: 836163, Episode Num: 1572, Episode T: 1000, Reward: 5496.056
+Total T: 837163, Episode Num: 1573, Episode T: 1000, Reward: 5513.473
+Total T: 838163, Episode Num: 1574, Episode T: 1000, Reward: 5516.503
+Total T: 839163, Episode Num: 1575, Episode T: 1000, Reward: 5398.347
+Total T: 839390, Episode Num: 1576, Episode T: 227, Reward: 933.912
+----------------------------------------
+Evaluation at 840000 time steps
+Average total reward over 10 episodes: 5024.245
+Total time passed: 7807.59 minutes
+----------------------------------------
+Total T: 840390, Episode Num: 1577, Episode T: 1000, Reward: 5473.436
+Total T: 841390, Episode Num: 1578, Episode T: 1000, Reward: 5499.883
+Total T: 842390, Episode Num: 1579, Episode T: 1000, Reward: 5388.128
+Total T: 843390, Episode Num: 1580, Episode T: 1000, Reward: 5486.940
+Total T: 844390, Episode Num: 1581, Episode T: 1000, Reward: 5505.919
+----------------------------------------
+Evaluation at 845000 time steps
+Average total reward over 10 episodes: 5628.641
+Total time passed: 7812.29 minutes
+----------------------------------------
+Total T: 845390, Episode Num: 1582, Episode T: 1000, Reward: 5532.927
+Total T: 846390, Episode Num: 1583, Episode T: 1000, Reward: 5558.248
+Total T: 847390, Episode Num: 1584, Episode T: 1000, Reward: 5543.962
+Total T: 848390, Episode Num: 1585, Episode T: 1000, Reward: 5506.982
+Total T: 849390, Episode Num: 1586, Episode T: 1000, Reward: 5470.235
+----------------------------------------
+Evaluation at 850000 time steps
+Average total reward over 10 episodes: 5652.740
+Total time passed: 7816.88 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 850390, Episode Num: 1587, Episode T: 1000, Reward: 5497.626
+Total T: 851390, Episode Num: 1588, Episode T: 1000, Reward: 5539.315
+Total T: 852390, Episode Num: 1589, Episode T: 1000, Reward: 5511.423
+Total T: 853390, Episode Num: 1590, Episode T: 1000, Reward: 5501.992
+Total T: 854390, Episode Num: 1591, Episode T: 1000, Reward: 5547.344
+----------------------------------------
+Evaluation at 855000 time steps
+Average total reward over 10 episodes: 4553.680
+Total time passed: 8207.36 minutes
+----------------------------------------
+Total T: 855390, Episode Num: 1592, Episode T: 1000, Reward: 5449.785
+Total T: 856390, Episode Num: 1593, Episode T: 1000, Reward: 5460.386
+Total T: 857390, Episode Num: 1594, Episode T: 1000, Reward: 5215.403
+Total T: 858390, Episode Num: 1595, Episode T: 1000, Reward: 5464.670
+Total T: 859390, Episode Num: 1596, Episode T: 1000, Reward: 5485.520
+----------------------------------------
+Evaluation at 860000 time steps
+Average total reward over 10 episodes: 5124.746
+Total time passed: 8211.84 minutes
+----------------------------------------
+Total T: 860390, Episode Num: 1597, Episode T: 1000, Reward: 5369.308
+Total T: 861390, Episode Num: 1598, Episode T: 1000, Reward: 5464.428
+Total T: 862390, Episode Num: 1599, Episode T: 1000, Reward: 5570.395
+Total T: 863390, Episode Num: 1600, Episode T: 1000, Reward: 5297.922
+Total T: 864390, Episode Num: 1601, Episode T: 1000, Reward: 5505.311
+----------------------------------------
+Evaluation at 865000 time steps
+Average total reward over 10 episodes: 5629.026
+Total time passed: 8216.03 minutes
+----------------------------------------
+Total T: 865390, Episode Num: 1602, Episode T: 1000, Reward: 5431.038
+Total T: 866390, Episode Num: 1603, Episode T: 1000, Reward: 5496.412
+Total T: 867390, Episode Num: 1604, Episode T: 1000, Reward: 5502.737
+Total T: 868390, Episode Num: 1605, Episode T: 1000, Reward: 5511.294
+Total T: 869390, Episode Num: 1606, Episode T: 1000, Reward: 5615.977
+----------------------------------------
+Evaluation at 870000 time steps
+Average total reward over 10 episodes: 4594.825
+Total time passed: 8220.51 minutes
+----------------------------------------
+Total T: 870390, Episode Num: 1607, Episode T: 1000, Reward: 5304.562
+Total T: 871390, Episode Num: 1608, Episode T: 1000, Reward: 5516.622
+Total T: 872390, Episode Num: 1609, Episode T: 1000, Reward: 5410.080
+Total T: 873390, Episode Num: 1610, Episode T: 1000, Reward: 5507.351
+Total T: 873471, Episode Num: 1611, Episode T: 81, Reward: 208.489
+Total T: 873730, Episode Num: 1612, Episode T: 259, Reward: 1033.355
+Total T: 874730, Episode Num: 1613, Episode T: 1000, Reward: 5530.018
+----------------------------------------
+Evaluation at 875000 time steps
+Average total reward over 10 episodes: 5534.451
+Total time passed: 8225.02 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 875730, Episode Num: 1614, Episode T: 1000, Reward: 5509.394
+Total T: 876730, Episode Num: 1615, Episode T: 1000, Reward: 5462.550
+Total T: 877730, Episode Num: 1616, Episode T: 1000, Reward: 5462.235
+Total T: 878730, Episode Num: 1617, Episode T: 1000, Reward: 5470.926
+Total T: 879730, Episode Num: 1618, Episode T: 1000, Reward: 5474.970
+----------------------------------------
+Evaluation at 880000 time steps
+Average total reward over 10 episodes: 5683.650
+Total time passed: 8637.7 minutes
+----------------------------------------
+Total T: 880730, Episode Num: 1619, Episode T: 1000, Reward: 5518.632
+Total T: 881730, Episode Num: 1620, Episode T: 1000, Reward: 5562.160
+Total T: 882730, Episode Num: 1621, Episode T: 1000, Reward: 5500.207
+Total T: 883730, Episode Num: 1622, Episode T: 1000, Reward: 5516.737
+Total T: 884730, Episode Num: 1623, Episode T: 1000, Reward: 5506.158
+----------------------------------------
+Evaluation at 885000 time steps
+Average total reward over 10 episodes: 5640.003
+Total time passed: 8642.09 minutes
+----------------------------------------
+Total T: 885730, Episode Num: 1624, Episode T: 1000, Reward: 5548.892
+Total T: 886730, Episode Num: 1625, Episode T: 1000, Reward: 5480.428
+Total T: 887730, Episode Num: 1626, Episode T: 1000, Reward: 5662.207
+Total T: 888730, Episode Num: 1627, Episode T: 1000, Reward: 5543.241
+Total T: 889730, Episode Num: 1628, Episode T: 1000, Reward: 5369.444
+----------------------------------------
+Evaluation at 890000 time steps
+Average total reward over 10 episodes: 5578.525
+Total time passed: 8646.14 minutes
+----------------------------------------
+Total T: 890730, Episode Num: 1629, Episode T: 1000, Reward: 5459.537
+Total T: 891730, Episode Num: 1630, Episode T: 1000, Reward: 5506.844
+Total T: 892730, Episode Num: 1631, Episode T: 1000, Reward: 5593.367
+Total T: 893313, Episode Num: 1632, Episode T: 583, Reward: 2839.637
+Total T: 894313, Episode Num: 1633, Episode T: 1000, Reward: 5421.893
+----------------------------------------
+Evaluation at 895000 time steps
+Average total reward over 10 episodes: 5669.646
+Total time passed: 8650.56 minutes
+----------------------------------------
+Total T: 895313, Episode Num: 1634, Episode T: 1000, Reward: 5446.515
+Total T: 896313, Episode Num: 1635, Episode T: 1000, Reward: 5594.564
+Total T: 897313, Episode Num: 1636, Episode T: 1000, Reward: 5377.118
+Total T: 898313, Episode Num: 1637, Episode T: 1000, Reward: 5607.242
+Total T: 899313, Episode Num: 1638, Episode T: 1000, Reward: 5531.267
+----------------------------------------
+Evaluation at 900000 time steps
+Average total reward over 10 episodes: 5258.740
+Total time passed: 8655.01 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 900313, Episode Num: 1639, Episode T: 1000, Reward: 5585.117
+Total T: 901313, Episode Num: 1640, Episode T: 1000, Reward: 5525.619
+Total T: 902313, Episode Num: 1641, Episode T: 1000, Reward: 5558.995
+Total T: 903313, Episode Num: 1642, Episode T: 1000, Reward: 5434.968
+Total T: 904313, Episode Num: 1643, Episode T: 1000, Reward: 5553.204
+----------------------------------------
+Evaluation at 905000 time steps
+Average total reward over 10 episodes: 5645.753
+Total time passed: 9089.48 minutes
+----------------------------------------
+Total T: 905313, Episode Num: 1644, Episode T: 1000, Reward: 5402.819
+Total T: 906313, Episode Num: 1645, Episode T: 1000, Reward: 5383.919
+Total T: 907313, Episode Num: 1646, Episode T: 1000, Reward: 5489.016
+Total T: 908313, Episode Num: 1647, Episode T: 1000, Reward: 5619.545
+Total T: 909313, Episode Num: 1648, Episode T: 1000, Reward: 5383.065
+----------------------------------------
+Evaluation at 910000 time steps
+Average total reward over 10 episodes: 5733.598
+Total time passed: 9093.88 minutes
+----------------------------------------
+Total T: 910313, Episode Num: 1649, Episode T: 1000, Reward: 5544.160
+Total T: 911313, Episode Num: 1650, Episode T: 1000, Reward: 5410.545
+Total T: 912313, Episode Num: 1651, Episode T: 1000, Reward: 5414.358
+Total T: 913313, Episode Num: 1652, Episode T: 1000, Reward: 5310.275
+Total T: 914313, Episode Num: 1653, Episode T: 1000, Reward: 5329.228
+----------------------------------------
+Evaluation at 915000 time steps
+Average total reward over 10 episodes: 5619.278
+Total time passed: 9098.28 minutes
+----------------------------------------
+Total T: 915313, Episode Num: 1654, Episode T: 1000, Reward: 5516.746
+Total T: 916313, Episode Num: 1655, Episode T: 1000, Reward: 5485.414
+Total T: 917313, Episode Num: 1656, Episode T: 1000, Reward: 5479.923
+Total T: 917851, Episode Num: 1657, Episode T: 538, Reward: 2604.246
+Total T: 918851, Episode Num: 1658, Episode T: 1000, Reward: 5603.894
+Total T: 919851, Episode Num: 1659, Episode T: 1000, Reward: 5521.901
+----------------------------------------
+Evaluation at 920000 time steps
+Average total reward over 10 episodes: 5654.972
+Total time passed: 9102.82 minutes
+----------------------------------------
+Total T: 920851, Episode Num: 1660, Episode T: 1000, Reward: 5577.701
+Total T: 921851, Episode Num: 1661, Episode T: 1000, Reward: 5503.067
+Total T: 922851, Episode Num: 1662, Episode T: 1000, Reward: 5606.038
+Total T: 923851, Episode Num: 1663, Episode T: 1000, Reward: 5433.932
+Total T: 924851, Episode Num: 1664, Episode T: 1000, Reward: 5603.555
+----------------------------------------
+Evaluation at 925000 time steps
+Average total reward over 10 episodes: 5517.427
+Total time passed: 9107.52 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+----------------------------------------
+Loaded experiment
+Starting from: 925000 time steps.
+----------------------------------------
+----------------------------------------
+Experiment
+----------------------------------------
+Algorithm:	MR.Q
+Env:		Gym-Walker2d-v4
+Seed:		2
+----------------------------------------
+Environment hyperparameters
+----------------------------------------
+Obs shape:		(17,)
+Action dim:		6
+Discrete actions:	False
+Pixel observations:	False
+----------------------------------------
+Agent hyperparameters
+----------------------------------------
+Hyperparameters(batch_size=256,
+                buffer_size=1000000,
+                discount=0.99,
+                target_update_freq=250,
+                buffer_size_before_training=10000,
+                exploration_noise=0.2,
+                target_policy_noise=0.2,
+                noise_clip=0.3,
+                dyn_weight=1.0,
+                reward_weight=0.1,
+                done_weight=0.1,
+                prioritized=True,
+                alpha=0.4,
+                min_priority=1.0,
+                enc_horizon=5,
+                Q_horizon=3,
+                zs_dim=512,
+                zsa_dim=512,
+                za_dim=256,
+                enc_hdim=512,
+                enc_activ='elu',
+                enc_lr=0.0001,
+                enc_wd=0.0001,
+                pixel_augs=True,
+                value_hdim=512,
+                value_activ='elu',
+                value_lr=0.0003,
+                value_wd=0.0001,
+                value_grad_clip=20.0,
+                policy_hdim=512,
+                policy_activ='relu',
+                policy_lr=0.0003,
+                policy_wd=0.0001,
+                gumbel_tau=10.0,
+                pre_activ_weight=1e-05,
+                num_bins=65,
+                lower=-10.0,
+                upper=10.0)
+----------------------------------------
+Total T: 926000, Episode Num: 1666, Episode T: 1000, Reward: 5391.769
+Total T: 927000, Episode Num: 1667, Episode T: 1000, Reward: 5082.184
+Total T: 928000, Episode Num: 1668, Episode T: 1000, Reward: 5377.983
+Total T: 929000, Episode Num: 1669, Episode T: 1000, Reward: 5554.137
+Total T: 930000, Episode Num: 1670, Episode T: 1000, Reward: 5633.175
+----------------------------------------
+Evaluation at 930000 time steps
+Average total reward over 10 episodes: 5587.178
+Total time passed: 9565.78 minutes
+----------------------------------------
+Total T: 931000, Episode Num: 1671, Episode T: 1000, Reward: 5539.580
+Total T: 932000, Episode Num: 1672, Episode T: 1000, Reward: 5555.987
+Total T: 933000, Episode Num: 1673, Episode T: 1000, Reward: 5526.806
+Total T: 934000, Episode Num: 1674, Episode T: 1000, Reward: 5516.504
+Total T: 935000, Episode Num: 1675, Episode T: 1000, Reward: 5593.553
+----------------------------------------
+Evaluation at 935000 time steps
+Average total reward over 10 episodes: 5444.122
+Total time passed: 9571.49 minutes
+----------------------------------------
+Total T: 936000, Episode Num: 1676, Episode T: 1000, Reward: 5481.973
+Total T: 937000, Episode Num: 1677, Episode T: 1000, Reward: 5624.572
+Total T: 938000, Episode Num: 1678, Episode T: 1000, Reward: 5431.007
+Total T: 939000, Episode Num: 1679, Episode T: 1000, Reward: 5593.355
+Total T: 940000, Episode Num: 1680, Episode T: 1000, Reward: 5426.092
+----------------------------------------
+Evaluation at 940000 time steps
+Average total reward over 10 episodes: 5658.961
+Total time passed: 9577.17 minutes
+----------------------------------------
+Total T: 941000, Episode Num: 1681, Episode T: 1000, Reward: 5544.919
+Total T: 942000, Episode Num: 1682, Episode T: 1000, Reward: 5415.140
+Total T: 943000, Episode Num: 1683, Episode T: 1000, Reward: 5607.978
+Total T: 944000, Episode Num: 1684, Episode T: 1000, Reward: 5517.068
+Total T: 945000, Episode Num: 1685, Episode T: 1000, Reward: 5530.079
+----------------------------------------
+Evaluation at 945000 time steps
+Average total reward over 10 episodes: 5420.210
+Total time passed: 9582.86 minutes
+----------------------------------------
+Total T: 946000, Episode Num: 1686, Episode T: 1000, Reward: 5518.515
+Total T: 947000, Episode Num: 1687, Episode T: 1000, Reward: 5495.236
+Total T: 948000, Episode Num: 1688, Episode T: 1000, Reward: 5567.797
+Total T: 949000, Episode Num: 1689, Episode T: 1000, Reward: 5581.176
+Total T: 950000, Episode Num: 1690, Episode T: 1000, Reward: 5566.205
+----------------------------------------
+Evaluation at 950000 time steps
+Average total reward over 10 episodes: 4494.151
+Total time passed: 9588.53 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 951000, Episode Num: 1691, Episode T: 1000, Reward: 5517.713
+Total T: 952000, Episode Num: 1692, Episode T: 1000, Reward: 5558.340
+Total T: 953000, Episode Num: 1693, Episode T: 1000, Reward: 5516.477
+Total T: 954000, Episode Num: 1694, Episode T: 1000, Reward: 5580.710
+Total T: 955000, Episode Num: 1695, Episode T: 1000, Reward: 5559.386
+----------------------------------------
+Evaluation at 955000 time steps
+Average total reward over 10 episodes: 5629.359
+Total time passed: 9623.55 minutes
+----------------------------------------
+Total T: 956000, Episode Num: 1696, Episode T: 1000, Reward: 5610.883
+Total T: 956559, Episode Num: 1697, Episode T: 559, Reward: 2923.589
+Total T: 957559, Episode Num: 1698, Episode T: 1000, Reward: 5608.805
+Total T: 958559, Episode Num: 1699, Episode T: 1000, Reward: 5544.940
+Total T: 959559, Episode Num: 1700, Episode T: 1000, Reward: 5604.439
+----------------------------------------
+Evaluation at 960000 time steps
+Average total reward over 10 episodes: 4350.378
+Total time passed: 9629.44 minutes
+----------------------------------------
+Total T: 960559, Episode Num: 1701, Episode T: 1000, Reward: 5663.805
+Total T: 961559, Episode Num: 1702, Episode T: 1000, Reward: 5409.124
+Total T: 962559, Episode Num: 1703, Episode T: 1000, Reward: 5654.649
+Total T: 963559, Episode Num: 1704, Episode T: 1000, Reward: 5632.990
+Total T: 963841, Episode Num: 1705, Episode T: 282, Reward: 1207.016
+Total T: 964841, Episode Num: 1706, Episode T: 1000, Reward: 5589.381
+----------------------------------------
+Evaluation at 965000 time steps
+Average total reward over 10 episodes: 5760.631
+Total time passed: 9635.09 minutes
+----------------------------------------
+Total T: 965841, Episode Num: 1707, Episode T: 1000, Reward: 5617.819
+Total T: 966841, Episode Num: 1708, Episode T: 1000, Reward: 5551.770
+Total T: 967841, Episode Num: 1709, Episode T: 1000, Reward: 5488.467
+Total T: 968841, Episode Num: 1710, Episode T: 1000, Reward: 5421.525
+Total T: 969841, Episode Num: 1711, Episode T: 1000, Reward: 5542.507
+----------------------------------------
+Evaluation at 970000 time steps
+Average total reward over 10 episodes: 4540.050
+Total time passed: 9640.76 minutes
+----------------------------------------
+Total T: 970448, Episode Num: 1712, Episode T: 607, Reward: 3025.695
+Total T: 971448, Episode Num: 1713, Episode T: 1000, Reward: 5657.163
+Total T: 972448, Episode Num: 1714, Episode T: 1000, Reward: 5617.080
+Total T: 973448, Episode Num: 1715, Episode T: 1000, Reward: 5615.248
+Total T: 974448, Episode Num: 1716, Episode T: 1000, Reward: 5563.230
+----------------------------------------
+Evaluation at 975000 time steps
+Average total reward over 10 episodes: 5763.534
+Total time passed: 9646.44 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------
+Total T: 975448, Episode Num: 1717, Episode T: 1000, Reward: 5646.076
+Total T: 976448, Episode Num: 1718, Episode T: 1000, Reward: 5664.125
+Total T: 977448, Episode Num: 1719, Episode T: 1000, Reward: 5562.077
+Total T: 978448, Episode Num: 1720, Episode T: 1000, Reward: 5652.313
+Total T: 979448, Episode Num: 1721, Episode T: 1000, Reward: 5625.393
+----------------------------------------
+Evaluation at 980000 time steps
+Average total reward over 10 episodes: 5569.531
+Total time passed: 9710.14 minutes
+----------------------------------------
+Total T: 980448, Episode Num: 1722, Episode T: 1000, Reward: 5558.899
+Total T: 981448, Episode Num: 1723, Episode T: 1000, Reward: 5598.902
+Total T: 982448, Episode Num: 1724, Episode T: 1000, Reward: 5642.549
+Total T: 982937, Episode Num: 1725, Episode T: 489, Reward: 2466.367
+Total T: 983937, Episode Num: 1726, Episode T: 1000, Reward: 5467.794
+Total T: 984937, Episode Num: 1727, Episode T: 1000, Reward: 5485.907
+----------------------------------------
+Evaluation at 985000 time steps
+Average total reward over 10 episodes: 4464.601
+Total time passed: 9715.79 minutes
+----------------------------------------
+Total T: 985937, Episode Num: 1728, Episode T: 1000, Reward: 5457.623
+Total T: 986937, Episode Num: 1729, Episode T: 1000, Reward: 5505.223
+Total T: 987937, Episode Num: 1730, Episode T: 1000, Reward: 5637.281
+Total T: 988890, Episode Num: 1731, Episode T: 953, Reward: 5198.897
+Total T: 989890, Episode Num: 1732, Episode T: 1000, Reward: 5649.354
+----------------------------------------
+Evaluation at 990000 time steps
+Average total reward over 10 episodes: 4572.387
+Total time passed: 9721.43 minutes
+----------------------------------------
+Total T: 990425, Episode Num: 1733, Episode T: 535, Reward: 2749.876
+Total T: 991425, Episode Num: 1734, Episode T: 1000, Reward: 5596.849
+Total T: 992425, Episode Num: 1735, Episode T: 1000, Reward: 5635.358
+Total T: 993212, Episode Num: 1736, Episode T: 787, Reward: 4256.483
+Total T: 993822, Episode Num: 1737, Episode T: 610, Reward: 3193.635
+Total T: 994822, Episode Num: 1738, Episode T: 1000, Reward: 5506.460
+----------------------------------------
+Evaluation at 995000 time steps
+Average total reward over 10 episodes: 4734.871
+Total time passed: 9727.09 minutes
+----------------------------------------
+Total T: 995048, Episode Num: 1739, Episode T: 226, Reward: 908.640
+Total T: 996048, Episode Num: 1740, Episode T: 1000, Reward: 5638.987
+Total T: 997048, Episode Num: 1741, Episode T: 1000, Reward: 5630.094
+Total T: 998048, Episode Num: 1742, Episode T: 1000, Reward: 5634.531
+Total T: 998569, Episode Num: 1743, Episode T: 521, Reward: 2636.361
+Total T: 999569, Episode Num: 1744, Episode T: 1000, Reward: 5601.437
+----------------------------------------
+Evaluation at 1000000 time steps
+Average total reward over 10 episodes: 5596.022
+Total time passed: 9732.78 minutes
+----------------------------------------
+----------------------------------------
+Saved experiment
+----------------------------------------

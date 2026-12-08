@@ -1,0 +1,10 @@
+env,our_seeds,our_steps_done,paper_steps,our_mean,paper_mean_same_step,ratio_same_step,welch_t,p_value,consistent
+Dmc-acrobot-swingup,1,500000,500000,479.55,567.04,0.846,nan,nan,n/a
+Dmc-cartpole-swingup,4,500000,500000,864.74,866.01,0.999,-2.499,0.0581,yes
+Dmc-cheetah-run,4,500000,500000,912.05,914.19,0.998,-0.475,0.6599,yes
+Dmc-finger-turn_hard,4,500000,500000,944.17,950.49,0.993,-0.204,0.8440,yes
+Dmc-hopper-hop,4,500000,500000,302.22,251.03,1.204,1.707,0.1139,yes
+Dmc-humanoid-run,4,500000,500000,171.48,200.42,0.856,-1.575,0.1468,yes
+Dmc-quadruped-run,4,500000,500000,946.11,947.90,0.998,-0.338,0.7426,yes
+Dmc-reacher-hard,4,500000,500000,976.18,977.26,0.999,-0.374,0.7248,yes
+Dmc-walker-run,4,500000,500000,815.84,793.69,1.028,1.512,0.1586,yes
