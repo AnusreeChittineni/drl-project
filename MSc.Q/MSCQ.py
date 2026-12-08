@@ -124,12 +124,21 @@ class Agent:
         utils.set_instance_vars(self.hp, self)
         self.device = device
 
-        if self.arch == 'feature' and action_features is None:
-            raise ValueError("arch='feature' requires action_features from the environment")
+        # Order matters here. The continuous-action downgrade must come first: a continuous task
+        # legitimately has no action-feature table, and the whole point of phase 5 is that ONE
+        # config runs on every task, so `arch='feature'` must degrade quietly on Cond-* rather
+        # than refuse to build. Only a *discrete* task asking for 'feature' without features is a
+        # real configuration error.
         if self.arch == 'feature' and not discrete:
             # Continuous actions are already features; the lookup table MR.Q replaces does not
             # exist, so there is nothing for the action encoder to generalize over.
+            # Update `hp` as well as the instance attribute: `hp` is what gets logged and saved
+            # into agent_var.npy, and a record claiming 'feature' for a run that actually used
+            # 'onehot' is worse than the crash this replaced.
             self.arch = 'onehot'
+            self.hp.arch = 'onehot'
+        if self.arch == 'feature' and action_features is None:
+            raise ValueError("arch='feature' requires action_features from the environment")
 
         if discrete:  # MR.Q: discrete actions live in [0,1] rather than [-1,1].
             self.exploration_noise *= 0.5

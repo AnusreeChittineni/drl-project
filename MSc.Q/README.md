@@ -35,6 +35,12 @@ source outside the agent's own buffer.
 | [diagnostics.py](diagnostics.py) | Phase 1 measurements |
 | [make_offline.py](make_offline.py) | Offline dataset construction |
 | [configs.py](configs.py) | One named configuration per experimental condition |
+| [scripts/smoke_test.py](scripts/smoke_test.py) | Pre-flight: unit checks of the architecture's claims, then every code path at tiny scale |
+| [scripts/make_jobs.py](scripts/make_jobs.py) | Job lists per phase |
+| [scripts/submit_all.sh](scripts/submit_all.sh) | Submits the programme under the QOS cap, in dependency order |
+| [scripts/run_chunk.sbatch](scripts/run_chunk.sbatch) | Array runner: several runs per task, self-requeueing |
+| [scripts/collect_results.py](scripts/collect_results.py) | Per-run JSON → long and summary CSV, terminal tables |
+| [scripts/plot_results.py](scripts/plot_results.py) | Learning curves, phase bars, score-vs-diversity |
 
 ## The extensions
 
@@ -91,13 +97,38 @@ python baselines.py --baseline gflownet --env Mol-qed
 On Slurm:
 
 ```bash
-python scripts/make_jobs.py --phases phase0 --seeds 3 --out jobs/phase0.txt
-sbatch --array=1-48%16 scripts/run_mscq.sbatch jobs/phase0.txt
-
-DRY=1 bash scripts/submit_all.sh                     # see the whole plan
-bash scripts/submit_all.sh                           # submit every phase, in dependency order
-python scripts/collect_results.py --results ~/mscq_results/results --out ./tables
+sbatch scripts/run_smoke.sbatch                      # pre-flight: every code path, tiny scale
+DRY=1 bash scripts/submit_all.sh                     # see the plan without submitting
+bash scripts/submit_all.sh                           # submit everything, gated on the smoke test
+python scripts/collect_results.py --results ~/mscq_results/results --out ./tables --phase phase2
+python scripts/plot_results.py    --results ~/mscq_results/results --out ./figures --phase phase2
 ```
+
+**The binding constraint is the QOS, not the hardware.** `coc-ice` allows 50 *submitted array
+tasks* per user (`sacctmgr show qos coc-ice` → `MaxSubmitJobsPU=50`), and the programme is 485
+runs, so one task per run cannot be submitted at all — the first attempt failed with
+`QOSMaxSubmitJobPerUserLimit` after three arrays. [scripts/run_chunk.sbatch](scripts/run_chunk.sbatch)
+therefore gives each array task a *chunk* of consecutive job-list lines:
+
+| array | runs | tasks | chunk |
+|---|---|---|---|
+| `prereq` (diagnostics, pretraining, offline datasets) | 11 | 6 | 2 |
+| `main` (phases 0–6 and the baselines) | 474 | 34 | 14 |
+| smoke test | — | 1 | — |
+| | **485** | **41 of 50** | |
+
+Chunking also amortizes conda activation and the fragment-library build across a chunk. Three
+properties make it safe to resubmit the same arrays as the recovery path:
+
+* a run whose results JSON records a terminal `stop_reason` is skipped
+  ([scripts/is_done.py](scripts/is_done.py)), so nothing is run twice;
+* before each run a task checks the clock and requeues itself rather than starting a run it cannot
+  finish, so a run is never killed halfway;
+* the arrays execute from an immutable snapshot of the code in scratch, so editing the repo while
+  485 runs are in flight cannot change what later tasks execute — which would otherwise make the
+  later results quietly incomparable to the earlier ones.
+
+`scripts/run_mscq.sbatch` (one task per run) is kept for re-running a single data point by hand.
 
 ## Metrics
 
