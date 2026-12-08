@@ -119,7 +119,15 @@ def print_table(summary: list[dict], metric: str = 'top_10_auc', configs=None):
     cfgs = configs or sorted({r['config'] for r in summary})
     by = {(r['config'], r['task']): r for r in summary}
     w = max(len(c) for c in cfgs) + 2
-    head = ' ' * w + ''.join(f'{t[:16]:>18s}' for t in tasks) + f'{"MEAN":>18s}'
+    # Tasks every printed config actually has a finite value for. Averaging a row over only the
+    # tasks it happens to have finished rewards a config for its *missing* runs whenever the
+    # absent tasks are the hard ones -- which is how p2_holdout_onehot came out ahead of
+    # p2_feature while having run strictly fewer objectives.
+    present = lambda c, t: (by.get((c, t)) is not None
+                            and np.isfinite(by[(c, t)].get(metric, float('nan'))))
+    common = [t for t in tasks if all(present(c, t) for c in cfgs)]
+    mean_label = f'MEAN[{len(common)}]'
+    head = ' ' * w + ''.join(f'{t[:16]:>18s}' for t in tasks) + f'{mean_label:>18s}'
     print(f'\n{metric} (mean +- s.e. over seeds)')
     print(head)
     print('-' * len(head))
@@ -131,7 +139,8 @@ def print_table(summary: list[dict], metric: str = 'top_10_auc', configs=None):
             if r is None or not np.isfinite(r.get(metric, float('nan'))):
                 line += f'{"-":>18s}'
                 continue
-            vals.append(r[metric])
+            if t in common:
+                vals.append(r[metric])
             se = r.get(f'{metric}_se', 0.0)
             line += f'{r[metric]:>11.4f}±{se:<6.4f}'
         line += f'{np.mean(vals):>18.4f}' if vals else f'{"-":>18s}'
@@ -143,6 +152,8 @@ def main():
     p.add_argument('--results', default='./results')
     p.add_argument('--out', default='./tables')
     p.add_argument('--phase', default='', help='Restrict the printed table to one phase group.')
+    p.add_argument('--include_unfinished', action='store_true',
+                   help='average in runs that have not reached a terminal stop_reason')
     p.add_argument('--metric', default='top_10_auc')
     args = p.parse_args()
 
@@ -164,11 +175,16 @@ def main():
 
     n_runs = len({(r['config'], r['env'], r['seed']) for r in rows})
     print(f'{n_runs} runs, {len(rows)} (run, task) records -> {args.out}/runs_long.csv')
-    incomplete = [r for r in rows if r['stop_reason'] not in
-                  ('oracle_budget', 'timestep_cap', 'offline_done')]
+    TERMINAL = ('oracle_budget', 'timestep_cap', 'offline_done')
+    incomplete = [r for r in rows if r['stop_reason'] not in TERMINAL]
     if incomplete:
-        print(f'WARNING: {len(incomplete)} records from runs that did not finish '
+        print(f'NOTE: excluded {len(incomplete)} records from runs that did not finish '
               f'(stop_reason: {sorted({r["stop_reason"] for r in incomplete})})')
+    if args.include_unfinished:
+        print('      --include_unfinished given: they are being averaged in anyway.')
+    else:
+        rows = [r for r in rows if r['stop_reason'] in TERMINAL]
+        summary = summarize(rows)
     for metric in [args.metric, 'top_10', 'top100_n_circles']:
         print_table(summary, metric, configs_filter)
 
