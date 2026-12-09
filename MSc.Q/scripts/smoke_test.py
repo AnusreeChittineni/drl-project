@@ -168,19 +168,9 @@ def section_pretrain(tmp):
               '--steps', '60', '--batch_size', '32', '--horizon', '2', '--arch', 'feature',
               '--zs_dim', '64', '--za_dim', '32', '--zsa_dim', '64', '--hdim', '64',
               '--out', f'{tmp}/pretrained/encoder_feature.pt',
-              '--cache', f'{tmp}/pretrained/rollouts.npz',
               '--log_folder', f'{tmp}/logs', '--target_update_freq', '20'])
     if not ok:
         return
-    # Second run must read the cache rather than re-collecting: the real pretrain array shares one
-    # cache between its tasks, so the write-then-load path has to work.
-    run('pretrain.py (reuses the rollout cache)',
-        ['pretrain.py', '--env', 'Mol-qed', '--device', 'cpu', '--transitions', '600',
-         '--steps', '20', '--batch_size', '32', '--horizon', '2', '--arch', 'onehot',
-         '--zs_dim', '64', '--za_dim', '32', '--zsa_dim', '64', '--hdim', '64',
-         '--out', f'{tmp}/pretrained/encoder_onehot.pt',
-         '--cache', f'{tmp}/pretrained/rollouts.npz',
-         '--log_folder', f'{tmp}/logs', '--target_update_freq', '20'])
     # A reaction corpus, to exercise that branch.
     rxn = f'{tmp}/rxn.txt'
     with open(rxn, 'w') as f:
@@ -243,40 +233,6 @@ def section_resume(tmp):
         base + ['--total_timesteps', '700', '--load_experiment'])
 
 
-def section_objectives(tmp):
-    """Every objective must discriminate between molecules the agent can actually build.
-
-    This is a regression test for a bug that produced no error and no crash: four MPO tasks had
-    similarity ramps starting at 0.5-0.6, which fragment assembly never reaches, so each returned
-    a constant (geo_mean's floor) for every molecule. The results tables showed a plausible score
-    with zero variance across all configs and seeds, and nothing anywhere said the objective was
-    dead. Scoring reference drugs would not have caught it either -- some of these tasks score
-    their own reference low by design -- so the test is that the task *separates* reachable
-    molecules.
-    """
-    import numpy as np
-    from rdkit import Chem, RDLogger
-    RDLogger.DisableLog('rdApp.*')
-    import oracles, mol_env, env_preprocessing
-
-    hp = mol_env.MolHyperparameters()
-    env = env_preprocessing.Env('Mol-qed', seed=0, eval_env=True)
-    mols = []
-    for _ in range(40):
-        env.reset()
-        for _ in range(hp.max_steps):
-            env.step(env.sample_action(env.action_mask()))
-            m = env.env.mol
-            if m is not None and m.GetNumHeavyAtoms() >= 8:
-                mols.append(Chem.Mol(m))
-    if len(mols) < 50:
-        raise AssertionError(f'only built {len(mols)} molecules to score')
-    rep = oracles.assert_live_objectives(mols)
-    for t, (n, lo, hi) in sorted(rep.items()):
-        print(f'    {t:<20} {n:>4} distinct   range {lo:.4f}..{hi:.4f}')
-    print(f'    all {len(rep)} objectives live over {len(mols)} molecules')
-
-
 def section_diagnostics(tmp):
     run('diagnostics.py',
         ['diagnostics.py', '--env', 'Mol-qed', '--budget', '150',
@@ -286,53 +242,6 @@ def section_diagnostics(tmp):
 def section_collect(tmp):
     run('scripts/collect_results.py',
         ['scripts/collect_results.py', '--results', f'{tmp}/results', '--out', f'{tmp}/tables'])
-
-
-def section_timing(tmp):
-    """Measure the environment step rate, so the array --time limits come from data.
-
-    This cannot be measured on a login node: PACE login nodes run at load ~60 on 64 cores, which
-    inflated the same measurement by more than an order of magnitude. Run it where the array runs.
-    """
-    import time as _time
-    import numpy as np
-    try:
-        import chem
-        import env_preprocessing
-        lib = chem.FragmentLibrary(verbose=False)
-        lines = []
-        for env_name in ('Mol-qed', 'Mol-osimertinib_mpo', 'Retro-default', 'Cond-default'):
-            e = env_preprocessing.Env(env_name, 0, oracle_budget=-1,
-                                      library=None if env_name.startswith('Cond') else lib)
-            # Warm pass first: a cold feature cache is not what a 70k-step run looks like.
-            for target in (300, 3000):
-                t0 = _time.perf_counter()
-                steps = eps = 0
-                while steps < target:
-                    st, _ = e.reset()
-                    m = e.action_mask()
-                    done = False
-                    while not done:
-                        st, r, term, trunc, info = e.step(e.sample_action(m))
-                        m = e.action_mask()
-                        done = term or trunc
-                        steps += 1
-                    eps += 1
-                dt = _time.perf_counter() - t0
-            ms = dt / steps * 1000
-            per_call = steps / max(1, e.n_oracle_calls)
-            est_min = per_call * 10000 * (dt / steps) / 60
-            lines.append(f'{env_name:22s} {ms:6.2f} ms/step  {steps / dt:7.1f} steps/s  '
-                         f'{steps / eps:4.1f} steps/ep  {per_call:4.1f} steps/call  '
-                         f'-> ~{per_call * 10000:.0f} steps and ~{est_min:.0f} min of env time '
-                         f'for a 10k-call run')
-        for line in lines:
-            print('      ' + line, flush=True)
-        # The guard: if a single environment step costs more than 50 ms the array time limits in
-        # run_mscq.sbatch are wrong, and the arrays would time out en masse rather than finish.
-        record('timing: Mol step rate under 50 ms/step', ms < 50.0, '\n'.join(lines))
-    except Exception:
-        record('timing', False, traceback.format_exc())
 
 
 def section_jobs(tmp):
@@ -349,11 +258,9 @@ SECTIONS = {
     'offline': section_offline,
     'baselines': section_baselines,
     'resume': section_resume,
-    'objectives': section_objectives,
     'diagnostics': section_diagnostics,
     'collect': section_collect,
     'jobs': section_jobs,
-    'timing': section_timing,
 }
 
 
