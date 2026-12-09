@@ -37,65 +37,54 @@ import utils
 
 
 def collect_rollouts(env, n_transitions: int, horizon: int, logger, log_every: int = 20000):
-    """Random rollouts through the MDP, stored as index windows into a flat observation array.
+    """Random rollouts through the MDP, stored as fixed-length subtrajectories.
 
     Random (not learned) rollouts are the point: pretraining must not depend on a policy, or the
-    representation inherits that policy's coverage. The oracle is never called -- the environment's
-    reward is discarded, and the oracle budget is set to zero so a stray call would read as a zero
-    score rather than being billed.
-
-    Windows are stored as *indices* rather than as copies. A horizon-3 window holds four
-    observations of 1042 floats; materializing every window would store each observation ~4 times,
-    which is 3.3 GB for 200k windows. Indices make it ~0.9 GB and keep the cache file small.
-
-    Returns (flat_obs [M, obs], window_idx [N, horizon+1], actions [N, horizon], dones [N, horizon]).
+    representation inherits that policy's coverage. The oracle is never called because the
+    environment's reward is simply discarded here.
     """
-    flat_obs: list[np.ndarray] = []
-    windows, actions, dones = [], [], []
+    states, actions, masks, dones = [], [], [], []
+    buf_s, buf_a, buf_d, buf_m = [], [], [], []
     n = 0
     t0 = time.time()
-    last_log = 0
     while n < n_transitions:
         state, _ = env.reset()
         mask = env.action_mask()
         terminated = truncated = False
-        base = len(flat_obs)
-        ep_a, ep_d = [], []
-        flat_obs.append(state)
+        ep_s, ep_a, ep_d, ep_m = [], [], [], []
         while not (terminated or truncated):
             action = env.sample_action(mask)
+            ep_s.append(state)
+            ep_a.append(action)
+            ep_m.append(mask)
             state, _, terminated, truncated, _ = env.step(action)
             mask = env.action_mask()
-            ep_a.append(action)
             ep_d.append(float(terminated))
-            flat_obs.append(state)   # so observation base+i+1 is the next state of action i
+        ep_s.append(state)  # final observation, so a horizon window always has its next state
+        ep_m.append(mask)
 
-        # One window per transition. Past the end of the episode the window repeats the terminal
-        # state and sets done=1; the termination mask in the training loop zeroes those steps out,
-        # exactly as MR.Q masks post-termination steps.
-        n_ep = len(ep_a)
-        for start in range(n_ep):
-            w, a_win, d_win = [], [], []
-            for k in range(horizon + 1):
-                w.append(base + min(start + k, n_ep))
+        # Slice into windows of `horizon`, padding the tail by repeating the terminal state. The
+        # padding is masked out by the termination mask during training, exactly as MR.Q masks
+        # post-termination steps.
+        for start in range(len(ep_a)):
+            s_win, a_win, d_win = [], [], []
             for k in range(horizon):
-                i = min(start + k, n_ep - 1)
+                i = min(start + k, len(ep_a) - 1)
+                s_win.append(ep_s[i])
                 a_win.append(ep_a[i])
-                d_win.append(ep_d[i] if start + k < n_ep else 1.0)
-            windows.append(w)
-            actions.append(a_win)
-            dones.append(d_win)
+                d_win.append(ep_d[i] if start + k < len(ep_a) else 1.0)
+            s_win.append(ep_s[min(start + horizon, len(ep_s) - 1)])
+            buf_s.append(np.stack(s_win))
+            buf_a.append(np.array(a_win))
+            buf_d.append(np.array(d_win, dtype=np.float32))
             n += 1
-        if logger and n - last_log >= log_every:
-            last_log = n
+        if logger and n // log_every != (n - len(ep_a)) // log_every:
             logger.log_print(f'  collected {n}/{n_transitions} windows '
                              f'({time.time() - t0:.0f}s, {env.n_oracle_calls} oracle calls)')
-
-    flat = np.asarray(flat_obs, dtype=np.float32)
-    return (flat,
-            np.asarray(windows[:n_transitions], dtype=np.int32),
-            np.asarray(actions[:n_transitions], dtype=np.int64),
-            np.asarray(dones[:n_transitions], dtype=np.float32))
+    states = np.stack(buf_s[:n_transitions]).astype(np.float32)
+    actions = np.stack(buf_a[:n_transitions]).astype(np.int64)
+    dones = np.stack(buf_d[:n_transitions]).astype(np.float32)
+    return states, actions, dones
 
 
 def load_reaction_corpus(path: str, env, logger):
@@ -123,23 +112,12 @@ def load_reaction_corpus(path: str, env, logger):
     if not pairs:
         return None
     n_bits = env.env.n_bits
-    obs_dim = env.obs_shape[0]
-
-    def as_observation(mol) -> np.ndarray:
-        """Encode a standalone molecule at the environment's full observation width.
-
-        The observation is [folded FP | descriptors | progress | task one-hot]. A molecule taken
-        from a reaction corpus has no episode progress and no task, so those tail dimensions are
-        zero. Padding to `obs_dim` rather than emitting the shorter FP+descriptor vector is what
-        keeps `zs` applicable to both sources -- getting this wrong silently slices each pair
-        across the molecule boundary instead of between the two molecules.
-        """
-        v = np.zeros(obs_dim, dtype=np.float32)
-        head = np.concatenate([chem.morgan_bits(mol, n_bits), chem.descriptor_block(mol)])
-        v[:len(head)] = head
-        return v
-
-    feats = [np.concatenate([as_observation(rm), as_observation(pm)]) for rm, pm in pairs]
+    feats = []
+    for rm, pm in pairs:
+        feats.append(np.concatenate([
+            np.concatenate([chem.morgan_bits(rm, n_bits), chem.descriptor_block(rm)]),
+            np.concatenate([chem.morgan_bits(pm, n_bits), chem.descriptor_block(pm)]),
+        ]))
     return np.stack(feats).astype(np.float32)
 
 
@@ -148,7 +126,7 @@ def main():
     p.add_argument('--env', default='Mol-qed', help='Only the MDP structure is used; no rewards.')
     p.add_argument('--seed', default=0, type=int)
     p.add_argument('--device', default='cuda')
-    p.add_argument('--transitions', default=150000, type=int)
+    p.add_argument('--transitions', default=200000, type=int)
     p.add_argument('--steps', default=20000, type=int)
     p.add_argument('--batch_size', default=256, type=int)
     p.add_argument('--horizon', default=3, type=int)
@@ -181,31 +159,20 @@ def main():
 
     library = chem.FragmentLibrary()
     # Budget 0 so an accidental oracle call is visible rather than silently billed.
-    # Budget 0: no oracle calls are permitted, so pretraining cannot quietly spend the budget the
-    # downstream experiment is meant to measure.
-    env = env_preprocessing.Env(args.env, args.seed, hp={}, oracle_budget=0, library=library)
+    env = env_preprocessing.Env(args.env, args.seed, hp={}, oracle_budget=1, library=library)
 
     if args.cache and os.path.exists(args.cache):
         d = np.load(args.cache)
-        flat, windows, actions, dones = d['flat'], d['windows'], d['actions'], d['dones']
-        logger.log_print(f'Loaded {len(windows)} cached windows from {args.cache}')
+        states, actions, dones = d['states'], d['actions'], d['dones']
+        logger.log_print(f'Loaded {len(states)} cached windows from {args.cache}')
     else:
         logger.log_print(f'Collecting {args.transitions} random windows (horizon {args.horizon})')
-        flat, windows, actions, dones = collect_rollouts(env, args.transitions, args.horizon,
-                                                         logger)
+        states, actions, dones = collect_rollouts(env, args.transitions, args.horizon, logger)
         if args.cache:
             os.makedirs(os.path.dirname(os.path.abspath(args.cache)), exist_ok=True)
-            # Atomic publish: the rollout dataset does not depend on --arch, so concurrent
-            # pretraining tasks legitimately share this cache, and a half-written file would be
-            # loaded by whichever task got there second.
-            # The .npz suffix is required: np.savez_compressed appends '.npz' to any path that
-            # lacks it, which would leave the rename below pointing at a file that does not exist.
-            tmp_cache = f'{args.cache}.{os.getpid()}.tmp.npz'
-            np.savez_compressed(tmp_cache, flat=flat, windows=windows, actions=actions,
-                                dones=dones)
-            os.replace(tmp_cache, args.cache)
-    logger.log_print(f'Dataset: {len(windows)} windows over {len(flat)} observations '
-                     f'({flat.nbytes / 1e6:.0f} MB), oracle calls used: {env.n_oracle_calls}')
+            np.savez_compressed(args.cache, states=states, actions=actions, dones=dones)
+    logger.log_print(f'Dataset: states {states.shape}, actions {actions.shape}, '
+                     f'oracle calls used: {env.n_oracle_calls}')
 
     rxn = load_reaction_corpus(args.reactions, env, logger) if args.reactions else None
 
@@ -224,14 +191,11 @@ def main():
     rxn_vec = torch.zeros(args.zs_dim, device=device, requires_grad=True)
     rxn_opt = torch.optim.AdamW([rxn_vec], lr=args.lr)
 
-    # The observation table stays on the CPU and batches are gathered per step: the whole table is
-    # hundreds of MB and only 256 x (horizon+1) rows of it are needed at a time.
-    flat_t = torch.from_numpy(flat)
-    windows_t = torch.from_numpy(windows.astype(np.int64))
+    states_t = torch.tensor(states, device=device)
     actions_t = torch.tensor(actions, device=device)
     dones_t = torch.tensor(dones, device=device)
     rxn_t = torch.tensor(rxn, device=device) if rxn is not None else None
-    n = windows_t.shape[0]
+    n = states_t.shape[0]
     obs_dim = env.obs_shape[0]
 
     t0 = time.time()
@@ -239,10 +203,10 @@ def main():
         if step % args.target_update_freq == 0:
             target.load_state_dict(encoder.state_dict())
 
-        idx = torch.randint(0, n, (args.batch_size,))
-        s = flat_t[windows_t[idx]].to(device)   # [B, horizon+1, obs]
-        a = actions_t[idx.to(device)]           # [B, horizon]
-        d = dones_t[idx.to(device)]             # [B, horizon]
+        idx = torch.randint(0, n, (args.batch_size,), device=device)
+        s = states_t[idx]          # [B, horizon+1, obs]
+        a = actions_t[idx]         # [B, horizon]
+        d = dones_t[idx]           # [B, horizon]
 
         with torch.no_grad():
             tgt_zs = target.zs(s[:, 1:].reshape(-1, obs_dim)).reshape(args.batch_size, -1,
@@ -290,7 +254,6 @@ def main():
     torch.save(encoder.state_dict(), args.out)
     meta = {
         'arch': args.arch, 'steps': args.steps, 'transitions': int(n),
-        'observations': int(len(flat)),
         'horizon': args.horizon, 'zs_dim': args.zs_dim, 'za_dim': args.za_dim,
         'zsa_dim': args.zsa_dim, 'hdim': args.hdim, 'obs_dim': int(obs_dim),
         'action_dim': int(env.action_dim), 'n_aux': int(aux_idx.numel()),

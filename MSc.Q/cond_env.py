@@ -94,7 +94,7 @@ class CondPreprocessing:
 
     @property
     def oracle_exhausted(self) -> bool:
-        return self.budget >= 0 and self.n_calls >= self.budget
+        return self.budget > 0 and self.n_calls >= self.budget
 
     def action_mask(self) -> np.ndarray | None:
         return None  # Continuous: nothing to mask.

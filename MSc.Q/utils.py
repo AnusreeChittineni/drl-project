@@ -147,14 +147,8 @@ def scaffold(smiles: str) -> str:
         return ''
 
 
-def summarize(oracle: object, budget: int, thresholds=(0.5, 0.7, 0.8, 0.9),
-              full: bool = True) -> dict:
-    """Everything we report for one objective, in one dict.
-
-    `full=False` skips the diversity metrics, which are O(n^2) in Tanimoto comparisons. They are
-    recomputed on every intermediate evaluation otherwise, and with eight objectives in the
-    multi-task run that was minutes of a run's budget spent on numbers only the final report uses.
-    """
+def summarize(oracle: object, budget: int, thresholds=(0.5, 0.7, 0.8, 0.9)) -> dict:
+    """Everything we report for one objective, in one dict."""
     scores = list(oracle.cache.values())
     smiles = list(oracle.cache.keys())
     top = oracle.top_k(100)
@@ -175,8 +169,6 @@ def summarize(oracle: object, budget: int, thresholds=(0.5, 0.7, 0.8, 0.9),
     for t in thresholds:
         out[f'calls_to_{t}'] = calls_to_threshold(oracle.history, t)
     top_smiles = [s for s, _ in top]
-    if not full:
-        return out
     out['top100_diversity'] = internal_diversity(top_smiles)
     out['top100_n_circles'] = n_circles(top_smiles)
     out['all_diversity'] = internal_diversity(smiles)

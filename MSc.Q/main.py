@@ -201,7 +201,7 @@ class Experiment:
         lg.log_print(self.agent.hp)
         lg.log_print('-' * 40)
 
-    def metrics(self, full: bool = False) -> dict:
+    def metrics(self) -> dict:
         out = {
             'project': self.args.project_name,
             'config': self.args.config or 'custom',
@@ -221,16 +221,16 @@ class Experiment:
         }
         per_task = {}
         for name, oracle in (self.env.oracles or {}).items():
-            per_task[name] = utils.summarize(oracle, self.args.oracle_budget, full=full)
+            per_task[name] = utils.summarize(oracle, self.args.oracle_budget)
         out['tasks'] = per_task
         if per_task:
             out['top_10_auc_mean'] = float(np.mean([v['top_10_auc'] for v in per_task.values()]))
             out['top_10_mean'] = float(np.mean([v['top_10'] for v in per_task.values()]))
         return out
 
-    def write_results(self, full: bool = False):
+    def write_results(self):
         utils.write_json(f'{self.args.results_folder}/{self.args.project_name}.json',
-                         self.metrics(full=full))
+                         self.metrics())
 
     def dump_molecules(self):
         """Full (call index, SMILES, score) trace per objective -- the raw material for every plot
@@ -406,9 +406,9 @@ class Experiment:
         if self.stop_reason == 'running':
             self.stop_reason = 'timestep_cap'
         self.evaluate(tag='final')
-        self.write_results(full=True)
+        self.write_results()
         self.dump_molecules()
-        m = self.metrics(full=True)
+        m = self.metrics()
         self.logger.title('Final')
         if not m.get('tasks'):
             # Retro-* and Cond-* score episodes directly rather than through a molecule oracle.

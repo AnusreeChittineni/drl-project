@@ -20,7 +20,7 @@ conda activate "$ENV_PREFIX"
 # CUDA build of torch (bundled CUDA runtime works with the cluster drivers; no module needed).
 pip install --no-input "torch>=2.3.0" --index-url https://download.pytorch.org/whl/cu121
 # RDKit wheels on PyPI are self-contained (no conda-forge needed).
-pip install --no-input "rdkit>=2024.3.1" "numpy>=1.26,<3" "gymnasium>=1.0.0" "scipy>=1.11" "matplotlib>=3.8"
+pip install --no-input "rdkit>=2024.3.1" "numpy>=1.26,<3" "gymnasium>=1.0.0" "scipy>=1.11"
 
 python - <<'EOF'
 import torch, numpy, rdkit
