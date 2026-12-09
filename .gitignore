@@ -1,18 +1,2 @@
 slurm_logs/
 __pycache__/
-
-# MSc.Q generated analysis output -- regenerate with scripts/collect_results.py and plot_results.py
-MSc.Q/tables/
-MSc.Q/figures/
-
-# MSc.Q local run state: job ids, snapshot/archive paths and the submission log are specific to
-# one machine and one set of SLURM jobs, so they are provenance for a run rather than source.
-MSc.Q/submissions.log
-MSc.Q/.last_snapshot
-MSc.Q/.last_mpo_archive
-MSc.Q/.chunktest_jobid
-MSc.Q/.smoke_jobid
-
-# Derived from the current results directory, not from configs.py, so they go stale immediately.
-MSc.Q/jobs/left_*.txt
-MSc.Q/jobs/prereq_fix.txt

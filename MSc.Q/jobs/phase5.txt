@@ -1,9 +1,0 @@
-main.py --config p5_single_config --env Mol-multi-all --seed 0
-main.py --config p5_single_config --env Mol-multi-all --seed 1
-main.py --config p5_single_config --env Mol-multi-all --seed 2
-main.py --config p5_single_config --env Retro-default --seed 0
-main.py --config p5_single_config --env Retro-default --seed 1
-main.py --config p5_single_config --env Retro-default --seed 2
-main.py --config p5_single_config --env Cond-default --seed 0
-main.py --config p5_single_config --env Cond-default --seed 1
-main.py --config p5_single_config --env Cond-default --seed 2

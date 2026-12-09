@@ -31,10 +31,7 @@
 set -euo pipefail
 
 JOB_LIST=${1:-jobs/jobs.txt}
-# Run from an immutable snapshot of the code when one was passed (submit_all.sh makes one). A 485
-# task array runs for hours; without this, editing a file in the repo mid-flight would silently
-# change what later tasks execute, and the results would not be comparable to the earlier ones.
-REPO=${CODE:-${SLURM_SUBMIT_DIR}}
+REPO=${SLURM_SUBMIT_DIR}
 ENV_PREFIX=${ENV_PREFIX:-$HOME/scratch/envs/mscq}
 OUT_ROOT=${OUT_ROOT:-$HOME/scratch/mscq}          # scratch: big and fast, but purged
 RESULTS_COPY=${RESULTS_COPY:-$HOME/mscq_results}  # small JSON/CSV mirrored to home
@@ -91,19 +88,18 @@ case $SCRIPT in
     COMMON+=(--oracle_budget "$ORACLE_BUDGET")
     ;;
   make_offline.py)
-    # Dataset builders are CPU-only (RDKit plus the oracles) and write into scratch. The dataset's
-    # oracle cost is the budget the phase-6 agent is charged, so it uses the same ORACLE_BUDGET.
     ARGS=${ARGS//.\/offline/$OUT_ROOT\/offline}
     COMMON=(--oracle_budget "$ORACLE_BUDGET" --log_folder "$OUT_ROOT/logs")
     ;;
-  pretrain.py)
-    # Takes --out/--cache from the job line; keep them inside scratch.
+  pretrain.py|diagnostics.py)
+    # These take --out paths from the job line; keep them inside scratch.
     ARGS=${ARGS//.\/pretrained\//$OUT_ROOT/pretrained/}
+    ARGS=${ARGS//.\/results\//$OUT_ROOT/results/}
     COMMON=(--device "$DEVICE" --log_folder "$OUT_ROOT/logs")
     ;;
-  diagnostics.py)
-    # No --device argument: diagnostics is CPU-only measurement, and passing one would abort it.
-    ARGS=${ARGS//.\/results\//$OUT_ROOT/results/}
+  make_offline.py)
+    # Dataset builders are CPU-only (RDKit plus the oracles) and write into scratch.
+    ARGS=${ARGS//.\/offline/$OUT_ROOT\/offline}
     COMMON=(--log_folder "$OUT_ROOT/logs")
     ;;
   *)

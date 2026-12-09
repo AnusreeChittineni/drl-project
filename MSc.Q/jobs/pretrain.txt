@@ -1,2 +1,0 @@
-pretrain.py --arch feature --seed 0 --out ./pretrained/encoder_feature.pt --cache ./pretrained/rollouts.npz
-pretrain.py --arch onehot --seed 0 --out ./pretrained/encoder_onehot.pt --cache ./pretrained/rollouts.npz
