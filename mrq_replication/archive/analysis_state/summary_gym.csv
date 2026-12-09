@@ -1,6 +1,0 @@
-env,our_seeds,our_steps_done,paper_steps,our_mean,paper_mean_same_step,ratio_same_step,welch_t,p_value,consistent
-Gym-Ant-v4,10,1000000,1000000,6977.08,6901.82,1.011,0.190,0.8518,yes
-Gym-HalfCheetah-v4,10,1000000,1000000,13382.89,12939.57,1.034,0.504,0.6201,yes
-Gym-Hopper-v4,10,1000000,1000000,2695.20,2692.62,1.001,0.006,0.9949,yes
-Gym-Humanoid-v4,10,1000000,1000000,10213.72,10223.67,0.999,-0.037,0.9709,yes
-Gym-Walker2d-v4,10,1000000,1000000,6109.04,6039.53,1.012,0.219,0.8292,yes

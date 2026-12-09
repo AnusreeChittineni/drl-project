@@ -1,8 +1,0 @@
-Atari-Breakout-v5 0
-Atari-Seaquest-v5 0
-Atari-Pong-v5 1
-Atari-Breakout-v5 1
-Atari-Seaquest-v5 1
-Atari-Pong-v5 2
-Atari-Breakout-v5 2
-Atari-Seaquest-v5 2

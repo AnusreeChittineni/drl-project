@@ -16,7 +16,7 @@
 #
 # Settings (environment variables):
 #   STATE_DEVICE=cpu    cpu or cuda for Gym/DMC (proprioceptive); cpu submits to $CPU_PARTITION without a GPU
-#   ATARI_STEPS=-1      Atari run length; -1 = paper length (2.5M). Our Atari runs used 1000000 (results/PIXEL_RUNS.md).
+#   ATARI_STEPS=-1      Atari run length; -1 = paper length (2.5M). Our Atari runs used 1000000 (see README, "Deviations").
 #   GPU_PARTITION=coc-gpu,ice-gpu,ice-bw-gpu   CPU_PARTITION=ice-cpu   QOS= (e.g. coc-ice)
 #   MAX_CONCURRENT=8    array tasks running at once per benchmark (ICE caps booked GPU-hours; extra tasks just pend)
 #   CHUNK=4:00:00       Slurm time limit per chunk; runs checkpoint and requeue themselves (see run_mrq.sbatch)

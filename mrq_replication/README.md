@@ -2,7 +2,7 @@
 
 This folder replicates MR.Q (Fujimoto et al., 2025, *Towards General-Purpose Model-Free Reinforcement Learning*) on its four benchmarks: Gym, DMC, DMC-visual and Atari. It has everything needed to run the full replication: one job list per benchmark covering the paper's whole suite, one command that runs them, every run's raw output so far, and the comparison with the paper.
 
-The algorithm code is in `../MRQ-modified/`. It is the authors' code, run with the paper's default hyperparameters. The paper's per-seed results are in `../MRQ-modified/MRQ-OG/results/`.
+The algorithm code is in `../MRQ-modified/`. It is the authors' code, run with the paper's default hyperparameters. It has one change from the original release: in `main.py`, `save_env`/`load_env` let DMC runs checkpoint and resume, because dm_control envs can't be pickled. The algorithm is unchanged. The paper's per-seed results are in `../MRQ-modified/MRQ-OG/results/`, and the package requirements are in `../MRQ-modified/MRQ-OG/requirements.txt`.
 
 ```
 mrq_replication/
@@ -21,10 +21,7 @@ mrq_replication/
 ├── results/
 │   ├── evals/              MRQ+<env>+<seed>.txt: one eval return per line (every 5k steps; Atari every 100k)
 │   ├── logs/               MRQ+<env>+<seed>.txt: full training log of every run (config, evals, timing)
-│   ├── analysis/           final_<bench>.csv, summary_<bench>.csv, curves_<bench>.png
-│   └── PIXEL_RUNS.md       details and deviations for the DMC-visual and Atari runs
-└── archive/                history only, not needed to replicate: the ad-hoc job lists we
-                            actually submitted (job_lists/), older analysis outputs, cluster export
+│   └── analysis/           final_<bench>.csv, summary_<bench>.csv, curves_<bench>.png
 ```
 
 ## Running the replication
@@ -77,7 +74,7 @@ Every setting is an environment variable documented at the top of `run_all.sh`: 
 
 ## Where our replication stopped
 
-We ran the subset below, chosen to fit the course's compute and deadline (Dec 7, 2026). Gym and DMC ran on CPU, and DMC-visual and Atari ran on GPU. The exact lists we submitted are in `archive/job_lists/`.
+We ran the subset below, chosen to fit the course's compute and deadline (Dec 7, 2026). Gym and DMC ran on CPU, and DMC-visual and Atari ran on GPU. Every run we finished has its eval file in `results/evals/` and its log in `results/logs/`.
 
 | Benchmark | Tasks run (of the suite) | Seeds finished | Length | Runs finished |
 |---|---|---|---|---|
@@ -86,7 +83,19 @@ We ran the subset below, chosen to fit the course's compute and deadline (Dec 7,
 | DMC-visual | 3 of 28: cartpole-swingup, cheetah-run, walker-run | cheetah-run and walker-run 0–2; cartpole-swingup 1–2 | 500k (paper) | 8 / 280 |
 | Atari | 3 of 57: Breakout, Pong, Seaquest | 0–2 for every game | **1M** (paper: 2.5M) | 9 / 570 |
 
-Pong seed 0 is an earlier pilot that ran to 1.4M steps. For the other deviations (the Atari cap and Pong seed 2's restart), see `results/PIXEL_RUNS.md`.
+### Deviations from the paper's protocol
+
+- **Atari was capped at 1M steps** instead of 2.5M, because of the Dec 7 deadline (about 30 GPU-hours per seed at full length). All Atari comparisons use the paper's scores at the same step. `compare_results.py` counts an Atari run as finished only at 2.5M, so the Atari plot legend shows "0 done".
+- **Pong seed 0 is an earlier pilot run** that went to 1.4M steps. It is included, so Pong has 3 seeds.
+- **Pong seed 2 restarted from step 0 once.** A chunk was killed (most likely by preemption) while it was writing a checkpoint. The script rejects partially written checkpoints, so the next chunk started fresh. Its eval file covers that single, continuous restarted run.
+- **Fewer seeds than the paper** (10 per task) outside Gym: 1–4 per task for DMC, DMC-visual and Atari, as listed in the table above. Gym has all 10.
+
+### Hardware
+
+- Gym and DMC: CPU nodes, 8 cores and 32 GB per run.
+- DMC-visual: NVIDIA L40S (46 GB) and RTX PRO 6000 Blackwell (96 GB). The ~21 GB pixel replay buffer stays on the GPU. That took about 50 GPU-hours for 8 runs.
+- Atari: the same GPUs plus Quadro RTX 6000 (24 GB), about 74 GPU-hours for 8 runs, not counting the Pong seed 0 pilot.
+- Python 3.11, torch 2.7.1+cu128 (the cu128 build runs on Blackwell GPUs), `PYTHONNOUSERSITE=1` for all jobs. The exact package versions are in `scripts/pip_freeze.txt`.
 
 ### Results for that subset
 
