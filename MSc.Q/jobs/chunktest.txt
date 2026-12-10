@@ -1,0 +1,3 @@
+main.py --config p2_feature --env Mol-qed --seed 900
+diagnostics.py --env Mol-qed --seed 900 --budget 150 --out ./results/diagnostics+chunktest.json
+baselines.py --baseline gflownet --env Mol-qed --seed 900

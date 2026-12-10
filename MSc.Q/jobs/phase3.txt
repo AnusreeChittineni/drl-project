@@ -1,0 +1,72 @@
+main.py --config p3_pretrained --env Mol-qed --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-qed --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-qed --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-qed_sa --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-qed_sa --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-qed_sa --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-druglike --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-druglike --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-druglike --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-sim_celecoxib --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-sim_celecoxib --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-sim_celecoxib --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-osimertinib_mpo --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-osimertinib_mpo --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-osimertinib_mpo --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-fexofenadine_mpo --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-fexofenadine_mpo --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-fexofenadine_mpo --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-ranolazine_mpo --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-ranolazine_mpo --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-ranolazine_mpo --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-albuterol_mpo --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-albuterol_mpo --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_pretrained --env Mol-albuterol_mpo --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-qed --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-qed --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-qed --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-qed_sa --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-qed_sa --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-qed_sa --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-druglike --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-druglike --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-druglike --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-sim_celecoxib --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-sim_celecoxib --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-sim_celecoxib --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-osimertinib_mpo --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-osimertinib_mpo --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-osimertinib_mpo --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-fexofenadine_mpo --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-fexofenadine_mpo --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-fexofenadine_mpo --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-ranolazine_mpo --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-ranolazine_mpo --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-ranolazine_mpo --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-albuterol_mpo --seed 0 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-albuterol_mpo --seed 1 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_frozen --env Mol-albuterol_mpo --seed 2 --pretrained ./pretrained/encoder_feature.pt
+main.py --config p3_aux_only --env Mol-qed --seed 0
+main.py --config p3_aux_only --env Mol-qed --seed 1
+main.py --config p3_aux_only --env Mol-qed --seed 2
+main.py --config p3_aux_only --env Mol-qed_sa --seed 0
+main.py --config p3_aux_only --env Mol-qed_sa --seed 1
+main.py --config p3_aux_only --env Mol-qed_sa --seed 2
+main.py --config p3_aux_only --env Mol-druglike --seed 0
+main.py --config p3_aux_only --env Mol-druglike --seed 1
+main.py --config p3_aux_only --env Mol-druglike --seed 2
+main.py --config p3_aux_only --env Mol-sim_celecoxib --seed 0
+main.py --config p3_aux_only --env Mol-sim_celecoxib --seed 1
+main.py --config p3_aux_only --env Mol-sim_celecoxib --seed 2
+main.py --config p3_aux_only --env Mol-osimertinib_mpo --seed 0
+main.py --config p3_aux_only --env Mol-osimertinib_mpo --seed 1
+main.py --config p3_aux_only --env Mol-osimertinib_mpo --seed 2
+main.py --config p3_aux_only --env Mol-fexofenadine_mpo --seed 0
+main.py --config p3_aux_only --env Mol-fexofenadine_mpo --seed 1
+main.py --config p3_aux_only --env Mol-fexofenadine_mpo --seed 2
+main.py --config p3_aux_only --env Mol-ranolazine_mpo --seed 0
+main.py --config p3_aux_only --env Mol-ranolazine_mpo --seed 1
+main.py --config p3_aux_only --env Mol-ranolazine_mpo --seed 2
+main.py --config p3_aux_only --env Mol-albuterol_mpo --seed 0
+main.py --config p3_aux_only --env Mol-albuterol_mpo --seed 1
+main.py --config p3_aux_only --env Mol-albuterol_mpo --seed 2

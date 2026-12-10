@@ -100,7 +100,7 @@ class BaselineRunner:
             'n_episodes': len(self.episode_scores),
             'episode_score_mean_last100': float(np.mean(self.episode_scores[-100:]))
             if self.episode_scores else 0.0,
-            'tasks': {name: utils.summarize(o, self.args.oracle_budget)
+            'tasks': {name: utils.summarize(o, self.args.oracle_budget, full=True)
                       for name, o in (self.env.oracles or {}).items()},
         }
         if out['tasks']:
@@ -224,6 +224,13 @@ class BaselineRunner:
         is necessary because a GFlowNet with a large beta is just a noisy maximizer.
         """
         a = self.args
+        if not self.env.env_name.startswith('Mol-'):
+            raise ValueError(
+                'the GFlowNet baseline is only sound on Mol-* environments: trajectory balance '
+                'needs P_B(s\'->s) = 1/|parents(s\')|, and |parents| is the leaf-fragment count '
+                'only because fragment assembly is a tree. In Retro-* several expansion orders '
+                'reach the same frontier, so the same formula would optimize a different '
+                'distribution than the objective claims. Use --baseline reinvent or random there.')
         net = FragmentPolicyNet(self.env.obs_shape[0], self.env.action_features, self.device,
                                 with_logZ=True).to(self.device)
         opt = torch.optim.Adam([
